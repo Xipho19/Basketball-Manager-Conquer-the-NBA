@@ -2075,3 +2075,12 @@ html.comic-skin .bm-poster-goto-lineup {
   font-weight: 900;
   cursor: pointer;
 }
+
+/* Remove all player photos globally; names and data stay untouched. */
+html.comic-skin [style*="player-portraits"],
+html.comic-skin [style*="nba-atlas"],
+html.comic-skin img[src*="player-portraits"],
+html.comic-skin img[src*="nba-atlas"] {
+  background-image: none !important;
+  visibility: hidden !important;
+}
