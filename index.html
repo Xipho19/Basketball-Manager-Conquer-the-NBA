@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-startup-build="source-5c54a129d626ddfa" lang="zh-CN" data-startup-loading>
+<html data-startup-build="source-7acf819a44ac2250" lang="zh-CN" data-startup-loading>
   <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; worker-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"><script>/* 本地离线镜像：拦截阻塞式 alert（云端能力不可用提示），改为控制台警告 */
 (function () {
@@ -9,317 +9,16 @@
   };
   /* 漫画红白皮肤只提供深色主题，启动前把主题锁定为 dark。 */
   try { window.localStorage.setItem('basketball-manager:ui-theme', 'dark'); } catch (e) {}
-})();</script><script data-shaper-web-guard-context>(function () {
-    function newVisitId() {
-      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
-        var r = Math.random() * 16 | 0; return (c === 'x' ? r : (r & 3 | 8)).toString(16);
-      });
-    }
-    // Resolve preview identity synchronously, before the SDK's first event.
-    var isPreview = new URLSearchParams(location.search).get('shaper_preview') === '1';
-    try {
-      var parentSession = window.parent !== window && window.parent.__SHAPER_WEB_GUARD_SESSION__;
-      if (parentSession && parentSession.applicationId === "app_2eeb0a1013" && parentSession.deploymentKind === 'preview') isPreview = true;
-      if (window.frameElement && window.frameElement.getAttribute('data-shaper-preview') === 'true') isPreview = true;
-    } catch (_) { /* Cross-origin console previews carry the URL marker. */ }
-    var session = window.__SHAPER_WEB_GUARD_SESSION__ = {
-      applicationId: "app_2eeb0a1013", releaseId: "appv_a07d892b618246729764764b061e70de",
-      frameRole: "content",
-      deploymentKind: !isPreview && /\/shaper\/published\//.test(location.pathname) ? 'published' : 'preview',
-      telemetryEnvironment: !isPreview && /\/shaper\/published\//.test(location.pathname) ? 'prod' : "dev",
-      visitId: newVisitId(),
-      navigationStart: performance.timeOrigin || (performance.timing && performance.timing.navigationStart) || Date.now()
-    };
-    window.__SHAPER_DIAGNOSTICS_CONFIG__ = {"enabled":true,"sampleRate":0.5,"profiling":true,"profileSampleRate":0.2,"policyVersion":"evidence-v1-cc571eb844398706"};
-    window.__SHAPER_WEB_GUARD_CONTEXT__ = function () {
-      var root = session;
-      try {
-        var candidate = window.parent !== window && window.parent.__SHAPER_WEB_GUARD_SESSION__;
-        if (candidate && candidate.applicationId === session.applicationId) root = candidate;
-      } catch (error) { /* Cross-origin documents have independent visits. */ }
-      return {
-        application_id: session.applicationId, release_id: session.releaseId || root.releaseId,
-        build_id: window.__SHAPER_DIAGNOSTIC_BUILD_ID__ || null,
-        frame_role: session.frameRole, deployment_kind: session.deploymentKind,
-        collection_end_reason: session.collectionEndReason || root.collectionEndReason || null,
-        collection_end_at: session.collectionEndAt || root.collectionEndAt || null,
-        visit_id: root.visitId, root_navigation_start: root.navigationStart,
-        root_navigation_valid: root !== session ? root.frameRole === 'shell' : window.parent === window
-      };
-    };
-    window.addEventListener('pageshow', function (event) {
-      if (!event.persisted) return;
-      session.visitId = newVisitId(); session.navigationStart = Date.now();
-    });
-  })();(function () {
-    var session = window.__SHAPER_WEB_GUARD_SESSION__;
-    var parentVisible = true;
-    var intersects = window.parent === window || typeof IntersectionObserver !== 'function';
-    var childIntersects = true;
-    var rewardFlow = null;
-    var observedFrame;
-    var parentOrigin;
-    try {
-      parentOrigin = location.ancestorOrigins && location.ancestorOrigins[0];
-      if (!parentOrigin && document.referrer) parentOrigin = new URL(document.referrer).origin;
-    } catch (_) {}
-    try {
-      var parentSession = window.parent !== window && window.parent.__SHAPER_WEB_GUARD_SESSION__;
-      if (parentSession && parentSession.applicationId === session.applicationId) {
-        if (typeof parentSession.visible === 'boolean') parentVisible = parentSession.visible;
-        session.collectionEndReason = parentSession.collectionEndReason || null;
-        session.collectionEndAt = parentSession.collectionEndAt || null;
-      }
-    } catch (_) { /* Cross-origin visibility arrives through the parent protocol. */ }
+})();</script>
 
-    function sendToChild(force) {
-      var frame = document.getElementById('ai-render-frame');
-      if (!frame || !frame.contentWindow) return;
-      var rect = frame.getBoundingClientRect();
-      var visible = session.visible && childIntersects && rect.width > 0 && rect.height > 0 &&
-        rect.bottom > 0 && rect.right > 0 && rect.top < innerHeight && rect.left < innerWidth;
-      for (var element = frame; visible && element; element = element.parentElement) {
-        var style = getComputedStyle(element);
-        visible = style.display !== 'none' && style.visibility !== 'hidden' && style.visibility !== 'collapse' &&
-          style.contentVisibility !== 'hidden' && Number(style.opacity) !== 0;
-      }
-      if (!force && frame.__shaperTelemetryVisible === visible) return;
-      frame.__shaperTelemetryVisible = visible;
-      try {
-        var child = frame.contentWindow;
-        if (child.__SHAPER_WEB_GUARD_SESSION__ && child.__SHAPER_WEB_GUARD_SESSION__.applicationId === session.applicationId &&
-            typeof child.__SHAPER_SET_PARENT_VISIBILITY__ === 'function') {
-          child.__SHAPER_SET_PARENT_VISIBILITY__(visible, session.collectionEndReason, session.collectionEndAt);
-          return;
-        }
-      } catch (_) { /* Cross-origin frames use the same protocol. */ }
-      try {
-        var origin = new URL(frame.src || location.href, location.href).origin;
-        if (origin !== 'null') frame.contentWindow.postMessage({
-          type: 'shaper:telemetry:visibility', visible: visible,
-          collectionEndReason: session.collectionEndReason, collectionEndAt: session.collectionEndAt
-        }, origin);
-      } catch (_) {}
-    }
-
-    function update() {
-      // Native overlays need not change document.visibilityState. Pause until
-      // native confirms closure/failure; foreground or reward alone is not closure.
-      session.visible = !session.collectionEndReason && parentVisible && intersects && document.visibilityState === 'visible';
-      if (window.WebGuard && typeof window.WebGuard.setPageVisibility === 'function') {
-        window.WebGuard.setPageVisibility(session.visible);
-      }
-      sendToChild(false);
-    }
-    window.__SHAPER_SET_PARENT_VISIBILITY__ = function (visible, reason, at) {
-      if (typeof visible !== 'boolean') return;
-      parentVisible = visible;
-      session.collectionEndReason = reason === 'reward-ad' ? reason : null;
-      session.collectionEndAt = session.collectionEndReason && typeof at === 'number' ? at : null;
-      update();
-    };
-    function terminalRewardStatus(result) {
-      if (typeof result === 'string') {
-        try { result = JSON.parse(result); } catch (_) { return null; }
-      }
-      if (!result || typeof result !== 'object') return null;
-      var name = result.callbackName;
-      return name === 'onClose' || name === 'onReqError' || name === 'onLoadError' || name === 'onShowError' ? name : null;
-    }
-    function resumeRewardFlow(method, status) {
-      if (!rewardFlow || typeof method !== 'string' || !status || (method !== 'hupu.adver.rewardFlowStatusCallBack' &&
-          method !== rewardFlow.successcb && method !== rewardFlow.errorcb)) return;
-      rewardFlow = null;
-      session.collectionEndReason = null;
-      session.collectionEndAt = null;
-      try {
-        if (window.WebGuard && typeof window.WebGuard.markPerformanceBoundary === 'function') {
-          window.WebGuard.markPerformanceBoundary(status === 'onClose' ? 'reward-ad-close' : 'reward-ad-failed');
-        }
-      } catch (_) { /* Diagnostics must not prevent restoration. */ }
-      update();
-      // Also clear inherited pause metadata if the frame is still offscreen.
-      sendToChild(true);
-    }
-    window.addEventListener('onHupuJSBridgeHandle', function (event) {
-      var detail = event && event.detail;
-      if (session.frameRole === 'shell' && detail && detail.method === 'hupu.adver.rewardFlowStatusCallBack') {
-        resumeRewardFlow(detail.method, terminalRewardStatus(detail.result));
-      }
-    });
-    window.addEventListener('message', function (event) {
-      var data = event.data;
-      if (!data) return;
-      if (window.parent !== window && event.source === window.parent && (!parentOrigin || event.origin === parentOrigin) &&
-          data.type === 'shaper:telemetry:visibility' && typeof data.visible === 'boolean') {
-        window.__SHAPER_SET_PARENT_VISIBILITY__(data.visible, data.collectionEndReason, data.collectionEndAt);
-      }
-      // The shell runtime forwards native _handle_ events and request replies.
-      // Relay only terminal status labels, never raw bridge response payloads.
-      if (window.parent !== window && event.source === window.parent && (!parentOrigin || event.origin === parentOrigin) &&
-          data.protocol === 'colorbox-ai-bridge' && data.version === 1 && data.direction === 'host-to-frame' && data.payload) {
-        var method;
-        var result;
-        if (data.type === 'bridge.event' && data.payload.method === 'hupu.adver.rewardFlowStatusCallBack') {
-          method = data.payload.method;
-          result = data.payload.result;
-        } else if (data.type === 'bridge.callback') {
-          method = data.payload.callbackName;
-          result = data.payload.args && data.payload.args[0];
-        }
-        var status = terminalRewardStatus(result);
-        if (typeof method === 'string' && status) window.parent.postMessage({
-          type: 'shaper:telemetry:reward-ad-result', method: method, status: status
-        }, event.origin);
-      }
-      var frame = document.getElementById('ai-render-frame');
-      if (session.frameRole === 'shell' && frame && event.source === frame.contentWindow && event.origin === location.origin &&
-          data.type === 'shaper:telemetry:reward-ad-result') {
-        resumeRewardFlow(data.method, terminalRewardStatus({ callbackName: data.status }));
-      }
-      // Installed before the shell runtime's bridge proxy: synchronously pause
-      // the same-origin game's observation BEFORE the next listener calls native.
-      // Match the proxy's source/origin/protocol checks; unrelated frames and
-      // preflight failures (login/task lookup) must not pause game observation.
-      if (session.frameRole === 'shell' && frame && event.source === frame.contentWindow && event.origin === location.origin &&
-          data.protocol === 'colorbox-ai-bridge' && data.version === 1 && data.direction === 'frame-to-host' &&
-          data.type === 'bridge.call' && data.payload && data.payload.payload &&
-          data.payload.payload.method === 'hupu.adver.beginRewardFlow') {
-        if (!rewardFlow) {
-          session.collectionEndAt = performance.timeOrigin ? performance.timeOrigin + performance.now() : Date.now();
-          rewardFlow = {
-            successcb: data.payload.payload.successcb,
-            errorcb: data.payload.payload.errorcb
-          };
-        }
-        session.collectionEndReason = 'reward-ad';
-        try {
-          if (window.WebGuard && typeof window.WebGuard.markPerformanceBoundary === 'function') {
-            window.WebGuard.markPerformanceBoundary('reward-ad-request');
-          }
-        } catch (_) { /* Diagnostics must never prevent native calls or visibility propagation. */ }
-        update();
-      }
-      if (frame && event.source === frame.contentWindow && data.type === 'shaper:telemetry:ready') {
-        try { if (event.origin === new URL(frame.src, location.href).origin) sendToChild(true); } catch (_) {}
-      }
-    });
-    document.addEventListener('visibilitychange', update);
-    window.addEventListener('pageshow', function (event) {
-      // Only BFCache starts a new visit. Ordinary foreground restoration cannot
-      // override an active ad; native close/failure resumes the existing visit.
-      if (event.persisted) {
-        rewardFlow = null;
-        session.collectionEndReason = null;
-        session.collectionEndAt = null;
-      }
-      update();
-      if (window.parent !== window) window.parent.postMessage({ type: 'shaper:telemetry:ready' }, parentOrigin || '*');
-    });
-    if (window.parent !== window && typeof IntersectionObserver === 'function') {
-      var ownObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          // A zero-height content root is not evidence that its viewport is hidden.
-          intersects = entry.isIntersecting;
-          update();
-        });
-      });
-      ownObserver.observe(document.documentElement);
-    }
-    function bindChild() {
-      var frame = document.getElementById('ai-render-frame');
-      if (!frame || observedFrame === frame) return;
-      observedFrame = frame;
-      frame.addEventListener('load', function () { sendToChild(true); });
-      if (typeof IntersectionObserver === 'function') {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            childIntersects = entry.isIntersecting && entry.intersectionRect.width > 0 && entry.intersectionRect.height > 0;
-            sendToChild(false);
-          });
-        });
-        observer.observe(frame);
-      }
-      var mutations = new MutationObserver(function () { sendToChild(false); });
-      mutations.observe(document.documentElement, { subtree: true, attributes: true, childList: true,
-        attributeFilter: ['style', 'class', 'hidden', 'open'] });
-      window.addEventListener('scroll', function () { sendToChild(false); }, { capture: true, passive: true });
-      window.addEventListener('resize', function () { sendToChild(false); });
-      sendToChild(true);
-    }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindChild, { once: true });
-    else bindChild();
-    update();
-    if (window.parent !== window) window.parent.postMessage({ type: 'shaper:telemetry:ready' }, parentOrigin || '*');
-  })();(function () {
-    var businessReady = false;
-    var sdkInitialized = false;
-    var delivered = false;
-    var resetTimer;
-    var content = window.__SHAPER_WEB_GUARD_SESSION__.frameRole === 'content';
-
-    function state() {
-      return { businessReady: businessReady, sdkInitialized: sdkInitialized, delivered: delivered };
-    }
-    function flush() {
-      if (!content || !businessReady || !sdkInitialized || delivered) return;
-      if (!window.WebGuard || typeof window.WebGuard.markReady !== 'function') return;
-      window.WebGuard.markReady();
-      delivered = true;
-      document.documentElement.setAttribute('data-shaper-performance-ready', 'explicit');
-    }
-    window.ShaperPerformance = {
-      markReady: function () {
-        if (!content) return;
-        businessReady = true;
-        flush();
-      },
-      markStage: function (name, status) {
-        if (!content || !/^(bootstrap|engine-init|assets|scene|first-frame|interactive)$/.test(name)) return;
-        if (sdkInitialized && window.WebGuard && window.WebGuard.markStage) window.WebGuard.markStage(name, status);
-        // Do not replay queued stages with a fabricated timestamp.
-      },
-      startDiagnosticProfile: function () {
-        return !!(content && sdkInitialized && window.WebGuard && window.WebGuard.startDiagnosticProfile && window.WebGuard.startDiagnosticProfile());
-      },
-      getReadiness: state
-    };
-    // Injected SDK bootstraps call this instead of init directly. Checking for
-    // the exported markReady function alone cannot prove init has completed.
-    window.__SHAPER_INIT_WEB_GUARD__ = function (sdk, options, queued) {
-      options = Object.assign({}, options, { diagnostics: window.__SHAPER_DIAGNOSTICS_CONFIG__ });
-      var result = sdk.init(options, queued);
-      return Promise.resolve(result).then(function (value) {
-        sdkInitialized = true;
-        flush();
-        return value;
-      });
-    };
-    window.addEventListener('pageshow', function (event) {
-      if (!event.persisted || !content) return;
-      businessReady = false;
-      delivered = false;
-      document.documentElement.removeAttribute('data-shaper-performance-ready');
-      // WebGuard resets its telemetry in its own pageshow listener. Ask the
-      // business to recheck only after all synchronous reset listeners finish.
-      clearTimeout(resetTimer);
-      resetTimer = setTimeout(function () {
-        window.dispatchEvent(new Event('shaper:performance:reset'));
-      }, 0);
-    });
-  })();</script>
-
-    <script defer src="./assets/opening-rights-data.js?v=source-5c54a129d626ddfa"></script>
-
-    <script defer src="./assets/capability-data.js?v=source-5c54a129d626ddfa"></script>
-
-    <script defer src="./assets/announcement-data.js?v=source-5c54a129d626ddfa"></script>
+<meta name="nba-career-data-integrity" content='{"capability":"sha256-WEW3cwUXqWeZ/Ghpcrm9w9xumSTZCR0inMwZePormxk=","openingRights":"sha256-geIcvtiIPcefQNL9fYus/gEmlOhLqrZd/h5esMdD8co=","roster":"sha256-tAR4ufN9qgejiRCF5OhEeeXaMJgn9jG6bGKWXrO+UWg="}'>
+    <script defer src="./assets/announcement-data.js?v=source-7acf819a44ac2250"></script>
 
     <meta charset="UTF-8" />
 <link rel="preload" as="image" href="./branding/home-logo-display.webp" fetchPriority="high"/>
 <link rel="preload" as="image" href="./story/opening-arena.jpg">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f4ef" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#060911" />
     <script defer src="./leaderboard/config.js"></script>
     <style data-theme-palette>
 /* Shared by the game, its first paint and the standalone leaderboard. */
@@ -333,6 +32,7 @@ html[data-theme="light"] .season-command-date-strip .win em {
 }
 
 :root {
+  --app-safe-top: 0px;
   --color-canvas: #060911;
   --color-shell: #080d1b;
   --color-card: #101830;
@@ -355,6 +55,10 @@ html[data-theme="light"] .season-command-date-strip .win em {
   --theme-startup-overlay: rgba(2, 8, 19, .34);
   --theme-accent-ghost: rgba(0, 242, 254, .14);
   color-scheme: var(--theme-color-scheme);
+}
+
+@supports (padding-top: env(safe-area-inset-top, 0px)) {
+  :root { --app-safe-top: env(safe-area-inset-top, 0px); }
 }
 
 html[data-theme="light"] {
@@ -487,7 +191,12 @@ html[data-theme="light"] .player-rating-tone {
 html[data-theme="light"] .player-rating-surface {
   color: var(--player-rating-paper-color);
   border-color: var(--player-rating-paper-color) !important;
-  background: color-mix(in srgb, var(--player-rating-paper-color) 10%, var(--color-card)) !important;
+  background: rgba(244, 239, 228, .92) !important;
+}
+@supports (background: color-mix(in srgb, #1B528A 10%, #F4EFE4)) {
+  html[data-theme="light"] .player-rating-surface {
+    background: color-mix(in srgb, var(--player-rating-paper-color) 10%, var(--color-card)) !important;
+  }
 }
 html[data-theme="light"] .player-rating-fill {
   background: var(--player-rating-paper-color) !important;
@@ -516,6 +225,13 @@ html[data-theme="light"] .team-honor-confirm [role="alert"] {
 html[data-theme="light"] .season-award-team-category {
   --honor-accent: var(--theme-warning);
   --honor-rgb: 135, 80, 10;
+}
+html[data-theme="light"] .season-highlight-dialog {
+  --highlight-gold: var(--theme-warning);
+  --highlight-gold-soft: var(--theme-warning);
+  --highlight-gold-rgb: 135, 80, 10;
+  --highlight-pill-bg: rgba(135, 80, 10, .14);
+  --highlight-pot: #6540A1;
 }
 html[data-theme="light"] .season-award-team-category[data-award-category="defense"] {
   --honor-accent: var(--theme-info);
@@ -994,16 +710,10 @@ html[data-theme="light"] {
 	"use strict";
 	var root = document.documentElement;
 	var script = document.currentScript;
-	// Embedded leaderboard content starts inside its parent's reserved viewport.
-	if (script && script.hasAttribute("data-safe-top-in-parent") && window.parent !== window) {
+	// Only the in-game leaderboard inherits its parent's safe area. The Hupu
+	// host can also put a standalone leaderboard in an iframe.
+	if (script && script.hasAttribute("data-safe-top-in-parent") && window.parent !== window && new URLSearchParams(window.location.search).get("embedded") === "1") {
 		root.style.setProperty("--app-safe-top", "0px");
-		return;
-	}
-	// The Hupu package leaves native top spacing to its container. Keep only
-	// the browser's real inset; TapTap retains the fullscreen adaptation below.
-	if (root.getAttribute("data-game-platform") !== "taptap") {
-		root.style.setProperty("--app-safe-top", "env(safe-area-inset-top, 0px)");
-		root.setAttribute("data-fullscreen-safe-top-status", "host-managed");
 		return;
 	}
 	var settled = false;
@@ -1034,7 +744,12 @@ html[data-theme="light"] {
 			status = "error";
 		}
 		// Host and browser values describe the same top obstruction. Use the larger one.
-		root.style.setProperty("--app-safe-top", "max(" + top + "px, env(safe-area-inset-top, 0px))");
+		var combined = "max(" + top + "px, env(safe-area-inset-top, 0px))";
+		if (window.CSS && typeof window.CSS.supports === "function" && window.CSS.supports("padding-top", combined)) {
+			root.style.setProperty("--app-safe-top", combined);
+		} else if (top > 0) {
+			root.style.setProperty("--app-safe-top", top + "px");
+		}
 		root.setAttribute("data-fullscreen-safe-top", String(top));
 		root.setAttribute("data-fullscreen-safe-top-status", status);
 		// Zero also means "not available yet" in the SDK contract.
@@ -1065,7 +780,7 @@ html[data-theme="light"] {
 })();
 </script>
     <link rel="icon" type="image/png" href="./branding/favicon.png?skin=icon1" />
-    <link rel="apple-touch-icon" href="./branding/game-logo.png?skin=icon1" />
+    <link rel="apple-touch-icon" href="./branding/apple-touch-icon.png" />
     <title>篮球经理：征服联盟</title>
     <!-- Previous standalone startup screen retained for reference; intentionally not rendered.
     <style>
@@ -1098,8 +813,8 @@ html[data-theme="light"] {
       #game-startup #game-startup-message { min-height:40px;margin:18px 0 0;color:#a9c4da;font-size:12px;line-height:1.8; }
       #game-startup .startup-timing { display:flex;justify-content:space-between;gap:12px;margin-top:8px;color:#91a8ba;font-size:10px;letter-spacing:.5px; }
       #game-startup #game-startup-elapsed { color:#c6deed;font-variant-numeric:tabular-nums; }
-      #game-startup #game-startup-retry { width:100%;min-height:46px;margin-top:18px;padding:12px 18px;border:1px solid #00f2fe;border-radius:4px;background:#00f2fe;color:#021713;font:inherit;font-size:14px;font-weight:600;cursor:pointer; }
-      #game-startup #game-startup-retry:focus-visible { outline:2px solid #e2f1ff;outline-offset:4px; }
+      #game-startup .startup-console #game-startup-retry { width:100%;min-height:46px;margin-top:18px;padding:12px 18px;border:1px solid #00f2fe;border-radius:4px;background:#00f2fe;color:#021713;font:inherit;font-size:14px;font-weight:600;cursor:pointer; }
+      #game-startup .startup-console #game-startup-retry:focus-visible { outline:2px solid #e2f1ff;outline-offset:4px; }
       #game-startup [hidden] { display:none!important; }
       #game-startup[data-state="failed"] .startup-live:before { background:#efa38b;box-shadow:none;animation:none; }
       #game-startup[data-state="failed"] #game-startup-message { color:#eed6c9; }
@@ -1109,7 +824,7 @@ html[data-theme="light"] {
       @media (prefers-reduced-motion:reduce) { #game-startup .startup-live:before { animation:none; } #game-startup progress::-webkit-progress-value { transition:none; } }
     </style>
     -->
-    <style>html[data-startup-loading] #root{filter:blur(6px);pointer-events:none;-webkit-user-select:none;user-select:none}html,body{background:var(--color-canvas,#060911);min-height:100%;margin:0}.startup-home-shell,.startup-home-shell *,#game-startup,#game-startup *{box-sizing:border-box}#game-startup{z-index:1000;padding:max(18px,var(--app-safe-top,env(safe-area-inset-top))) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:color-mix(in srgb, var(--color-overlay,#020813) 34%, transparent);-webkit-backdrop-filter:none;backdrop-filter:none;place-items:center;font:14px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#game-startup .home-loading-card{width:min(100%,340px);max-height:calc(100vh - max(18px,var(--app-safe-top,env(safe-area-inset-top))) - max(18px,env(safe-area-inset-bottom)));max-height:calc(100dvh - max(18px,var(--app-safe-top,env(safe-area-inset-top))) - max(18px,env(safe-area-inset-bottom)));color:var(--color-text-main,#effaff);border:1px solid var(--color-accent-primary,#00f2fe);background:var(--color-card,#0d1b2d);box-shadow:none;text-align:center;border-radius:12px;justify-items:center;gap:10px;padding:28px 22px;display:grid;overflow-y:auto}#game-startup .basketball-seam-loader{contain:layout paint;flex:none;width:48px;height:48px;margin-bottom:6px;display:block;overflow:visible}#game-startup .basketball-seam-bg{fill:none;stroke:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 14%, transparent);stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}#game-startup .basketball-seam-flow{fill:none;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28 132;stroke-dashoffset:160px;vector-effect:non-scaling-stroke;animation:1.65s linear infinite startup-basketball-flow}#game-startup b{font-size:18px}#game-startup-status{color:var(--color-accent-primary,#00f2fe);font-size:11px}#game-startup .startup-meter-heading{width:100%;color:var(--color-text-secondary,#92a9bc);justify-content:space-between;align-items:center;gap:12px;font-size:12px;display:flex}#game-startup #game-startup-count{color:var(--color-accent-primary,#00f2fe);letter-spacing:0;font-variant-numeric:tabular-nums;font:600 22px/1.2 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}#game-startup progress{background:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 11%, transparent);width:100%;height:5px;color:var(--color-accent-primary,#00f2fe);-webkit-appearance:none;appearance:none;border:0;border-radius:3px;display:block}#game-startup progress::-webkit-progress-bar{background:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 11%, transparent);border-radius:3px}#game-startup progress::-webkit-progress-value{background:var(--color-accent-primary,#00f2fe);border-radius:3px}#game-startup progress::-moz-progress-bar{background:var(--color-accent-primary,#00f2fe);border-radius:3px}#game-startup #game-startup-message{color:var(--color-text-secondary,#92a9bc);margin:0;font-size:11px;line-height:1.5}#game-startup .startup-timing{width:100%;color:var(--color-text-secondary,#92a9bc);justify-content:space-between;gap:12px;font-size:10px;display:flex}#game-startup #game-startup-elapsed{font-variant-numeric:tabular-nums}#game-startup #game-startup-retry{border:1px solid var(--color-accent-primary,#00f2fe);width:100%;min-height:44px;color:var(--color-accent-primary,#00f2fe);font:inherit;cursor:pointer;background:0 0;border-radius:8px;margin-top:6px;padding:10px 14px;font-size:13px}#game-startup #game-startup-retry:focus-visible{outline:2px solid var(--color-text-main,#e2f1ff);outline-offset:4px}#game-startup[hidden],#game-startup [hidden],.startup-home-shell [hidden]{display:none!important}#game-startup[data-state=failed] #game-startup-message{color:var(--color-danger,#eed6c9)}#game-startup[data-state=render-failed] .basketball-seam-loader,#game-startup[data-state=render-failed] .startup-meter-heading,#game-startup[data-state=render-failed] progress,#game-startup[data-state=render-failed] .startup-timing{display:none}@keyframes startup-basketball-flow{0%{stroke-dashoffset:160px}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){#game-startup .basketball-seam-flow{stroke-dasharray:22 138;stroke-dashoffset:0;animation:none}#game-startup progress::-webkit-progress-value{transition:none}}</style>
+    <style>html[data-startup-loading] #root{pointer-events:none;-webkit-user-select:none;user-select:none}html,body{background:var(--color-canvas,#060911);min-height:100%;margin:0}.startup-home-shell,.startup-home-shell *,#game-startup,#game-startup *{box-sizing:border-box}#game-startup{z-index:1000;padding:18px;padding:max(18px,var(--app-safe-top,env(safe-area-inset-top))) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:#0208137a;background:color-mix(in srgb, var(--color-overlay,#020813) 48%, transparent);-webkit-backdrop-filter:none;backdrop-filter:none;place-items:center;font:14px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#game-startup .home-loading-card{width:100%;max-width:340px;max-height:calc(100vh - 36px);max-height:calc(100vh - max(18px,var(--app-safe-top,env(safe-area-inset-top))) - max(18px,env(safe-area-inset-bottom)));max-height:calc(100dvh - max(18px,var(--app-safe-top,env(safe-area-inset-top))) - max(18px,env(safe-area-inset-bottom)));grid-gap:10px;color:var(--color-text-main,#effaff);border:1px solid var(--color-accent-primary,#00f2fe);background:var(--color-card,#0d1b2d);box-shadow:none;text-align:center;border-radius:12px;justify-items:center;padding:28px 22px;display:grid;overflow-y:auto}#game-startup .basketball-seam-loader{contain:layout paint;flex:none;width:48px;height:48px;margin-bottom:6px;display:block;overflow:visible}#game-startup .basketball-seam-bg{fill:none;stroke:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 14%, transparent);stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}#game-startup .basketball-seam-flow{fill:none;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22 138;vector-effect:non-scaling-stroke}#game-startup b{font-size:18px}#game-startup-status{color:var(--color-accent-primary,#00f2fe);font-size:11px}#game-startup .startup-meter-heading{width:100%;color:var(--color-text-secondary,#92a9bc);justify-content:space-between;align-items:center;gap:12px;font-size:12px;display:flex}#game-startup #game-startup-count{color:var(--color-accent-primary,#00f2fe);letter-spacing:0;font-variant-numeric:tabular-nums;font:600 22px/1.2 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}#game-startup progress{background:#00f2fe1c;background:var(--theme-accent-ghost,#00f2fe1c);background:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 11%, transparent);width:100%;height:5px;color:var(--color-accent-primary,#00f2fe);-webkit-appearance:none;appearance:none;border:0;border-radius:3px;display:block}#game-startup progress::-webkit-progress-bar{background:#00f2fe1c;background:var(--theme-accent-ghost,#00f2fe1c);background:color-mix(in srgb, var(--color-accent-primary,#00f2fe) 11%, transparent);border-radius:3px}#game-startup progress::-webkit-progress-value{background:var(--color-accent-primary,#00f2fe);border-radius:3px}#game-startup progress::-moz-progress-bar{background:var(--color-accent-primary,#00f2fe);border-radius:3px}#game-startup #game-startup-message{color:var(--color-text-secondary,#92a9bc);margin:0;font-size:11px;line-height:1.5}#game-startup .startup-timing{width:100%;color:var(--color-text-secondary,#92a9bc);justify-content:space-between;gap:12px;font-size:10px;display:flex}#game-startup #game-startup-elapsed{font-variant-numeric:tabular-nums}#game-startup .startup-actions{flex-wrap:wrap;gap:8px;width:100%;display:flex}#game-startup .startup-actions button{border:1px solid var(--color-accent-primary,#00f2fe);min-height:44px;color:var(--color-accent-primary,#00f2fe);font:inherit;cursor:pointer;background:0 0;border-radius:8px;flex:100px;margin-top:6px;padding:8px 10px;font-size:13px}#game-startup .startup-actions button:focus-visible{outline:2px solid var(--color-text-main,#e2f1ff);outline-offset:4px}#game-startup[hidden],#game-startup [hidden],.startup-home-shell [hidden]{display:none!important}#game-startup[data-state=failed] #game-startup-message{color:var(--color-danger,#eed6c9)}#game-startup[data-state=render-failed] .basketball-seam-loader,#game-startup[data-state=render-failed] .startup-meter-heading,#game-startup[data-state=render-failed] progress,#game-startup[data-state=render-failed] .startup-timing{display:none}</style>
     <style data-game-home-layout>
 /* Critical home layout is inlined before startup and retained after React mounts. */
 .launcher-shell.home-screen, .launcher-shell.home-screen * { box-sizing: border-box; }
@@ -1132,7 +847,7 @@ html[data-theme="light"] {
 .launcher-shell.home-screen .launcher-cloud-save-summary, .launcher-shell.home-screen .launcher-cloud-save-details { display: none; }
 .launcher-shell.home-screen 
 .launcher-shell.home-screen .launcher-actions { position: relative; z-index: 1; display: grid; width: 100%; margin-top: 26px; gap: 12px; }
-.launcher-shell.home-screen .launcher-actions button { display: grid; min-height: 48px; margin: 0; padding: 0 18px; grid-template-columns: 28px 1fr 28px; align-items: center; color: var(--theme-text-main, #e2f1ff); border: 1px solid var(--theme-border, rgba(0,242,254,.25)); border-radius: 2px; background: var(--theme-shell, rgba(6,9,17,.84)); box-shadow: none; backdrop-filter: blur(12px); font: 850 13px/normal -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; text-align: center; appearance: none; -webkit-appearance: none; }
+.launcher-shell.home-screen .launcher-actions button { display: grid; min-height: 48px; margin: 0; padding: 0 18px; grid-template-columns: 28px 1fr 28px; align-items: center; color: var(--theme-text-main, #e2f1ff); border: 1px solid var(--theme-border, rgba(0,242,254,.25)); border-radius: 2px; background: var(--theme-shell, rgba(6,9,17,.84)); box-shadow: none; font: 850 13px/normal -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; text-align: center; appearance: none; -webkit-appearance: none; }
 .launcher-shell.home-screen .launcher-actions button span { grid-column: 2; }
 .launcher-shell.home-screen .launcher-action-icon { display: block; width: 20px; height: 20px; grid-column: 1; grid-row: 1; justify-self: center; color: var(--theme-accent-primary, #00f2fe); }
 .launcher-shell.home-screen .launcher-actions .launcher-primary { color: var(--theme-text-inverse, #000); border-color: var(--theme-border, #00f2fe); background: var(--theme-accent-primary, #00f2fe); }
@@ -1147,8 +862,7 @@ html[data-theme="light"] {
 .launcher-shell.home-screen .launcher-version { position: static; z-index: 1; bottom: auto; margin-top: 16px; flex: 0 0 auto; color: var(--theme-text-secondary, #5c7b99); font-size: 8px; letter-spacing: .07em; }
 .launcher-shell.home-screen [hidden] { display: none !important; }
 
-/* Fit the Hupu landing page inside the viewport already reserved by its shell.
-   The logo yields space before any copy, actions or footer can be clipped. */
+/* Let the logo yield space before any copy, actions or footer can be clipped. */
 @media (min-height: 500px) {
   html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] {
     padding-top: max(10px,min(clamp(24px,4.5vh,50px),calc(100vh - 754px)),var(--app-safe-top,env(safe-area-inset-top)));
@@ -1193,646 +907,20 @@ html[data-theme="light"] {
   html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] .launcher-announcement, html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] .launcher-version { margin-top: 4px; }
 }
 
+html[data-fullscreen-safe-top-status="ready"]:not([data-game-platform="taptap"]) .home-screen[data-home-landing] {
+  overflow-y: auto;
+}
+
 </style>
     
-    <script defer src="./assets/game.js?v=source-5c54a129d626ddfa&skin=orig1&build=f1030d805bd8" id="game-entry"></script>
+    
+    <script defer src="./assets/game.js?v=source-7acf819a44ac2250&skin=orig1&build=36249734172a" id="game-entry"></script>
+    <link rel="stylesheet" href="./assets/game.css?build=36249734172a" media="print" id="game-styles"><noscript><link rel="stylesheet" href="./assets/game.css?build=36249734172a"></noscript>
   <style id="colorbox-selection-styles">
     body { user-select: none; -webkit-user-select: none; }
     input, textarea { user-select: text; -webkit-user-select: text; }
   </style>
-
-
-
-<script>
-(function () {
-  window.__COLORBOX_AI_CONFIG__ = {
-    projectId: "app_2eeb0a1013",
-    cloud: {},
-    settings: {"theme":{"skeletonColor":"#f5f5f5","webviewBackground":"#ffffff","containerBackground":"#ffffff"},"title":"篮球经理：征服联盟","shareCover":"","shareTitle":"篮球经理：征服联盟","bizCategory":"shaper","dayNightMode":"auto","isFullscreen":false,"trackingCode":"PHBS7947","shareSubtitle":"","disablePageSlide":true},
-    pagePi: "activity_shaper_app_2eeb0a1013",
-    ActivityId: "850",
-    PageId: "app_2eeb0a1013"
-  };
-  "use strict";
-(() => {
-  // src/iframe-runtime/fallbacks.ts
-  function createLocalFallbackApi() {
-    return {
-      getPostDetail: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      },
-      getTopicThreads: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      },
-      buildPostSchema: function() {
-        return "";
-      },
-      openPostEditor: function() {
-        return "";
-      }
-    };
-  }
-  function createLocalSecurityFallbackApi() {
-    return {
-      checkAudit: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      }
-    };
-  }
-  function createLocalScoreFallbackApi() {
-    return {
-      getScore: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      },
-      addScore: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      }
-    };
-  }
-  function createLocalOssFallbackApi() {
-    return {
-      uploadFile: function() {
-        return Promise.reject(new Error("ColorboxAI SDK is not loaded"));
-      }
-    };
-  }
-  function createLocalAuthFallbackApi() {
-    return {
-      getUserInfo: function() {
-        const info = window.userInfo || window.HupuBridge && window.HupuBridge.nainfo;
-        return Promise.resolve(info || null);
-      },
-      getAuthToken: function() {
-        const info = window.userInfo || window.HupuBridge && window.HupuBridge.nainfo;
-        const token = info && (info.authToken || info.token) || "";
-        return Promise.resolve(token);
-      }
-    };
-  }
-
-  // src/iframe-runtime/storage.ts
-  var MAX_STORAGE_BYTES = 5 * 1024 * 1024;
-  function createColorboxStorageApi(params) {
-    const pId = params.projectId;
-    function resolveScopedKey(key) {
-      return "cb_storage:" + pId + ":" + key;
-    }
-    function isStorageAvailable() {
-      try {
-        const testKey = "__colorbox_storage_test__";
-        window.localStorage.setItem(testKey, "test");
-        window.localStorage.removeItem(testKey);
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-    const isLocalAvailable = isStorageAvailable();
-    function safeB64Encode(str) {
-      try {
-        const base64 = window.btoa(unescape(encodeURIComponent(str)));
-        return base64;
-      } catch (error) {
-        logError("safeB64Encode failed.", error);
-        throw error;
-      }
-    }
-    function safeB64Decode(str) {
-      try {
-        const decoded = decodeURIComponent(escape(window.atob(str)));
-        return decoded;
-      } catch (error) {
-        logError("safeB64Decode failed.", error);
-        throw error;
-      }
-    }
-    function serializeStorageValue(value) {
-      if (value == null) return "";
-      const text = typeof value === "string" ? value : JSON.stringify(value);
-      try {
-        const encoded = safeB64Encode(text);
-        return "__b64__:" + encoded;
-      } catch (error) {
-        return text;
-      }
-    }
-    function parseStorageValue(value, scopedKey) {
-      if (value == null) return null;
-      if (typeof value !== "string") return value;
-      let text = value;
-      if (text.indexOf("__b64__:") === 0) {
-        text = safeB64Decode(text.slice(8));
-      }
-      if (text.charAt(0) !== "{" && text.charAt(0) !== "[") {
-        return text;
-      }
-      try {
-        const parsed = JSON.parse(text);
-        if (parsed && typeof parsed === "object") {
-          if (!Array.isArray(parsed) && scopedKey && parsed[scopedKey] != null) {
-            return parseStorageValue(parsed[scopedKey], scopedKey);
-          }
-        }
-        return text;
-      } catch (parseError) {
-        if (text.charAt(0) === "{" && text.charAt(text.length - 1) === "}") {
-          const escapedKey = (scopedKey || "").replace(/[-\/\\^$*+?.()|[\]{}]/g, "\\$&");
-          const pattern = new RegExp('^\\{\\s*"' + (escapedKey || '[^"]+') + '"\\s*:\\s*"(.*)"\\s*\\}\\s*$');
-          const match = text.match(pattern);
-          if (match) {
-            let rawValue = match[1];
-            rawValue = rawValue.replace(/\\"/g, '"').replace(/\\\\/g, "\\");
-            return parseStorageValue(rawValue, scopedKey);
-          }
-        }
-        return text;
-      }
-    }
-    function readLocalStorageValue(scopedKey) {
-      if (!isLocalAvailable) return null;
-      try {
-        return parseStorageValue(window.localStorage.getItem(scopedKey), scopedKey);
-      } catch (e) {
-        return null;
-      }
-    }
-    function writeLocalStorageValue(scopedKey, value) {
-      if (!isLocalAvailable) return false;
-      try {
-        window.localStorage.setItem(scopedKey, serializeStorageValue(value));
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-    function readLocalStorageAll() {
-      const result = {};
-      if (!isLocalAvailable) return result;
-      try {
-        const prefix = "cb_storage:" + pId + ":";
-        for (let i = 0; i < window.localStorage.length; i++) {
-          const k = window.localStorage.key(i);
-          if (k && k.indexOf(prefix) === 0) {
-            const rawKey = k.substring(prefix.length);
-            const val = readLocalStorageValue(k);
-            if (val !== null) {
-              result[rawKey] = val;
-            }
-          }
-        }
-      } catch (e) {
-      }
-      return result;
-    }
-    function calculateStorageSize() {
-      let size = 0;
-      if (!isLocalAvailable) return size;
-      try {
-        const prefix = "cb_storage:" + pId + ":";
-        for (let i = 0; i < window.localStorage.length; i++) {
-          const k = window.localStorage.key(i);
-          if (k && k.indexOf(prefix) === 0) {
-            const val = window.localStorage.getItem(k);
-            size += k.length + (val ? val.length : 0);
-          }
-        }
-      } catch (e) {
-      }
-      return size;
-    }
-    function deleteLocalStorageValue(scopedKey) {
-      if (!isLocalAvailable) return false;
-      try {
-        window.localStorage.removeItem(scopedKey);
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-    function resolveProjectId() {
-      return pId;
-    }
-    function logInfo(stage, detail) {
-      console.log("[ColorboxAI.Storage] " + stage, detail || {});
-    }
-    function logError(stage, error, extra) {
-      console.error("[ColorboxAI.Storage] Error: " + stage, error);
-      try {
-        const isBridgeError = stage.toLowerCase().indexOf("bridge") >= 0;
-        if (isBridgeError && window.WebGuard && typeof window.WebGuard.hupuLog === "function") {
-          window.WebGuard.hupuLog({
-            type: "jsError",
-            message: "[ColorboxAI.Storage] " + stage + ": " + (error && error.message || String(error)),
-            stack: error && error.stack || new Error().stack || "",
-            detail: Object.assign({
-              projectId: pId,
-              stage
-            }, extra || {})
-          });
-        }
-      } catch (e) {
-        console.error("[ColorboxAI.Storage] Failed to report to WebGuard", e);
-      }
-    }
-    function shouldUseBridge() {
-      const ua = navigator.userAgent || "";
-      return /kanqiu/i.test(ua);
-    }
-    function writeBridgeValue(scopedKey, value) {
-      const payload = {
-        method: "hupu.common.setValue",
-        data: {
-          key: scopedKey,
-          value: serializeStorageValue(value)
-        }
-      };
-      return new Promise(function(resolve, reject) {
-        if (window.HupuBridge && typeof window.HupuBridge.send === "function") {
-          window.HupuBridge.send(payload.method, payload.data).then(resolve).catch(reject);
-        } else {
-          reject(new Error("HupuBridge not available for storage set"));
-        }
-      });
-    }
-    function readBridgeValue(scopedKey) {
-      const payload = {
-        method: "hupu.common.getValue",
-        data: { key: scopedKey }
-      };
-      return new Promise(function(resolve, reject) {
-        if (window.HupuBridge && typeof window.HupuBridge.send === "function") {
-          window.HupuBridge.send(payload.method, payload.data).then(function(res) {
-            const val = res && res.value;
-            resolve(parseStorageValue(val, scopedKey));
-          }).catch(reject);
-        } else {
-          reject(new Error("HupuBridge not available for storage get"));
-        }
-      });
-    }
-    function setValue(key, value) {
-      return Promise.resolve().then(function() {
-        if (key == null || typeof key === "object") {
-          const batch = key || {};
-          const keys = Object.keys(batch);
-          if (!keys.length) return { ok: true, size: calculateStorageSize(), bridgeSynced: false };
-          let currentSize2 = calculateStorageSize();
-          let delta2 = 0;
-          const writeTasks = [];
-          keys.forEach(function(k) {
-            const scopedKey2 = resolveScopedKey(k);
-            const val = batch[k];
-            const rawVal2 = JSON.stringify(val);
-            const oldRaw2 = isLocalAvailable ? window.localStorage.getItem(scopedKey2) : null;
-            const keyDelta = scopedKey2.length + rawVal2.length - (oldRaw2 ? scopedKey2.length + oldRaw2.length : 0);
-            delta2 += keyDelta;
-            writeTasks.push({ scopedKey: scopedKey2, val });
-          });
-          if (currentSize2 + delta2 > MAX_STORAGE_BYTES) {
-            throw new Error("Storage quota exceeded (max 5MB limit). Set value failed.");
-          }
-          let ok2 = true;
-          const bridgeKeys = [];
-          writeTasks.forEach(function(task) {
-            const success = writeLocalStorageValue(task.scopedKey, task.val);
-            if (!success) ok2 = false;
-            bridgeKeys.push(task.scopedKey);
-          });
-          if (shouldUseBridge()) {
-            const bridgePayload = {
-              method: "hupu.common.setValue",
-              data: {
-                keys: bridgeKeys,
-                values: keys.map(function(k) {
-                  return serializeStorageValue(batch[k]);
-                })
-              }
-            };
-            return new Promise(function(resolve) {
-              if (window.HupuBridge && typeof window.HupuBridge.send === "function") {
-                window.HupuBridge.send(bridgePayload.method, bridgePayload.data).then(function(res) {
-                  resolve({ ok: ok2, size: calculateStorageSize(), bridgeSynced: true, rawBridgeResult: res });
-                }).catch(function(err) {
-                  logError("Bridge batch write failed", err, { keys: bridgeKeys });
-                  resolve({ ok: ok2, size: calculateStorageSize(), bridgeSynced: false, error: err });
-                });
-              } else {
-                resolve({ ok: ok2, size: calculateStorageSize(), bridgeSynced: false });
-              }
-            }).then(function(result3) {
-              logInfo("\u5199\u5165\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-                projectId: resolveProjectId(),
-                input: batch,
-                payload: bridgePayload,
-                result: result3
-              });
-              return result3;
-            });
-          }
-          const result2 = { ok: ok2, size: calculateStorageSize(), bridgeSynced: false };
-          logInfo("\u5199\u5165\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-            projectId: resolveProjectId(),
-            input: batch,
-            payload: null,
-            result: result2
-          });
-          return result2;
-        }
-        const storageKey = String(key);
-        const scopedKey = resolveScopedKey(storageKey);
-        const rawVal = JSON.stringify(value);
-        const oldRaw = isLocalAvailable ? window.localStorage.getItem(scopedKey) : null;
-        const currentSize = calculateStorageSize();
-        const delta = scopedKey.length + rawVal.length - (oldRaw ? scopedKey.length + oldRaw.length : 0);
-        if (currentSize + delta > MAX_STORAGE_BYTES) {
-          throw new Error("Storage quota exceeded (max 5MB limit). Set value failed.");
-        }
-        let ok = true;
-        if (value === void 0) {
-          ok = deleteLocalStorageValue(scopedKey);
-        } else {
-          ok = writeLocalStorageValue(scopedKey, value);
-        }
-        if (shouldUseBridge()) {
-          const bridgePayload = {
-            method: "hupu.common.setValue",
-            data: {
-              key: scopedKey,
-              value: serializeStorageValue(value)
-            }
-          };
-          return writeBridgeValue(scopedKey, value).then(function(bridgeResult) {
-            return { ok, key: storageKey, size: calculateStorageSize(), bridgeSynced: bridgeResult !== null };
-          }).catch(function(err) {
-            logError("Bridge write failed for key " + storageKey, err, { key: storageKey });
-            return { ok, key: storageKey, size: calculateStorageSize(), bridgeSynced: false, error: err };
-          }).then(function(result2) {
-            logInfo("\u5199\u5165\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-              projectId: resolveProjectId(),
-              input: value,
-              payload: bridgePayload,
-              result: result2
-            });
-            return result2;
-          });
-        }
-        const result = { ok, key: storageKey, size: calculateStorageSize(), bridgeSynced: false };
-        logInfo("\u5199\u5165\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-          projectId: resolveProjectId(),
-          input: value,
-          payload: null,
-          result
-        });
-        return result;
-      }).catch(function(error) {
-        logError("\u5199\u5165\u5B58\u50A8\u6570\u636E\u5931\u8D25", error, { key });
-        return Promise.reject(error);
-      });
-    }
-    function getValue(key) {
-      const hasKey = key != null && key !== "";
-      const storageKey = hasKey ? String(key) : "";
-      return Promise.resolve().then(function() {
-        if (!hasKey) {
-          const allValues = readLocalStorageAll();
-          logInfo("\u8BFB\u53D6\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-            projectId: resolveProjectId(),
-            key: "",
-            scopedKey: "",
-            source: "localStorage",
-            result: allValues
-          });
-          return allValues;
-        }
-        const scopedKey = resolveScopedKey(storageKey);
-        if (!shouldUseBridge()) {
-          const localOnlyValue = readLocalStorageValue(scopedKey);
-          logInfo("\u8BFB\u53D6\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-            projectId: resolveProjectId(),
-            key: storageKey,
-            scopedKey,
-            source: "localStorage",
-            result: localOnlyValue
-          });
-          return localOnlyValue;
-        }
-        return readBridgeValue(scopedKey).catch(function(err) {
-          logError("Bridge read failed for key " + storageKey, err, { key: storageKey });
-          throw err;
-        }).then(function(bridgeValue) {
-          if (bridgeValue != null) {
-            logInfo("\u8BFB\u53D6\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-              projectId: resolveProjectId(),
-              key: storageKey,
-              scopedKey,
-              source: "hupu.common.getValue",
-              result: bridgeValue
-            });
-            return bridgeValue;
-          }
-          const localValue = readLocalStorageValue(scopedKey);
-          logInfo("\u8BFB\u53D6\u5B58\u50A8\u6570\u636E\u6210\u529F", {
-            projectId: resolveProjectId(),
-            key: storageKey,
-            scopedKey,
-            source: "localStorage",
-            result: localValue
-          });
-          return localValue;
-        });
-      }).catch(function(error) {
-        logError("\u8BFB\u53D6\u5B58\u50A8\u6570\u636E\u5931\u8D25", error, { key: storageKey });
-        return hasKey ? null : {};
-      });
-    }
-    return {
-      maxBytes: MAX_STORAGE_BYTES,
-      setValue,
-      getValue,
-      set: setValue,
-      get: getValue
-    };
-  }
-
-  // src/iframe-runtime/index.ts
-  (function() {
-    const config = window.__COLORBOX_AI_CONFIG__ || {
-      projectId: "",
-      settings: {
-        title: "",
-        trackingCode: "",
-        bizCategory: "",
-        shareTitle: "",
-        shareSubtitle: "",
-        shareCover: ""
-      },
-      pagePi: ""
-    };
-    const { settings, projectId, pagePi } = config;
-    const sessionId = "ai-runtime-" + Date.now() + "-" + Math.random().toString(36).slice(2);
-    window.__colorbox_runtime__ = true;
-    window.__colorbox_ai_runtime__ = true;
-    window.globalState = Object.assign({}, window.globalState || {}, {
-      name: settings.title,
-      pageTrackCode: settings.trackingCode,
-      wxShareTitle: settings.shareTitle,
-      wxShareSubTitle: settings.shareSubtitle,
-      wxShareImage: settings.shareCover,
-      bizCode: settings.bizCategory,
-      webViewColor: settings.theme && settings.theme.webviewBackground,
-      containerColor: settings.theme && settings.theme.containerBackground,
-      pi: pagePi
-    });
-    if (settings.title) {
-      document.title = settings.title;
-    }
-    function setupRuntimeIssueGuard() {
-      if (window.__colorbox_ai_runtime_issue_guard__) return;
-      window.__colorbox_ai_runtime_issue_guard__ = true;
-      let lastTick = Date.now();
-      window.setInterval(function() {
-        const now = Date.now();
-        const drift = now - lastTick - 1e3;
-        if (drift > 3e3) {
-          console.error("[ColorboxAI.Runtime] Main thread blocked for " + drift + "ms; possible long task or infinite loop.");
-        }
-        lastTick = now;
-      }, 1e3);
-    }
-    const frameTrackDebugLog = [];
-    function pushFrameTrackDebug(stage, detail) {
-      const entry = { stage, detail: detail || {}, ts: Date.now() };
-      frameTrackDebugLog.push(entry);
-      if (frameTrackDebugLog.length > 200) {
-        frameTrackDebugLog.shift();
-      }
-      try {
-        console.log("[ColorboxAI.Track] " + stage, detail || {});
-      } catch (error) {
-      }
-    }
-    function createTrackTraceId() {
-      return "trk_" + Date.now() + "_" + Math.random().toString(36).slice(2, 9);
-    }
-    function post(type, payload) {
-      const trackTraceId = payload && payload.trackTraceId;
-      try {
-        if (!window.parent || window.parent === window) {
-          if (type === "events.track") {
-            pushFrameTrackDebug("frame.post.skip", {
-              trackTraceId,
-              reason: "no_parent_or_same_window"
-            });
-          }
-          return;
-        }
-        window.parent.postMessage({
-          protocol: "colorbox-ai-bridge",
-          version: 1,
-          direction: "frame-to-host",
-          sessionId,
-          projectId,
-          type,
-          payload: payload || {},
-          timestamp: Date.now()
-        }, "*");
-        if (type === "events.track") {
-          pushFrameTrackDebug("frame.post.ok", { trackTraceId, projectId });
-        }
-      } catch (error) {
-        if (type === "events.track") {
-          pushFrameTrackDebug("frame.post.error", {
-            trackTraceId,
-            message: error && error.message || String(error)
-          });
-        }
-      }
-    }
-    window.ColorboxAI = window.ColorboxAI || window.ShaperAI || {};
-    window.ShaperAI = window.ColorboxAI;
-    window.ColorboxAI.context = window.ColorboxAI.context || { appId: projectId };
-    window.ColorboxAI.project = window.ColorboxAI.project || {
-      id: projectId,
-      settings,
-      getSettings: function() {
-        return Promise.resolve(settings);
-      }
-    };
-    if (typeof window.ColorboxAI.configure === "function") {
-      window.ColorboxAI.configure({
-        trackingCode: settings.trackingCode,
-        pi: pagePi
-      });
-    }
-    window.__colorbox_ai_track_debug_frame__ = frameTrackDebugLog;
-    window.ColorboxAI.track = function (trackParams) {
-      const trackTraceId = createTrackTraceId();
-      pushFrameTrackDebug("frame.call", {
-        trackTraceId,
-        params: trackParams || {},
-        hasParent: !!(window.parent && window.parent !== window)
-      });
-      try {
-        const customDebugger = window.ColorboxCustomDebugger;
-        if (customDebugger && typeof customDebugger.addLog === "function") {
-          customDebugger.addLog(trackParams || {});
-        }
-      } catch (error) {
-        pushFrameTrackDebug("frame.debug.error", {
-          trackTraceId,
-          message: error && error.message || String(error)
-        });
-      }
-      post("events.track", { trackParams: trackParams || {}, trackTraceId });
-    };
-    window.ColorboxAI.navigateTo = function(url, target) {
-      post("navigation.open", { url, target });
-    };
-    window.ColorboxAI.openUrl = window.ColorboxAI.navigateTo;
-    window.ColorboxAI.bbs = window.ColorboxAI.bbs || createLocalFallbackApi();
-    window.ColorboxAI.security = window.ColorboxAI.security || createLocalSecurityFallbackApi();
-    window.ColorboxAI.score = window.ColorboxAI.score || createLocalScoreFallbackApi();
-    window.ColorboxAI.oss = window.ColorboxAI.oss || createLocalOssFallbackApi();
-    window.ColorboxAI.auth = window.ColorboxAI.auth || createLocalAuthFallbackApi();
-    window.ColorboxAI.storage = window.ColorboxAI.storage || createColorboxStorageApi({ projectId });
-    window.ColorboxAI.runtime = window.ColorboxAI.runtime || {};
-    window.ColorboxAI.runtime.log = function() {
-      post("runtime.log", { args: Array.prototype.slice.call(arguments) });
-    };
-    window.ColorboxAI.hupuLog = function(params) {
-      if (window.WebGuard && typeof window.WebGuard.hupuLog === "function") {
-        window.WebGuard.hupuLog(params);
-      }
-    };
-    window.addEventListener("error", function(event) {
-      if (event.target && event.target !== window && event.target !== document) {
-        return;
-      }
-      const errorMsg = event.message || event.error && event.error.message || "Unknown error";
-      console.error("[ColorboxAI.Runtime] Uncaught error:", errorMsg);
-      post("runtime.error", {
-        message: errorMsg,
-        sourceFile: event.filename || "",
-        line: event.lineno || 0,
-        column: event.colno || 0,
-        stack: event.error && event.error.stack || ""
-      });
-    }, true);
-    window.addEventListener("unhandledrejection", function(event) {
-      const reason = event.reason || {};
-      console.error("[ColorboxAI.Runtime] Unhandled promise rejection:", reason);
-      post("runtime.error", {
-        message: reason.message || String(reason),
-        stack: reason.stack || ""
-      });
-    });
-    setupRuntimeIssueGuard();
-    post("runtime.ready", { href: location.href });
-  })();
-})();
-
-})();
-</script><script>(function () {
+<script>(function () {
       var emptyBbsConfig = { bbsTagId: "", bbsTagName: "", bbsTopicId: "", bbsTopicName: "" };
       var pending = {};
       window.addEventListener("message", function (event) {
@@ -1883,9 +971,31 @@ html[data-theme="light"] {
       window.ColorboxAI.bbsConfig.get = getBbsConfig;
     })();</script>
 
-<link rel="stylesheet" href="./comic.css?build=f1030d805bd8">
+<link rel="stylesheet" href="./comic.css?build=36249734172a">
 <link rel="stylesheet" href="./vendor/lamps/integration.css">
-<link rel="stylesheet" href="./tutorial.css?build=f1030d805bd8">
+<style id="bm-hide-player-art">
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]),
+html.comic-skin [class*="portrait"] { background-image: none !important; }
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) img,
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) canvas,
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) svg,
+html.comic-skin [class*="portrait"] img,
+html.comic-skin [class*="portrait"] canvas,
+html.comic-skin [class*="portrait"] svg,
+html.comic-skin img[class*="avatar"]:not([class*="team"]):not([class*="award-team"]),
+html.comic-skin img[class*="portrait"] { visibility: hidden !important; }
+html.comic-skin [style*="player-portraits"],
+html.comic-skin [style*="retired-portraits"],
+html.comic-skin [style*="custom-portraits"],
+html.comic-skin [style*="nba-atlas"],
+html.comic-skin img[src*="player-portraits"],
+html.comic-skin img[src*="retired-portraits"],
+html.comic-skin img[src*="custom-portraits"],
+html.comic-skin img[src*="nba-atlas"] { background-image: none !important; visibility: hidden !important; }
+html.comic-skin .season-opening-photo,
+html.comic-skin .team-statue-art { background-image: none !important; }
+</style>
+<link rel="stylesheet" href="./tutorial.css?build=36249734172a">
 </head>
   <body>
     <!-- Previous standalone startup screen retained for reference; intentionally not rendered.
@@ -1920,9 +1030,6 @@ html[data-theme="light"] {
       </main>
     </div>
     -->
-    <div id="root">
-      <main class="launcher-shell home-screen startup-home-shell" data-home-landing="" style="background-image:linear-gradient(180deg, var(--theme-image-top, rgba(2, 6, 16, .28)) 0%, var(--theme-image-mid, rgba(2, 6, 16, .7)) 47%, var(--theme-image-bottom, rgba(2, 6, 16, .96)) 100%), url(&quot;./story/opening-arena.jpg&quot;)" aria-label="篮球经理：征服联盟" aria-busy="true"><section class="launcher-center"><div class="launcher-mark"><span id="game-startup-wordmark-text" role="img" aria-label="篮球经理：征服联盟" style="display:grid;place-content:center;width:100%;height:100%;color:var(--theme-text-main, #f5ce84);font-size:clamp(24px, 8vw, 48px);font-weight:900;text-align:center;position:absolute;inset:0">篮球经理<br/>征服联盟</span><img id="game-startup-logo" src="./branding/home-logo-display.webp" alt="" width="660" height="660" fetchPriority="high" decoding="async" hidden="" style="position:absolute;inset:0"/></div><h1>篮球经理：征服联盟</h1></section><section class="launcher-guide" aria-label="云存档提醒"><b>请及时上传云存档</b><p class="launcher-cloud-save-summary">建议每赛季备份一次，避免本地进度丢失。</p><p class="launcher-cloud-save-copy">官方App清理数据、卸载重装、内核升级或同域存储空间被回收，都可能影响本地存档。请及时上传云存档，丢失后可从云端下载到本地。建议每赛季至少备份一次。</p><p class="launcher-cloud-save-copy">若 10 个云槽已满，删除不再需要的云档后再上传。其他失败原因请查看上传提示。</p><span class="launcher-cloud-save-details"><button type="button" class="help-tip-trigger" disabled="" title="说明：云存档说明" aria-label="查看云存档说明" aria-haspopup="dialog" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.35"></circle><path d="M7.9 7.5a2.15 2.15 0 0 1 4.2.6c0 1.45-2.1 1.55-2.1 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="13.8" r=".9" fill="currentColor"></circle></svg><span class="help-tip-label">查看说明</span></button></span></section><section class="launcher-actions"><button class="launcher-primary" data-testid="start-new-game" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="18" rx="4" stroke="currentColor" stroke-width="2"></rect><polygon points="10,8 16,12 10,16" fill="currentColor"></polygon></svg><span class="launcher-new-game-copy"><b>开始新游戏</b><small>新世代存档 · 24项能力</small></span></button><button disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3 7C3 5.89543 3.89543 5 5 5H9.58579C10.1162 5 10.625 5.21071 11 5.58579L12.4142 7H19C20.1046 7 21 7.89543 21 9V17C21 18.1046 20.1046 19 19 19H5C3.89543 19 3 18.1046 3 17V7Z" stroke="currentColor" stroke-width="2"></path><path d="M12 10V15M12 15L9.5 12.5M12 15L14.5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>读取存档</span></button><button class="launcher-dark" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M 12 4 A 8 8 0 1 1 5.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M 4 4 L 5.5 8 L 9.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><polygon points="10.5,10 14.5,12 10.5,14" fill="currentColor"></polygon></svg><span>继续上次进度</span></button><button type="button" class="launcher-exit" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M10 4H5v16h5M10 12h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>退出游戏</span></button></section><section class="launcher-announcement" aria-label="更新公告"><div class="launcher-announcement-summary"><span><b>更新公告 · 2026年11月23日</b><small>本次游戏优化和修复内容</small></span><button type="button" aria-haspopup="dialog" disabled="">查看详情</button></div></section><small class="launcher-version">从扩军开始，打造你的王朝</small></main>
-    </div>
     <div id="game-startup" class="launcher-loading-backdrop league-rollover-backdrop" role="status" aria-live="polite" aria-labelledby="game-startup-stage">
       <section class="launcher-loading-card league-rollover-card home-loading-card" aria-label="首页加载进度">
         <svg class="basketball-seam-loader" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
@@ -1935,12 +1042,14 @@ html[data-theme="light"] {
         <div class="startup-meter-heading"><span id="game-startup-status">开场准备中</span><span id="game-startup-count">0%</span></div>
         <progress id="game-startup-progress" max="100" value="0" aria-label="首页加载进度">0%</progress>
         <div class="startup-timing" aria-live="off"><span>已用时间 <span id="game-startup-elapsed">0.0 秒</span></span><span id="game-startup-hint">完成后自动进入</span></div>
-        <button id="game-startup-retry" type="button" hidden>重新载入</button>
-        <noscript>
-          <style>#game-startup .startup-meter-heading,#game-startup progress,#game-startup-message,#game-startup .startup-timing,#game-startup-stage{display:none}</style>
-          <p role="alert">请启用 JavaScript 后重新载入。已有存档不会被删除。</p>
-        </noscript>
+        <div class="startup-actions">
+          <button id="game-startup-retry" type="button" hidden>重新载入</button>
+          <button id="game-startup-exit" type="button" hidden>退出游戏</button>
+        </div>
       </section>
+    </div>
+    <div id="root">
+      <main class="launcher-shell home-screen startup-home-shell" data-home-landing="" style="background-image:linear-gradient(180deg, var(--theme-image-top, rgba(2, 6, 16, .28)) 0%, var(--theme-image-mid, rgba(2, 6, 16, .7)) 47%, var(--theme-image-bottom, rgba(2, 6, 16, .96)) 100%), url(&quot;./story/opening-arena.jpg&quot;)" aria-label="篮球经理：征服联盟" aria-busy="true"><section class="launcher-center"><div class="launcher-mark"><span id="game-startup-wordmark-text" role="img" aria-label="篮球经理：征服联盟" style="display:grid;place-content:center;width:100%;height:100%;color:var(--theme-text-main, #f5ce84);font-size:clamp(24px, 8vw, 48px);font-weight:900;text-align:center;position:absolute;inset:0">篮球经理<br/>征服联盟</span><img id="game-startup-logo" src="./branding/home-logo-display.webp" alt="" width="660" height="660" fetchPriority="high" decoding="async" hidden="" style="position:absolute;inset:0"/></div><h1>篮球经理：征服联盟</h1></section><section class="launcher-guide" aria-label="云存档提醒"><b>请及时上传云存档</b><p class="launcher-cloud-save-summary">建议每赛季备份一次，避免本地进度丢失。</p><p class="launcher-cloud-save-copy">官方App清理数据、卸载重装、内核升级或同域存储空间被回收，都可能影响本地存档。请及时上传云存档，丢失后可从云端下载到本地。建议每赛季至少备份一次。</p><p class="launcher-cloud-save-copy">若 10 个云槽已满，删除不再需要的云档后再上传。其他失败原因请查看上传提示。</p><span class="launcher-cloud-save-details"><button type="button" class="help-tip-trigger" disabled="" title="说明：云存档说明" aria-label="查看云存档说明" aria-haspopup="dialog" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.35"></circle><path d="M7.9 7.5a2.15 2.15 0 0 1 4.2.6c0 1.45-2.1 1.55-2.1 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="13.8" r=".9" fill="currentColor"></circle></svg><span class="help-tip-label">查看说明</span></button></span></section><section class="launcher-actions"><button class="launcher-primary" data-testid="start-new-game" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="18" rx="4" stroke="currentColor" stroke-width="2"></rect><polygon points="10,8 16,12 10,16" fill="currentColor"></polygon></svg><span class="launcher-new-game-copy"><b>开始新游戏</b><small>新世代存档 · 24项能力</small></span></button><button disabled="" aria-label="读取存档"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3 7C3 5.89543 3.89543 5 5 5H9.58579C10.1162 5 10.625 5.21071 11 5.58579L12.4142 7H19C20.1046 7 21 7.89543 21 9V17C21 18.1046 20.1046 19 19 19H5C3.89543 19 3 18.1046 3 17V7Z" stroke="currentColor" stroke-width="2"></path><path d="M12 10V15M12 15L9.5 12.5M12 15L14.5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>读取存档</span></button><button class="launcher-dark" disabled="" aria-label="继续上次进度"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M 12 4 A 8 8 0 1 1 5.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M 4 4 L 5.5 8 L 9.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><polygon points="10.5,10 14.5,12 10.5,14" fill="currentColor"></polygon></svg><span>继续上次进度</span></button><button type="button" class="launcher-exit" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M10 4H5v16h5M10 12h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>退出游戏</span></button></section><section class="launcher-announcement" aria-label="更新公告"><div class="launcher-announcement-summary"><span><b>更新公告 · 2026年12月2日</b><small>本次游戏优化和修复内容</small></span><button type="button" aria-haspopup="dialog" disabled="">查看详情</button></div></section><small class="launcher-version">从扩军开始，打造你的王朝</small></main>
     </div>
     <script data-game-startup>(function() {
 	/** Also serialized into generated classic scripts, before their first global access.
@@ -2077,11 +1186,9 @@ html[data-theme="light"] {
 		buildId: document.documentElement.getAttribute("data-startup-build") || "unknown"
 	};
 	var scriptIntegrity = {
-		"./assets/opening-rights-data.js": "sha256-Ep0L6O1bE7/6PJaMzH8djYV8m+RKuqTQkBgbUhlf8rA=",
-		"./assets/capability-data.js": "sha256-fmTk+6Wkp56RsQ+VV/LInKXAZbTemqKwzRgn+HSDDEY=",
-		"./assets/announcement-data.js": "sha256-wfvrTRtP4HiQP9rV2uGHq1M6VPQ+OkyHZu5RsirOV+4=",
+		"./assets/announcement-data.js": "sha256-Kz6pis8znSXo5hszmzgNJnpeR2sK95L7ORtBtIIWqKo=",
 		"./leaderboard/config.js": "sha256-HZwkfPFKOpatJCf9WGXHbnNxLsRBwTReOwHMkOsYs1A=",
-		"./assets/game.js": "sha256-oCMakH3ftoOLP60VY+N2JCumihm0cKGWtoj9HaOIZzM="
+		"./assets/game.js": "sha256-JFx5k+jAsFtSF2Ro59qPoXvFvTVPTXX3w7HOSbnyb8g="
 	};
 	var lastPersisted = 0;
 	var renderFailed = false;
@@ -2127,17 +1234,20 @@ html[data-theme="light"] {
 		}
 	}
 	// Weighted startup milestones; this is not a byte-download percentage.
-	function progress(value, stage, message) {
+	function updateMeter(value) {
 		startup.progress = value;
 		var count = document.getElementById("game-startup-count");
 		var meter = document.getElementById("game-startup-progress");
-		var label = document.getElementById("game-startup-stage");
-		var text = document.getElementById("game-startup-message");
 		if (count) count.textContent = value + "%";
 		if (meter) {
 			meter.setAttribute("value", String(value));
 			meter.textContent = value + "%";
 		}
+	}
+	function progress(value, stage, message) {
+		updateMeter(value);
+		var label = document.getElementById("game-startup-stage");
+		var text = document.getElementById("game-startup-message");
 		if (label) label.textContent = stage;
 		if (text) text.textContent = message;
 	}
@@ -2148,7 +1258,8 @@ html[data-theme="light"] {
 	startup.preparingSaves = function(value, stage, message) {
 		if (startup.phase !== "loading") return;
 		startup.preparingLocalSaves = true;
-		progress(Math.max(startup.progress, value), stage, message);
+		if (value < startup.progress) return;
+		progress(value, stage, message);
 	};
 	function clean(value, limit) {
 		return String(value || "").replace(/(https?:\/\/[^\s?#)]+)[?#]([^\s)]*)/g, function(_, path, query) {
@@ -2225,6 +1336,12 @@ html[data-theme="light"] {
 			}
 		}
 	} catch (_) {}
+	function revealStartupActions() {
+		var retry = document.getElementById("game-startup-retry");
+		var exit = document.getElementById("game-startup-exit");
+		if (retry) retry.hidden = false;
+		if (exit) exit.hidden = false;
+	}
 	function showFailure(message, renderFailure) {
 		if (renderFailed && !renderFailure) return;
 		if (startup.phase === "mounted" && !renderFailure) return;
@@ -2243,9 +1360,8 @@ html[data-theme="light"] {
 		if (stage) stage.textContent = renderFailure ? "页面显示出现异常" : "启动暂时中断";
 		if (hint) hint.textContent = "请重新载入";
 		var text = document.getElementById("game-startup-message");
-		var retry = document.getElementById("game-startup-retry");
 		if (text) text.textContent = message;
-		if (retry) retry.hidden = false;
+		revealStartupActions();
 	}
 	startup.record = function(kind, message, source, stack, details) {
 		try {
@@ -2417,15 +1533,16 @@ html[data-theme="light"] {
 			return false;
 		}
 	}
-	function retryFailedWorker(target) {
+	function retryFailedDependency(target) {
 		if (entryAccepted || entryBlocked || renderFailed || startup.phase !== "loading" || !target.defer || target.async) return;
-		var match = /\/assets\/(worker-(?:codec|simulation)-[a-f0-9]{16}\.js)$/.exec(target.src || "");
+		var match = /\/assets\/(?:(worker-(?:codec|simulation)-[a-f0-9]{16}\.js)|((?:capability-data|opening-rights-data|announcement-data|roster-data)\.js)\?v=[^&#]+)$/.exec(target.src || "");
 		if (!match) return;
-		var source = "./assets/" + match[1];
-		if (!scriptIntegrity[source] || new URL(source, document.baseURI).href !== target.src) return;
+		var path = "./assets/" + (match[1] || match[2]);
+		var source = match[1] ? path : path + "?v=" + startup.buildId;
+		if (!scriptIntegrity[path] || new URL(source, document.baseURI).href !== target.src) return;
 		var entry = document.getElementById("game-entry");
-		// This original request already failed. Recover while game.js is still
-		// loading; prepareEntry will reuse the attempt and check registration.
+		// Recover alongside game.js. prepareEntry reuses the same attempt
+		// and validates all registrations before launching the game.
 		retryAsset(source, target.nonce || entry && entry.nonce);
 	}
 	function prepareEntry(assets, run, nonce) {
@@ -2485,6 +1602,7 @@ html[data-theme="light"] {
 	}
 	startup.runEntry = function(buildId, assets, run) {
 		if (entryAccepted || entryBlocked || renderFailed || startup.phase === "mounted") return;
+		reportRegisteredScripts();
 		var entry = document.currentScript;
 		var expectedBuild = document.documentElement.getAttribute("data-startup-build");
 		startup.buildId = expectedBuild || buildId;
@@ -2566,9 +1684,31 @@ html[data-theme="light"] {
 			if (entry) retryEntry(entry, entry.src);
 		}
 	}
+	var dataBuildKeys = {
+		"capability-data": "capability",
+		"opening-rights-data": "openingRights",
+		"announcement-data": "announcements",
+		"roster-data": "roster"
+	};
+	var criticalScripts = document.documentElement.getAttribute("data-game-platform") === "taptap" ? [] : Object.keys(scriptIntegrity).map(function(path) {
+		return /^\.\/assets\/(?:(capability-data|opening-rights-data|announcement-data|roster-data)|worker-(codec|simulation)-[a-f0-9]{16})\.js$/.exec(path);
+	}).filter(Boolean);
+	function reportRegisteredScripts() {
+		if (!criticalScripts.length || startup.phase !== "loading" || startup.progress >= 75) return;
+		var builds = window.__NBA_STARTUP_DATA_BUILDS__ || {};
+		var workers = window.__NBA_LOCAL_WORKER_PAYLOADS__ || {};
+		var completed = criticalScripts.filter(function(script) {
+			if (script[1]) return builds[dataBuildKeys[script[1]]] === startup.buildId;
+			var worker = workers[script[2]];
+			return worker && worker.build === startup.buildId && typeof worker.source === "string" && worker.source.length > 0;
+		}).length;
+		var value = 15 + Math.floor(60 * completed / criticalScripts.length);
+		if (value > startup.progress) updateMeter(value);
+	}
 	document.addEventListener("load", function(event) {
 		var target = event.target;
 		if (!target || target.tagName !== "SCRIPT") return;
+		reportRegisteredScripts();
 		if (pendingEntryPreparation) pendingEntryPreparation();
 		// Configuration may arrive after the one-shot deadline while a later
 		// deferred worker still holds DOM ready. Resume the same bounded retry.
@@ -2591,7 +1731,7 @@ html[data-theme="light"] {
 			}
 			if (target.tagName === "SCRIPT") {
 				settleScript(target);
-				retryFailedWorker(target);
+				retryFailedDependency(target);
 			}
 			return;
 		}
@@ -2618,10 +1758,19 @@ html[data-theme="light"] {
 				var otherEntry = acceptedEntry === entryRetryScript ? entry : entryRetryScript;
 				if (entryRetryScript && otherEntry && (failedUrl === otherEntry.src || !failed.search && !settledScripts.has(otherEntry))) return;
 			}
+			if (errorSource && !entryAccepted) {
+				var originals = document.querySelectorAll("script[defer][src]");
+				for (var index = 0; index < originals.length; index++) {
+					if (originals[index].src === errorSource) {
+						retryFailedDependency(originals[index]);
+						break;
+					}
+				}
+			}
 		}
 		// A failed data script still reports its error. The entry checks its
 		// registration and owns the retry, even if the tag fired "load".
-		if (!/(?:\/leaderboard\/config\.js|\/theme-preference\.js|\/assets\/(?:capability-data|opening-rights-data|announcement-data|worker-(?:codec|simulation)-[a-f0-9]{16})\.js|\/(?:retired-portraits|historical-intros)\/chunk-\d+\.js)(?:[?#]|$)/.test(errorSource)) {
+		if (!/(?:\/leaderboard\/config\.js|\/theme-preference\.js|\/assets\/(?:capability-data|opening-rights-data|announcement-data|roster-data|worker-(?:codec|simulation)-[a-f0-9]{16})\.js|\/(?:retired-portraits|historical-intros)\/chunk-\d+\.js)(?:[?#]|$)/.test(errorSource)) {
 			showFailure("游戏启动出现异常，可以重新载入。已有存档仍保留。");
 		}
 	}, true);
@@ -2631,27 +1780,36 @@ html[data-theme="light"] {
 		details.reasonType = typeof reason;
 		startup.record("promise", typeof reason === "string" ? reason : message || "异步任务异常", failureSource(reason), failureText(reason, "stack"), details);
 	});
+	function showSlowNotice() {
+		if (startup.phase !== "loading") return;
+		var retry = document.getElementById("game-startup-retry");
+		if (retry && !retry.hidden) return;
+		var text = document.getElementById("game-startup-message");
+		if (text) text.textContent = startup.preparingLocalSaves ? "首次整理存档列表用时较长，可以继续等待，或重新载入；已有存档仍保留。" : "载入用时较长，请检查网络。可以继续等待，或重新载入；已有存档仍保留。";
+		revealStartupActions();
+	}
 	var timer = setTimeout(function() {
 		if (startup.phase !== "loading") return;
-		var text = document.getElementById("game-startup-message");
-		var retry = document.getElementById("game-startup-retry");
-		if (text) text.textContent = startup.preparingLocalSaves ? "首次整理存档列表用时较长，可以继续等待，或重新载入；已有存档仍保留。" : "载入用时较长，请检查网络。可以继续等待，或重新载入；已有存档仍保留。";
-		if (retry) retry.hidden = false;
+		showSlowNotice();
 		// A pending deferred request can hold both its own error and DOM ready.
 		// Reuse the bounded, integrity-checked recovery after the normal wait.
 		slowLoadReached = true;
 		recoverSlowEntry();
 	}, 2e4);
+	var noticeTimer = setTimeout(showSlowNotice, 7e3);
 	startup.showRenderFailure = function() {
 		showFailure("已保存的进度仍保留，重新载入后可继续。未保存的进度可能丢失。", true);
 	};
 	startup.complete = function() {
 		if (renderFailed) return;
+		var styles = document.getElementById && document.getElementById("game-styles");
+		if (styles && styles.media === "print") styles.media = "all";
 		startup.phase = "mounted";
 		startup.mountedAt = Date.now();
 		progress(100, "准备就绪", "球馆已就绪，即将进入主界面。");
 		stopClock();
 		clearTimeout(timer);
+		clearTimeout(noticeTimer);
 		setTimeout(function() {
 			if (startup.phase !== "mounted") return;
 			var screen = document.getElementById("game-startup");
@@ -2660,9 +1818,48 @@ html[data-theme="light"] {
 			if (typeof window.dispatchEvent === "function") window.dispatchEvent(new Event("nba-manager:startup-visible"));
 		}, 120);
 	};
+	(function() {
+		var styles = document.getElementById("game-styles");
+		if (!styles || styles.media !== "print") return;
+		var activateStyles = function() {
+			if (styles.media === "print") styles.media = "all";
+		};
+		if (styles.sheet) {
+			activateStyles();
+			return;
+		}
+		if (typeof styles.addEventListener === "function") {
+			styles.addEventListener("load", activateStyles, { once: true });
+			styles.addEventListener("error", activateStyles, { once: true });
+		}
+	})();
 	progress(15, "正在载入游戏核心", "正在载入篮球经理，请稍候…");
 	document.getElementById("game-startup-retry").onclick = function() {
 		window.location.reload();
+	};
+	var exitButton = document.getElementById("game-startup-exit");
+	if (exitButton) exitButton.onclick = function() {
+		if (exitButton.disabled) return;
+		var text = document.getElementById("game-startup-message");
+		function finishExit(message) {
+			exitButton.disabled = false;
+			if (message && text && startup.phase !== "mounted") text.textContent = message;
+		}
+		try {
+			var sdk = window.ColorboxAI;
+			if (!sdk || typeof sdk.closeWebview !== "function") {
+				finishExit("当前页面可以从浏览器或 App 关闭。");
+				return;
+			}
+			exitButton.disabled = true;
+			Promise.resolve(sdk.closeWebview({ channel: "bridge" })).then(function(response) {
+				finishExit(response && response.code === 200 ? "" : response && response.message || "暂时无法退出，请重试。");
+			}, function() {
+				finishExit("暂时无法退出，请重试。");
+			});
+		} catch (_) {
+			finishExit("暂时无法退出，请重试。");
+		}
 	};
 	(function() {
 		var logo = document.getElementById("game-startup-logo");
@@ -2679,8 +1876,11 @@ html[data-theme="light"] {
 	})();
 })();
 </script>
-  <script src="./comic.js?build=f1030d805bd8"></script>
-<script src="./poster-fallback.js?build=f1030d805bd8"></script>
+    <noscript>
+      <p role="alert" style="padding:24px;color:var(--color-text-main,#effaff)">请启用 JavaScript 后重新载入。已有存档不会被删除。</p>
+    </noscript>
+  <script src="./comic.js?build=36249734172a"></script>
+<script src="./poster-fallback.js?build=36249734172a"></script>
 <script src="./vendor/lamps/game-progress-bridge.js"></script>
 <script src="./vendor/lamps/game-progress-platform.js"></script>
 <script src="./vendor/lamps/game-leaderboard-bridge.js"></script>
@@ -2688,7 +1888,7 @@ html[data-theme="light"] {
 <script src="./vendor/lamps/game-rewarded-video-bridge.js"></script>
 <script src="./vendor/lamps/game-rewarded-video-platform.js"></script>
 <script src="./vendor/lamps/integration.js"></script>
-<script src="./tutorial-steps.js?build=f1030d805bd8"></script>
-<script src="./tutorial.js?build=f1030d805bd8"></script>
+<script src="./tutorial-steps.js?build=36249734172a"></script>
+<script src="./tutorial.js?build=36249734172a"></script>
 </body>
 </html>

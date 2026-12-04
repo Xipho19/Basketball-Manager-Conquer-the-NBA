@@ -187,6 +187,11 @@ html.comic-skin .launcher-shell::before {
   mix-blend-mode: screen;
   z-index: 0;
 }
+/* Home launcher: remove the bottom exit button. */
+html.comic-skin .launcher-shell .launcher-exit {
+  display: none !important;
+}
+
 html.comic-skin .launcher-shell > * {
   position: relative;
   z-index: 1;
@@ -2078,9 +2083,36 @@ html.comic-skin .bm-poster-goto-lineup {
 
 /* Remove all player photos globally; names and data stay untouched. */
 html.comic-skin [style*="player-portraits"],
+html.comic-skin [style*="retired-portraits"],
+html.comic-skin [style*="custom-portraits"],
 html.comic-skin [style*="nba-atlas"],
 html.comic-skin img[src*="player-portraits"],
+html.comic-skin img[src*="retired-portraits"],
+html.comic-skin img[src*="custom-portraits"],
 html.comic-skin img[src*="nba-atlas"] {
   background-image: none !important;
   visibility: hidden !important;
+}
+
+/* Player avatar containers can also use runtime data URLs or sprite crops,
+   so kill the artwork by class as well. Team badges are excluded. */
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]),
+html.comic-skin [class*="portrait"] {
+  background-image: none !important;
+}
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) img,
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) canvas,
+html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]) svg,
+html.comic-skin [class*="portrait"] img,
+html.comic-skin [class*="portrait"] canvas,
+html.comic-skin [class*="portrait"] svg,
+html.comic-skin img[class*="avatar"]:not([class*="team"]):not([class*="award-team"]),
+html.comic-skin img[class*="portrait"] {
+  visibility: hidden !important;
+}
+
+/* Season-opening silhouette and team statues also depict players. */
+html.comic-skin .season-opening-photo,
+html.comic-skin .team-statue-art {
+  background-image: none !important;
 }

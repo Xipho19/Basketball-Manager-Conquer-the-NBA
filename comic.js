@@ -212,7 +212,8 @@
     /* The native cloud save is a Hupu service; Lamps cloud lives in
        Settings → 云存档. Hide its launcher help entry too. */
     var cloudEntries = document.querySelectorAll(
-      ".launcher-cloud-save-summary, .launcher-cloud-save-details"
+      ".launcher-cloud-save-summary, .launcher-cloud-save-details, " +
+        '.launcher-guide[aria-label*="云存档"]'
     );
     for (var c = 0; c < cloudEntries.length; c++) {
       cloudEntries[c].style.setProperty("display", "none", "important");

@@ -32,7 +32,7 @@
     bar.style.cssText = "display:flex;gap:10px;align-items:center;";
 
     var hint = document.createElement("span");
-    hint.textContent = "请截图分享";
+    hint.textContent = "截图保存";
     hint.style.cssText =
       "background:#e01b24;color:#fff;border:3px solid #111;box-shadow:4px 4px 0 #111;" +
       "padding:9px 18px;font-weight:900;border-radius:0;" +
