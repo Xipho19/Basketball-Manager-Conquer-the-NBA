@@ -253,6 +253,38 @@
     }
   }
 
+  function hideDeveloperContact() {
+    /* Remove developer contact / QR / community entries. They are not part
+       of this build, and their dialogs contain free-text feedback fields. */
+    var containers = document.querySelectorAll(
+      ".help-tip-dialog, .help-tip-content, .feedback-community, .team-name-post-notice, " +
+        '[aria-label*="开发者"], [aria-label*="二维码"], [aria-label*="反馈"]'
+    );
+    for (var i = 0; i < containers.length; i++) {
+      containers[i].style.setProperty("display", "none", "important");
+      containers[i].setAttribute("aria-hidden", "true");
+      containers[i].setAttribute("tabindex", "-1");
+    }
+    var buttons = document.querySelectorAll(
+      "button, [role='button'], .launcher-guide, .launcher-action"
+    );
+    for (var j = 0; j < buttons.length; j++) {
+      var label = (buttons[j].textContent || "").replace(/\s+/g, "");
+      if (
+        label.indexOf("反馈与入群") >= 0 ||
+        label.indexOf("添加开发者") >= 0 ||
+        label.indexOf("开发者扫码") >= 0 ||
+        label.indexOf("交流群") >= 0 ||
+        label.indexOf("投稿球队") >= 0 ||
+        label.indexOf("投稿队名") >= 0
+      ) {
+        buttons[j].style.setProperty("display", "none", "important");
+        buttons[j].setAttribute("aria-hidden", "true");
+        buttons[j].setAttribute("tabindex", "-1");
+      }
+    }
+  }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", apply);
   } else {
@@ -284,6 +316,7 @@
       cleanTeamNameContribution();
       hideSaveProblemEntry();
       hideNativeCloudSave();
+      hideDeveloperContact();
       disableFreeText();
       hidePlayerWatch();
       enhancePosterError();

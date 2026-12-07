@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-startup-build="source-7acf819a44ac2250" lang="zh-CN" data-startup-loading>
+<html data-startup-build="source-bca09cae6cfe9c40" lang="zh-CN" data-startup-loading>
   <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; worker-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"><script>/* 本地离线镜像：拦截阻塞式 alert（云端能力不可用提示），改为控制台警告 */
 (function () {
@@ -11,13 +11,13 @@
   try { window.localStorage.setItem('basketball-manager:ui-theme', 'dark'); } catch (e) {}
 })();</script>
 
-<meta name="nba-career-data-integrity" content='{"capability":"sha256-WEW3cwUXqWeZ/Ghpcrm9w9xumSTZCR0inMwZePormxk=","openingRights":"sha256-geIcvtiIPcefQNL9fYus/gEmlOhLqrZd/h5esMdD8co=","roster":"sha256-tAR4ufN9qgejiRCF5OhEeeXaMJgn9jG6bGKWXrO+UWg="}'>
-    <script defer src="./assets/announcement-data.js?v=source-7acf819a44ac2250"></script>
+<meta name="nba-career-data-integrity" content='{"capability":"sha256-UJBD/OxIl0i1AyQQDBFxXIzWo/6DIqB39DNQSU5qojw=","openingRights":"sha256-QuG5HaF35gK8LbpDVekl1u7XmRYW5iXg4fUCxGmTdFI=","roster":"sha256-w5rK+k3odgZb8ZyVBQgXB0Y0qj8OHCmA2b3shriHnAs="}'>
+    <script defer src="./assets/announcement-data.js?v=source-bca09cae6cfe9c40"></script>
 
     <meta charset="UTF-8" />
 <link rel="preload" as="image" href="./branding/home-logo-display.webp" fetchPriority="high"/>
 <link rel="preload" as="image" href="./story/opening-arena.jpg">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#060911" />
     <script defer src="./leaderboard/config.js"></script>
     <style data-theme-palette>
@@ -33,6 +33,7 @@ html[data-theme="light"] .season-command-date-strip .win em {
 
 :root {
   --app-safe-top: 0px;
+  --app-safe-bottom: 0px;
   --color-canvas: #060911;
   --color-shell: #080d1b;
   --color-card: #101830;
@@ -58,7 +59,10 @@ html[data-theme="light"] .season-command-date-strip .win em {
 }
 
 @supports (padding-top: env(safe-area-inset-top, 0px)) {
-  :root { --app-safe-top: env(safe-area-inset-top, 0px); }
+  :root {
+    --app-safe-top: env(safe-area-inset-top, 0px);
+    --app-safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
 }
 
 html[data-theme="light"] {
@@ -716,9 +720,28 @@ html[data-theme="light"] {
 		root.style.setProperty("--app-safe-top", "0px");
 		return;
 	}
+	// The Hupu package leaves native top spacing to its container. Keep only
+	// the browser's real inset; TapTap retains the fullscreen adaptation below.
+	var isTapTap = typeof root.getAttribute === "function" && root.getAttribute("data-game-platform") === "taptap";
+	if (!isTapTap) {
+		root.style.setProperty("--app-safe-top", "env(safe-area-inset-top, 0px)");
+		root.setAttribute("data-fullscreen-safe-top-status", "host-managed");
+		return;
+	}
 	var settled = false;
 	var queried = false;
 	var timers = [];
+	function applyInset(property, envName, px) {
+		var combined = "max(" + px + "px, env(" + envName + ", 0px))";
+		if (window.CSS && typeof window.CSS.supports === "function" && window.CSS.supports("padding-top", combined)) {
+			root.style.setProperty(property, combined);
+		} else if (px > 0) {
+			root.style.setProperty(property, px + "px");
+		}
+	}
+	function validPx(value, max) {
+		return typeof value === "number" && Number.isFinite(value) && value >= 0 && value <= max ? value : 0;
+	}
 	function finish() {
 		settled = true;
 		timers.forEach(clearTimeout);
@@ -727,33 +750,102 @@ html[data-theme="light"] {
 		document.removeEventListener("load", scriptLoaded, true);
 		window.removeEventListener("load", readSafeTop);
 	}
-	function readSafeTop() {
-		if (settled || !window.ColorboxAI || typeof window.ColorboxAI.getFullscreenSafeTop !== "function") return;
-		queried = true;
-		// Once the method exists, only lifecycle events and bounded timers retry it.
-		document.removeEventListener("load", scriptLoaded, true);
-		var top = 0;
-		var status = "unavailable";
-		try {
-			var value = window.ColorboxAI.getFullscreenSafeTop();
-			if (typeof value === "number" && Number.isFinite(value) && value >= 0) {
-				top = value;
-				status = top > 0 ? "ready" : "zero";
+	function readTapSafeArea() {
+		var tap = window.tap;
+		var info = null;
+		var menu = null;
+		if (tap) {
+			try {
+				if (typeof tap.getWindowInfo === "function") info = tap.getWindowInfo();
+				else if (typeof tap.getSystemInfoSync === "function") info = tap.getSystemInfoSync();
+			} catch (_) {}
+			try {
+				if (typeof tap.getMenuButtonBoundingClientRect === "function") menu = tap.getMenuButtonBoundingClientRect();
+			} catch (_) {}
+		}
+		var ua = window.navigator && window.navigator.userAgent || "";
+		var isIOS = /iPhone|iPad|iPod/i.test(ua) || window.navigator && window.navigator.platform === "MacIntel" && window.navigator.maxTouchPoints > 1;
+		var isAndroid = /Android/i.test(ua);
+		var sw = window.screen && window.screen.width || window.innerWidth || 0;
+		var sh = window.screen && window.screen.height || window.innerHeight || 0;
+		var iw = window.innerWidth || sw;
+		var ih = window.innerHeight || sh;
+		var portrait = ih >= iw;
+		var longEdge = Math.max(sw, sh, iw, ih);
+		var isNotchedIPhone = isIOS && /iPhone/i.test(ua) && longEdge >= 812;
+		var fallbackTop = 0;
+		var fallbackBottom = 0;
+		if (isIOS) {
+			if (portrait) {
+				fallbackTop = isNotchedIPhone ? 96 : 60;
+				fallbackBottom = isNotchedIPhone ? 20 : 0;
+			} else {
+				fallbackTop = 48;
+				fallbackBottom = isNotchedIPhone ? 16 : 0;
 			}
-		} catch (_) {
-			status = "error";
+		} else if (isAndroid && (/TapTap/i.test(ua) || tap)) {
+			fallbackTop = portrait ? 80 : 48;
 		}
-		// Host and browser values describe the same top obstruction. Use the larger one.
-		var combined = "max(" + top + "px, env(safe-area-inset-top, 0px))";
-		if (window.CSS && typeof window.CSS.supports === "function" && window.CSS.supports("padding-top", combined)) {
-			root.style.setProperty("--app-safe-top", combined);
-		} else if (top > 0) {
-			root.style.setProperty("--app-safe-top", top + "px");
+		var statusBar = info ? validPx(info.statusBarHeight, 120) : 0;
+		var safeTop = info && info.safeArea ? validPx(info.safeArea.top, 120) : 0;
+		var safeAreaHeight = info && info.safeArea ? validPx(info.safeArea.height, 4e3) : 0;
+		var capsuleBottom = menu ? validPx(menu.bottom, 180) : 0;
+		var winHeight = info ? validPx(info.windowHeight, 4e3) || validPx(info.screenHeight, 4e3) : 0;
+		var safeBottomEdge = info && info.safeArea ? validPx(info.safeArea.bottom, 4e3) : 0;
+		if (safeTop > 0 && safeAreaHeight > 0 && safeBottomEdge > 0 && Math.abs(safeBottomEdge - safeAreaHeight) <= 2 && safeTop + safeAreaHeight <= winHeight + 2) {
+			// Some mini-game iOS bridges report safeArea.height in safeArea.bottom.
+			safeBottomEdge = safeTop + safeAreaHeight;
 		}
-		root.setAttribute("data-fullscreen-safe-top", String(top));
-		root.setAttribute("data-fullscreen-safe-top-status", status);
-		// Zero also means "not available yet" in the SDK contract.
-		if (top > 0) finish();
+		var rawSdkBottom = winHeight > 0 && safeBottomEdge > 0 && safeBottomEdge < winHeight ? Math.round(winHeight - safeBottomEdge) : 0;
+		// Home-indicator / gesture-bar insets never exceed 38px; larger diffs indicate a host coordinate mismatch.
+		var sdkBottom = rawSdkBottom > 0 && rawSdkBottom <= 38 ? Math.min(24, rawSdkBottom) : fallbackBottom;
+		// .game-chrome already reserves internal vertical centering padding above its buttons.
+		var sdkTop = capsuleBottom > 0 ? Math.ceil(capsuleBottom) : Math.max(statusBar, safeTop) > 0 ? Math.ceil(Math.max(statusBar, safeTop) + 34) : 0;
+		if (sdkTop > 0) {
+			applyInset("--app-safe-top", "safe-area-inset-top", sdkTop);
+			if (sdkBottom > 0) applyInset("--app-safe-bottom", "safe-area-inset-bottom", sdkBottom);
+			root.setAttribute("data-fullscreen-safe-top", String(sdkTop));
+			root.setAttribute("data-fullscreen-safe-bottom", String(sdkBottom));
+			root.setAttribute("data-fullscreen-safe-top-status", "ready");
+			finish();
+			return true;
+		}
+		// TapTap iOS/Android H5 WebViews may not expose CSS env(safe-area-inset-*) or tap.getMenuButtonBoundingClientRect.
+		if (fallbackTop > 0) {
+			applyInset("--app-safe-top", "safe-area-inset-top", fallbackTop);
+			if (fallbackBottom > 0) applyInset("--app-safe-bottom", "safe-area-inset-bottom", fallbackBottom);
+			root.setAttribute("data-fullscreen-safe-top", String(fallbackTop));
+			root.setAttribute("data-fullscreen-safe-bottom", String(fallbackBottom));
+			root.setAttribute("data-fullscreen-safe-top-status", "fallback");
+		}
+		return false;
+	}
+	function readSafeTop() {
+		if (settled) return;
+		if (window.ColorboxAI && typeof window.ColorboxAI.getFullscreenSafeTop === "function") {
+			queried = true;
+			// Once the method exists, only lifecycle events and bounded timers retry it.
+			document.removeEventListener("load", scriptLoaded, true);
+			var top = 0;
+			var status = "unavailable";
+			try {
+				var value = window.ColorboxAI.getFullscreenSafeTop();
+				if (typeof value === "number" && Number.isFinite(value) && value >= 0) {
+					top = value;
+					status = top > 0 ? "ready" : "zero";
+				}
+			} catch (_) {
+				status = "error";
+			}
+			// Host and browser values describe the same top obstruction. Use the larger one.
+			applyInset("--app-safe-top", "safe-area-inset-top", top);
+			root.setAttribute("data-fullscreen-safe-top", String(top));
+			root.setAttribute("data-fullscreen-safe-top-status", status);
+			// Zero also means "not available yet" in the SDK contract.
+			if (top > 0) finish();
+			return;
+		}
+		if (isTapTap) readTapSafeArea();
 	}
 	function scriptLoaded(event) {
 		if (event.target && event.target.tagName === "SCRIPT") readSafeTop();
@@ -831,7 +923,7 @@ html[data-theme="light"] {
 .launcher-shell.home-screen {
   position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
   width: 100%; max-width: none; height: 100vh; height: 100dvh; min-height: 100vh; min-height: 100dvh; max-height: none;
-  margin: 0; padding: max(clamp(24px,4.5vh,50px),var(--app-safe-top,env(safe-area-inset-top))) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));
+  margin: 0; padding: max(clamp(24px,4.5vh,50px),var(--app-safe-top,env(safe-area-inset-top))) max(24px,env(safe-area-inset-right)) max(24px,var(--app-safe-bottom,env(safe-area-inset-bottom))) max(24px,env(safe-area-inset-left));
   overflow-x: hidden; overflow-y: auto; color: var(--theme-text-main, #e2f1ff); border: 0; border-radius: 0;
   background-color: var(--theme-shell, #060911); background-position: center; background-size: cover; box-shadow: none;
   font: 16px/normal -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-synthesis: none; text-rendering: optimizeLegibility;
@@ -862,7 +954,8 @@ html[data-theme="light"] {
 .launcher-shell.home-screen .launcher-version { position: static; z-index: 1; bottom: auto; margin-top: 16px; flex: 0 0 auto; color: var(--theme-text-secondary, #5c7b99); font-size: 8px; letter-spacing: .07em; }
 .launcher-shell.home-screen [hidden] { display: none !important; }
 
-/* Let the logo yield space before any copy, actions or footer can be clipped. */
+/* Fit the Hupu landing page inside the viewport already reserved by its shell.
+   The logo yields space before any copy, actions or footer can be clipped. */
 @media (min-height: 500px) {
   html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] {
     padding-top: max(10px,min(clamp(24px,4.5vh,50px),calc(100vh - 754px)),var(--app-safe-top,env(safe-area-inset-top)));
@@ -907,15 +1000,11 @@ html[data-theme="light"] {
   html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] .launcher-announcement, html:not([data-game-platform="taptap"]) .home-screen[data-home-landing] .launcher-version { margin-top: 4px; }
 }
 
-html[data-fullscreen-safe-top-status="ready"]:not([data-game-platform="taptap"]) .home-screen[data-home-landing] {
-  overflow-y: auto;
-}
-
 </style>
     
     
-    <script defer src="./assets/game.js?v=source-7acf819a44ac2250&skin=orig1&build=36249734172a" id="game-entry"></script>
-    <link rel="stylesheet" href="./assets/game.css?build=36249734172a" media="print" id="game-styles"><noscript><link rel="stylesheet" href="./assets/game.css?build=36249734172a"></noscript>
+    <script defer src="./assets/game.js?v=source-bca09cae6cfe9c40&skin=orig1&build=c422c9bb88d0" id="game-entry"></script>
+    <link rel="stylesheet" href="./assets/game.css?build=c422c9bb88d0" media="print" id="game-styles"><noscript><link rel="stylesheet" href="./assets/game.css?build=c422c9bb88d0"></noscript>
   <style id="colorbox-selection-styles">
     body { user-select: none; -webkit-user-select: none; }
     input, textarea { user-select: text; -webkit-user-select: text; }
@@ -971,7 +1060,7 @@ html[data-fullscreen-safe-top-status="ready"]:not([data-game-platform="taptap"])
       window.ColorboxAI.bbsConfig.get = getBbsConfig;
     })();</script>
 
-<link rel="stylesheet" href="./comic.css?build=36249734172a">
+<link rel="stylesheet" href="./comic.css?build=c422c9bb88d0">
 <link rel="stylesheet" href="./vendor/lamps/integration.css">
 <style id="bm-hide-player-art">
 html.comic-skin [class*="avatar"]:not([class*="team"]):not([class*="award-team"]),
@@ -995,7 +1084,7 @@ html.comic-skin img[src*="nba-atlas"] { background-image: none !important; visib
 html.comic-skin .season-opening-photo,
 html.comic-skin .team-statue-art { background-image: none !important; }
 </style>
-<link rel="stylesheet" href="./tutorial.css?build=36249734172a">
+<link rel="stylesheet" href="./tutorial.css?build=c422c9bb88d0">
 </head>
   <body>
     <!-- Previous standalone startup screen retained for reference; intentionally not rendered.
@@ -1049,7 +1138,7 @@ html.comic-skin .team-statue-art { background-image: none !important; }
       </section>
     </div>
     <div id="root">
-      <main class="launcher-shell home-screen startup-home-shell" data-home-landing="" style="background-image:linear-gradient(180deg, var(--theme-image-top, rgba(2, 6, 16, .28)) 0%, var(--theme-image-mid, rgba(2, 6, 16, .7)) 47%, var(--theme-image-bottom, rgba(2, 6, 16, .96)) 100%), url(&quot;./story/opening-arena.jpg&quot;)" aria-label="篮球经理：征服联盟" aria-busy="true"><section class="launcher-center"><div class="launcher-mark"><span id="game-startup-wordmark-text" role="img" aria-label="篮球经理：征服联盟" style="display:grid;place-content:center;width:100%;height:100%;color:var(--theme-text-main, #f5ce84);font-size:clamp(24px, 8vw, 48px);font-weight:900;text-align:center;position:absolute;inset:0">篮球经理<br/>征服联盟</span><img id="game-startup-logo" src="./branding/home-logo-display.webp" alt="" width="660" height="660" fetchPriority="high" decoding="async" hidden="" style="position:absolute;inset:0"/></div><h1>篮球经理：征服联盟</h1></section><section class="launcher-guide" aria-label="云存档提醒"><b>请及时上传云存档</b><p class="launcher-cloud-save-summary">建议每赛季备份一次，避免本地进度丢失。</p><p class="launcher-cloud-save-copy">官方App清理数据、卸载重装、内核升级或同域存储空间被回收，都可能影响本地存档。请及时上传云存档，丢失后可从云端下载到本地。建议每赛季至少备份一次。</p><p class="launcher-cloud-save-copy">若 10 个云槽已满，删除不再需要的云档后再上传。其他失败原因请查看上传提示。</p><span class="launcher-cloud-save-details"><button type="button" class="help-tip-trigger" disabled="" title="说明：云存档说明" aria-label="查看云存档说明" aria-haspopup="dialog" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.35"></circle><path d="M7.9 7.5a2.15 2.15 0 0 1 4.2.6c0 1.45-2.1 1.55-2.1 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="13.8" r=".9" fill="currentColor"></circle></svg><span class="help-tip-label">查看说明</span></button></span></section><section class="launcher-actions"><button class="launcher-primary" data-testid="start-new-game" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="18" rx="4" stroke="currentColor" stroke-width="2"></rect><polygon points="10,8 16,12 10,16" fill="currentColor"></polygon></svg><span class="launcher-new-game-copy"><b>开始新游戏</b><small>新世代存档 · 24项能力</small></span></button><button disabled="" aria-label="读取存档"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3 7C3 5.89543 3.89543 5 5 5H9.58579C10.1162 5 10.625 5.21071 11 5.58579L12.4142 7H19C20.1046 7 21 7.89543 21 9V17C21 18.1046 20.1046 19 19 19H5C3.89543 19 3 18.1046 3 17V7Z" stroke="currentColor" stroke-width="2"></path><path d="M12 10V15M12 15L9.5 12.5M12 15L14.5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>读取存档</span></button><button class="launcher-dark" disabled="" aria-label="继续上次进度"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M 12 4 A 8 8 0 1 1 5.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M 4 4 L 5.5 8 L 9.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><polygon points="10.5,10 14.5,12 10.5,14" fill="currentColor"></polygon></svg><span>继续上次进度</span></button><button type="button" class="launcher-exit" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M10 4H5v16h5M10 12h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>退出游戏</span></button></section><section class="launcher-announcement" aria-label="更新公告"><div class="launcher-announcement-summary"><span><b>更新公告 · 2026年12月2日</b><small>本次游戏优化和修复内容</small></span><button type="button" aria-haspopup="dialog" disabled="">查看详情</button></div></section><small class="launcher-version">从扩军开始，打造你的王朝</small></main>
+      <main class="launcher-shell home-screen startup-home-shell" data-home-landing="" style="background-image:linear-gradient(180deg, var(--theme-image-top, rgba(2, 6, 16, .28)) 0%, var(--theme-image-mid, rgba(2, 6, 16, .7)) 47%, var(--theme-image-bottom, rgba(2, 6, 16, .96)) 100%), url(&quot;./story/opening-arena.jpg&quot;)" aria-label="篮球经理：征服联盟" aria-busy="true"><section class="launcher-center"><div class="launcher-mark"><span id="game-startup-wordmark-text" role="img" aria-label="篮球经理：征服联盟" style="display:grid;place-content:center;width:100%;height:100%;color:var(--theme-text-main, #f5ce84);font-size:clamp(24px, 8vw, 48px);font-weight:900;text-align:center;position:absolute;inset:0">篮球经理<br/>征服联盟</span><img id="game-startup-logo" src="./branding/home-logo-display.webp" alt="" width="660" height="660" fetchPriority="high" decoding="async" hidden="" style="position:absolute;inset:0"/></div><h1>篮球经理：征服联盟</h1></section><section class="launcher-guide" aria-label="云存档提醒"><b>请及时上传云存档</b><p class="launcher-cloud-save-summary">建议每赛季备份一次，避免本地进度丢失。</p><p class="launcher-cloud-save-copy">官方App清理数据、卸载重装、内核升级或同域存储空间被回收，都可能影响本地存档。请及时上传云存档，丢失后可从云端下载到本地。建议每赛季至少备份一次。</p><p class="launcher-cloud-save-copy">若 10 个云槽已满，删除不再需要的云档后再上传。其他失败原因请查看上传提示。</p><span class="launcher-cloud-save-details"><button type="button" class="help-tip-trigger" disabled="" title="说明：云存档说明" aria-label="查看云存档说明" aria-haspopup="dialog" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.35"></circle><path d="M7.9 7.5a2.15 2.15 0 0 1 4.2.6c0 1.45-2.1 1.55-2.1 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="13.8" r=".9" fill="currentColor"></circle></svg><span class="help-tip-label">查看说明</span></button></span></section><section class="launcher-actions"><button class="launcher-primary" data-testid="start-new-game" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="18" rx="4" stroke="currentColor" stroke-width="2"></rect><polygon points="10,8 16,12 10,16" fill="currentColor"></polygon></svg><span class="launcher-new-game-copy"><b>开始新游戏</b><small>新世代存档 · 24项能力</small></span></button><button disabled="" aria-label="读取存档"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3 7C3 5.89543 3.89543 5 5 5H9.58579C10.1162 5 10.625 5.21071 11 5.58579L12.4142 7H19C20.1046 7 21 7.89543 21 9V17C21 18.1046 20.1046 19 19 19H5C3.89543 19 3 18.1046 3 17V7Z" stroke="currentColor" stroke-width="2"></path><path d="M12 10V15M12 15L9.5 12.5M12 15L14.5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>读取存档</span></button><button class="launcher-dark" disabled="" aria-label="继续上次进度"><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M 12 4 A 8 8 0 1 1 5.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M 4 4 L 5.5 8 L 9.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><polygon points="10.5,10 14.5,12 10.5,14" fill="currentColor"></polygon></svg><span>继续上次进度</span></button><button type="button" class="launcher-exit" disabled=""><svg class="launcher-action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M10 4H5v16h5M10 12h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>退出游戏</span></button></section><section class="launcher-announcement" aria-label="更新公告"><div class="launcher-announcement-summary"><span><b>更新公告 · 2026年12月6日</b><small>本次游戏优化和修复内容</small></span><button type="button" aria-haspopup="dialog" disabled="">查看详情</button></div></section><small class="launcher-version">从扩军开始，打造你的王朝</small></main>
     </div>
     <script data-game-startup>(function() {
 	/** Also serialized into generated classic scripts, before their first global access.
@@ -1186,9 +1275,9 @@ html.comic-skin .team-statue-art { background-image: none !important; }
 		buildId: document.documentElement.getAttribute("data-startup-build") || "unknown"
 	};
 	var scriptIntegrity = {
-		"./assets/announcement-data.js": "sha256-Kz6pis8znSXo5hszmzgNJnpeR2sK95L7ORtBtIIWqKo=",
+		"./assets/announcement-data.js": "sha256-SyyqnE7zhBOnzCvNjHHyEhbo++NdeIOhjTbS9whHAbc=",
 		"./leaderboard/config.js": "sha256-HZwkfPFKOpatJCf9WGXHbnNxLsRBwTReOwHMkOsYs1A=",
-		"./assets/game.js": "sha256-JFx5k+jAsFtSF2Ro59qPoXvFvTVPTXX3w7HOSbnyb8g="
+		"./assets/game.js": "sha256-ut1EMrEVNMBxI36Kd5uVX5KIw1K01O1S8Gn2bmJn98Y="
 	};
 	var lastPersisted = 0;
 	var renderFailed = false;
@@ -1879,8 +1968,8 @@ html.comic-skin .team-statue-art { background-image: none !important; }
     <noscript>
       <p role="alert" style="padding:24px;color:var(--color-text-main,#effaff)">请启用 JavaScript 后重新载入。已有存档不会被删除。</p>
     </noscript>
-  <script src="./comic.js?build=36249734172a"></script>
-<script src="./poster-fallback.js?build=36249734172a"></script>
+  <script src="./comic.js?build=c422c9bb88d0"></script>
+<script src="./poster-fallback.js?build=c422c9bb88d0"></script>
 <script src="./vendor/lamps/game-progress-bridge.js"></script>
 <script src="./vendor/lamps/game-progress-platform.js"></script>
 <script src="./vendor/lamps/game-leaderboard-bridge.js"></script>
@@ -1888,7 +1977,7 @@ html.comic-skin .team-statue-art { background-image: none !important; }
 <script src="./vendor/lamps/game-rewarded-video-bridge.js"></script>
 <script src="./vendor/lamps/game-rewarded-video-platform.js"></script>
 <script src="./vendor/lamps/integration.js"></script>
-<script src="./tutorial-steps.js?build=36249734172a"></script>
-<script src="./tutorial.js?build=36249734172a"></script>
+<script src="./tutorial-steps.js?build=c422c9bb88d0"></script>
+<script src="./tutorial.js?build=c422c9bb88d0"></script>
 </body>
 </html>

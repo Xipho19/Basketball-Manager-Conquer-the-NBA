@@ -161,70 +161,85 @@ installEarlyRuntimeCompatibility();
 			"basketballIq"
 		], qualityFlags = [
 			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
-				"HUPU_SALARY_AGE"
-			],
-			[
-				"BIRTHDATE_VERIFIED",
-				"NBA_2K27_PROFILE_UNAVAILABLE",
-				"ENGINE_BASIC_STATS_ESTIMATE"
-			],
-			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
-				"BIRTHDATE_VERIFIED"
-			],
-			[
-				"BIRTHDATE_VERIFIED",
-				"NBA_2K27_PROFILE_UNAVAILABLE",
-				"ENGINE_POSITIONAL_ESTIMATE"
-			],
-			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
-				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
-				"HUPU_SALARY_AGE"
-			],
-			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
-				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
-				"BIRTHDATE_VERIFIED"
-			],
-			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
 				"HUPU_SALARY_AGE",
-				"USER_CONFIRMED_OPENING_OVR_2026_11_14"
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			[
+				"BIRTHDATE_VERIFIED",
+				"ENGINE_BASIC_STATS_ESTIMATE",
+				"NBA_2K27_PROFILE_UNAVAILABLE"
+			],
+			[
+				"BIRTHDATE_VERIFIED",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			[
+				"BIRTHDATE_VERIFIED",
+				"ENGINE_BASIC_STATS_ESTIMATE",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			["BIRTHDATE_VERIFIED", "NBA_2K27_PROFILE_UNAVAILABLE"],
+			[
+				"BIRTHDATE_VERIFIED",
+				"ENGINE_POSITIONAL_ESTIMATE",
+				"NBA_2K27_PROFILE_UNAVAILABLE"
+			],
+			[
+				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
+				"HUPU_SALARY_AGE",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			["HUPU_SALARY_AGE", "NBA_2K27_PROFILE_UNAVAILABLE"],
+			[
+				"BIRTHDATE_VERIFIED",
+				"ENGINE_POSITIONAL_ESTIMATE",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			[
+				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
+				"BIRTHDATE_VERIFIED",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			[
+				"HUPU_SALARY_AGE",
+				"USER_CONFIRMED_OPENING_OVR_2026_11_14",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
 			],
 			[
 				"NBA_OFFICIAL_HEIGHT_UNAVAILABLE",
 				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
 				"BIRTHDATE_VERIFIED",
-				"NBA_2K27_PROFILE_UNAVAILABLE",
-				"ENGINE_POSITIONAL_ESTIMATE"
+				"ENGINE_POSITIONAL_ESTIMATE",
+				"NBA_2K27_PROFILE_UNAVAILABLE"
 			],
 			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
 				"NBA_OFFICIAL_HEIGHT_UNAVAILABLE",
 				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
-				"BIRTHDATE_VERIFIED"
+				"BIRTHDATE_VERIFIED",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
 			],
 			[
-				"NBA_2K27_FULL_PROFILE",
-				"NBA_2K27_API_SNAPSHOT",
-				"NBA_2K27_POTENTIAL_UNAVAILABLE",
 				"NBA_OFFICIAL_HEIGHT_UNAVAILABLE",
 				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
-				"HUPU_SALARY_AGE"
+				"BIRTHDATE_VERIFIED",
+				"ENGINE_POSITIONAL_ESTIMATE",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
+			],
+			[
+				"NBA_OFFICIAL_HEIGHT_UNAVAILABLE",
+				"NBA_OFFICIAL_WEIGHT_UNAVAILABLE",
+				"HUPU_SALARY_AGE",
+				"NBA_2K27_FULL_PROFILE",
+				"NBA_2K27_API_SNAPSHOT"
 			]
 		], rows = [
 			[
@@ -236,7 +251,7 @@ installEarlyRuntimeCompatibility();
 				"PHI",
 				"23",
 				"PF",
-				"SF",
+				"PG",
 				"NBA2K",
 				41,
 				205.74,
@@ -256,17 +271,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						81,
 						89,
-						88,
+						86,
+						67,
+						70,
 						65,
-						69,
-						58,
-						85,
+						80,
 						80
 					],
-					91,
-					91,
+					90,
+					90,
 					74,
 					"nba-official-2544-2026-09-23",
 					0
@@ -301,17 +316,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						93,
-						87,
-						82,
+						92,
+						83,
+						81,
 						68,
-						69,
-						52,
+						71,
+						54,
 						80,
-						82
+						81
 					],
-					93,
-					93,
+					92,
+					92,
 					82,
 					"nba-official-201142-2026-09-23",
 					0
@@ -346,17 +361,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						72,
 						75,
-						64,
-						69,
-						84,
+						62,
 						68,
-						75,
-						73
+						85,
+						65,
+						71,
+						70
 					],
-					77,
-					77,
+					76,
+					76,
 					66,
 					"nba-official-201143-2026-09-23",
 					0
@@ -391,7 +406,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
+						72,
 						52,
 						80,
 						72,
@@ -436,17 +451,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						79,
 						73,
-						41,
-						58,
-						82,
-						56,
+						43,
+						57,
+						79,
 						66,
-						72
+						66,
+						75
 					],
-					77,
-					77,
+					79,
+					79,
 					78,
 					"nba-official-201572-2026-09-23",
 					0
@@ -526,17 +541,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
-						76,
-						87,
-						66,
+						82,
+						72,
+						86,
+						65,
 						61,
-						51,
+						49,
 						81,
-						75
+						73
 					],
-					87,
-					87,
+					85,
+					85,
 					82,
 					"nba-official-201935-2026-09-23",
 					0
@@ -572,16 +587,16 @@ installEarlyRuntimeCompatibility();
 				[
 					[
 						95,
-						63,
-						88,
 						64,
-						49,
-						46,
+						88,
+						71,
+						45,
+						51,
 						79,
-						78
+						80
 					],
-					93,
-					93,
+					95,
+					95,
 					70,
 					"nba-official-201939-2026-09-23",
 					0
@@ -595,8 +610,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DEN",
 				"10",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				37,
 				198.12,
@@ -616,17 +631,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
-						84,
-						76,
-						58,
+						80,
+						82,
+						75,
 						57,
-						42,
-						81,
-						69
+						57,
+						41,
+						79,
+						68
 					],
-					83,
-					83,
+					79,
+					79,
 					83,
 					"nba-official-201942-2026-09-23",
 					0
@@ -678,8 +693,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"POR",
 				"5",
-				"PG",
 				"SG",
+				"SF",
 				"NBA2K",
 				36,
 				193.04,
@@ -699,17 +714,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						80,
 						66,
-						79,
-						87,
-						64,
-						53,
+						78,
+						83,
+						65,
+						48,
 						79,
 						79
 					],
-					82,
-					82,
+					81,
+					81,
 					74,
 					"nba-official-201950-2026-09-23",
 					0
@@ -723,8 +738,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				"8",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				36,
 				203.2,
@@ -744,17 +759,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						74,
+						86,
+						75,
 						77,
-						79,
+						81,
 						68,
-						56,
+						58,
 						80,
-						73
+						76
 					],
-					82,
-					82,
+					85,
+					85,
 					73,
 					"nba-official-202331-2026-09-23",
 					0
@@ -782,17 +797,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						89,
+						90,
 						67,
 						84,
-						64,
+						65,
 						47,
-						48,
+						45,
 						78,
 						72
 					],
-					87,
-					87,
+					88,
+					88,
 					53,
 					"nba-official-202681-2026-09-23",
 					0
@@ -827,17 +842,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
-						63,
-						58,
-						62,
-						61,
-						41,
+						86,
+						65,
+						60,
+						60,
+						66,
+						34,
 						74,
-						67
+						70
 					],
-					76,
-					76,
+					80,
+					80,
 					79,
 					"nba-official-202691-2026-09-23",
 					0
@@ -852,7 +867,7 @@ installEarlyRuntimeCompatibility();
 				"TOR",
 				"2",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				35,
 				198.12,
@@ -917,17 +932,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
-						79,
+						71,
+						78,
 						58,
 						46,
 						65,
 						77,
 						65,
-						64
+						62
 					],
-					78,
-					78,
+					75,
+					75,
 					78,
 					"nba-official-202696-2026-09-23",
 					0
@@ -1052,17 +1067,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						83,
 						86,
-						67,
+						65,
 						78,
 						88,
-						82,
+						78,
 						84,
-						81
+						85
 					],
-					90,
-					90,
+					92,
+					92,
 					65,
 					"nba-official-203076-2026-09-23",
 					0
@@ -1077,7 +1092,7 @@ installEarlyRuntimeCompatibility();
 				"LAC",
 				"0",
 				"SG",
-				"SF",
+				null,
 				"NBA2K",
 				33,
 				193.04,
@@ -1121,8 +1136,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"POR",
 				"0",
+				"SG",
 				"PG",
-				null,
 				"NBA2K",
 				36,
 				187.96,
@@ -1135,17 +1150,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						88,
+						87,
 						64,
-						84,
-						65,
+						83,
+						63,
 						47,
-						47,
+						43,
 						86,
 						72
 					],
-					86,
-					86,
+					87,
+					87,
 					54,
 					"nba-official-203081-2026-09-23",
 					0
@@ -1182,15 +1197,15 @@ installEarlyRuntimeCompatibility();
 					[
 						66,
 						71,
-						51,
-						57,
-						76,
-						92,
-						72,
+						53,
+						56,
+						78,
+						96,
+						74,
 						63
 					],
-					76,
-					76,
+					78,
+					78,
 					77,
 					"nba-official-203083-2026-09-23",
 					0
@@ -1225,12 +1240,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
 						75,
-						65,
+						75,
+						63,
+						60,
 						62,
-						59,
-						44,
+						35,
 						80,
 						64
 					],
@@ -1249,8 +1264,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"GSW",
 				"23",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				36,
 				198.12,
@@ -1272,10 +1287,10 @@ installEarlyRuntimeCompatibility();
 					[
 						63,
 						64,
-						78,
+						79,
+						83,
 						87,
-						85,
-						62,
+						59,
 						80,
 						68
 					],
@@ -1294,8 +1309,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"WAS",
 				"20",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				35,
 				200.66,
@@ -1324,8 +1339,8 @@ installEarlyRuntimeCompatibility();
 						73,
 						65
 					],
-					76,
-					76,
+					75,
+					75,
 					73,
 					"nba-official-203114-2026-09-23",
 					0
@@ -1360,17 +1375,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
-						60,
-						78,
-						60,
-						52,
-						44,
 						83,
-						74
+						59,
+						78,
+						64,
+						53,
+						46,
+						83,
+						72
 					],
-					83,
-					83,
+					82,
+					82,
 					82,
 					"nba-official-203468-2026-09-23",
 					0
@@ -1405,7 +1420,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						75,
 						56,
 						82,
 						65,
@@ -1429,8 +1444,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"PHI",
 				"3",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				33,
 				195.58,
@@ -1450,17 +1465,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						74,
 						63,
-						69,
-						77,
-						57,
-						45,
+						65,
+						75,
+						60,
+						46,
 						79,
 						65
 					],
-					75,
-					75,
+					76,
+					76,
 					76,
 					"nba-official-203484-2026-09-23",
 					0
@@ -1498,9 +1513,9 @@ installEarlyRuntimeCompatibility();
 						49,
 						69,
 						46,
-						68,
-						91,
-						88,
+						67,
+						89,
+						89,
 						72,
 						73
 					],
@@ -1585,17 +1600,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
-						67,
+						72,
+						62,
 						70,
 						56,
 						47,
 						41,
 						74,
-						70
+						64
 					],
-					79,
-					79,
+					75,
+					75,
 					82,
 					"nba-official-203501-2026-09-23",
 					0
@@ -1632,9 +1647,9 @@ installEarlyRuntimeCompatibility();
 					[
 						73,
 						90,
-						87,
 						85,
-						84,
+						80,
+						88,
 						87,
 						91,
 						93
@@ -1675,17 +1690,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						85,
 						80,
-						71,
-						49,
-						47,
-						40,
+						73,
+						50,
+						50,
+						44,
 						80,
-						61
+						63
 					],
-					82,
-					82,
+					83,
+					83,
 					71,
 					"nba-official-203897-2026-09-23",
 					0
@@ -1758,12 +1773,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						75,
 						64,
 						72,
 						49,
 						45,
-						43,
+						55,
 						76,
 						60
 					],
@@ -1827,8 +1842,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"9",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				32,
 				200.66,
@@ -1850,15 +1865,15 @@ installEarlyRuntimeCompatibility();
 					[
 						76,
 						75,
-						67,
+						68,
 						65,
-						69,
-						46,
+						73,
+						40,
 						81,
 						74
 					],
-					79,
-					79,
+					78,
+					78,
 					74,
 					"nba-official-203924-2026-09-23",
 					0
@@ -1893,17 +1908,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						70,
+						73,
+						59,
 						76,
-						77,
-						61,
-						74,
-						72,
-						63,
-						85,
-						75
+						75,
+						55,
+						83,
+						71
 					],
-					83,
-					83,
+					80,
+					80,
 					68,
 					"nba-official-203932-2026-09-23",
 					0
@@ -1917,8 +1932,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"HOU",
 				"36",
-				"SF",
 				"SG",
+				"PG",
 				"NBA2K",
 				32,
 				190.5,
@@ -1940,15 +1955,15 @@ installEarlyRuntimeCompatibility();
 					[
 						76,
 						60,
-						71,
-						85,
-						72,
-						43,
+						70,
+						83,
+						68,
+						47,
 						83,
 						76
 					],
-					79,
-					79,
+					78,
+					78,
 					73,
 					"nba-official-203935-2026-09-23",
 					0
@@ -2028,10 +2043,10 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						79,
 						87,
-						73,
-						65,
+						74,
+						64,
 						68,
 						62,
 						81,
@@ -2052,8 +2067,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIA",
 				"22",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				31,
 				198.12,
@@ -2073,17 +2088,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						75,
 						76,
-						66,
-						66,
+						65,
 						64,
-						52,
+						64,
+						45,
 						84,
-						69
+						65
 					],
-					79,
-					79,
+					78,
+					78,
 					82,
 					"nba-official-203952-2026-09-23",
 					0
@@ -2118,17 +2133,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						86,
-						90,
-						68,
-						64,
 						83,
+						89,
+						67,
+						65,
+						81,
 						80,
 						67,
-						80
+						79
 					],
-					91,
-					91,
+					90,
+					90,
 					63,
 					"nba-official-203954-2026-09-23",
 					0
@@ -2187,8 +2202,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"HOU",
 				"31",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				34,
 				195.58,
@@ -2208,17 +2223,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
+						79,
 						67,
-						71,
-						54,
+						69,
+						52,
 						46,
-						49,
+						41,
 						75,
-						57
+						60
 					],
-					73,
-					73,
+					76,
+					76,
 					71,
 					"nba-official-203992-2026-09-23",
 					0
@@ -2298,17 +2313,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						91,
+						89,
 						91,
 						86,
-						68,
-						79,
-						89,
+						72,
+						80,
+						81,
 						75,
-						88
+						87
 					],
-					97,
-					97,
+					96,
+					96,
 					81,
 					"nba-official-203999-2026-09-23",
 					0
@@ -2323,7 +2338,7 @@ installEarlyRuntimeCompatibility();
 				"GSW",
 				"7",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				31,
 				218.44,
@@ -2393,7 +2408,7 @@ installEarlyRuntimeCompatibility();
 						87,
 						82,
 						55,
-						48,
+						60,
 						75,
 						77
 					],
@@ -2438,7 +2453,7 @@ installEarlyRuntimeCompatibility();
 						81,
 						66,
 						40,
-						38,
+						35,
 						69,
 						65
 					],
@@ -2528,7 +2543,7 @@ installEarlyRuntimeCompatibility();
 						71,
 						54,
 						70,
-						87,
+						89,
 						83,
 						79
 					],
@@ -2547,8 +2562,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"IND",
 				"10",
+				"SG",
 				"SF",
-				"PF",
 				"NBA2K",
 				30,
 				203.2,
@@ -2568,17 +2583,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						78,
 						71,
 						67,
-						67,
-						56,
-						54,
+						65,
+						60,
+						47,
 						79,
 						70
 					],
-					79,
-					79,
+					77,
+					77,
 					74,
 					"nba-official-1626162-2026-09-23",
 					0
@@ -2613,17 +2628,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						90,
+						91,
 						81,
+						82,
+						68,
+						60,
+						40,
 						83,
-						66,
-						59,
-						46,
-						83,
-						79
+						80
 					],
-					91,
-					91,
+					92,
+					92,
 					83,
 					"nba-official-1626164-2026-09-23",
 					0
@@ -2658,17 +2673,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
-						75,
-						40,
-						68,
+						71,
+						72,
+						43,
+						65,
 						86,
-						61,
-						73,
-						71
+						63,
+						72,
+						67
 					],
-					79,
-					79,
+					77,
+					77,
 					83,
 					"nba-official-1626167-2026-09-23",
 					0
@@ -2696,17 +2711,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						73,
+						76,
+						74,
 						55,
-						45,
-						62,
-						70,
+						44,
+						61,
+						60,
 						69,
-						62
+						66
 					],
-					74,
-					74,
+					75,
+					75,
 					76,
 					"nba-official-1626168-2026-09-23",
 					0
@@ -2741,17 +2756,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
-						81,
+						73,
+						78,
 						52,
-						51,
-						68,
+						54,
+						72,
+						73,
 						74,
-						74,
-						65
+						63
 					],
-					80,
-					80,
+					78,
+					78,
 					81,
 					"nba-official-1626171-2026-09-23",
 					0
@@ -2831,17 +2846,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						82,
 						65,
 						72,
-						72,
-						58,
-						45,
+						76,
+						56,
+						41,
 						80,
-						79
+						78
 					],
-					84,
-					84,
+					83,
+					83,
 					76,
 					"nba-official-1626181-2026-09-23",
 					0
@@ -2921,17 +2936,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						71,
 						73,
 						61,
 						68,
 						73,
-						64,
+						57,
 						73,
-						62
+						66
 					],
-					71,
-					71,
+					72,
+					72,
 					67,
 					"nba-official-1626204-2026-09-23",
 					0
@@ -2945,8 +2960,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CLE",
 				"33",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				31,
 				203.2,
@@ -2959,17 +2974,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
-						67,
-						64,
-						60,
-						50,
-						54,
+						80,
+						71,
+						69,
+						56,
+						57,
 						74,
-						59
+						74,
+						67
 					],
-					74,
-					74,
+					77,
+					77,
 					89,
 					"nba-official-1626209-2026-09-23",
 					0
@@ -2983,8 +2998,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHA",
 				"00",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				33,
 				198.12,
@@ -3004,17 +3019,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						70,
 						67,
-						61,
+						59,
+						71,
+						65,
+						57,
 						73,
-						67,
-						56,
-						73,
-						72
+						68
 					],
-					76,
-					76,
+					75,
+					75,
 					85,
 					"nba-official-1626220-2026-09-23",
 					0
@@ -3029,7 +3044,7 @@ installEarlyRuntimeCompatibility();
 				"SAC",
 				"25",
 				"PG",
-				"C",
+				"PF",
 				"NBA2K",
 				30,
 				208.28,
@@ -3087,14 +3102,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						83,
 						85,
-						69,
-						52,
-						63,
-						87,
+						70,
+						49,
+						60,
+						90,
 						68,
-						75
+						76
 					],
 					85,
 					85,
@@ -3111,8 +3126,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				"8",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				32,
 				190.5,
@@ -3135,14 +3150,14 @@ installEarlyRuntimeCompatibility();
 						71,
 						63,
 						75,
-						88,
-						56,
-						47,
+						89,
+						66,
+						52,
 						81,
 						71
 					],
-					75,
-					75,
+					77,
+					77,
 					80,
 					"nba-official-1627739-2026-09-23",
 					0
@@ -3177,17 +3192,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						72,
 						63,
 						69,
-						64,
+						61,
 						49,
-						50,
+						51,
 						71,
 						55
 					],
-					74,
-					74,
+					75,
+					75,
 					83,
 					"nba-official-1627741-2026-09-23",
 					0
@@ -3314,15 +3329,15 @@ installEarlyRuntimeCompatibility();
 					[
 						82,
 						71,
-						83,
-						83,
-						58,
-						60,
+						81,
+						80,
+						62,
+						53,
 						77,
 						81
 					],
-					82,
-					82,
+					81,
+					81,
 					60,
 					"nba-official-1627749-2026-09-23",
 					0
@@ -3357,17 +3372,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						89,
+						92,
 						71,
-						84,
+						83,
 						67,
-						52,
-						47,
+						55,
+						50,
 						79,
-						81
+						82
 					],
-					89,
-					89,
+					90,
+					90,
 					85,
 					"nba-official-1627750-2026-09-23",
 					0
@@ -3404,10 +3419,10 @@ installEarlyRuntimeCompatibility();
 					[
 						65,
 						80,
-						50,
-						57,
-						77,
-						79,
+						49,
+						58,
+						78,
+						78,
 						62,
 						69
 					],
@@ -3471,8 +3486,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"PHI",
 				"7",
-				"SG",
 				"SF",
+				"PF",
 				"NBA2K",
 				29,
 				198.12,
@@ -3492,17 +3507,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						87,
 						86,
-						86,
-						80,
 						79,
+						81,
 						75,
-						61,
+						60,
 						85,
 						85
 					],
-					91,
-					91,
+					92,
+					92,
 					83,
 					"nba-official-1627759-2026-09-23",
 					0
@@ -3517,7 +3532,7 @@ installEarlyRuntimeCompatibility();
 				"GSW",
 				"32",
 				"PF",
-				null,
+				"SF",
 				"NBA2K",
 				33,
 				198.12,
@@ -3530,18 +3545,18 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						74,
 						69,
-						59,
-						49,
+						60,
+						50,
+						55,
 						53,
-						54,
-						65,
-						58
+						68,
+						54
 					],
 					71,
 					71,
-					84,
+					62,
 					"nba-official-1627777-2026-09-23",
 					0
 				]
@@ -3580,12 +3595,12 @@ installEarlyRuntimeCompatibility();
 						68,
 						86,
 						73,
-						68,
+						46,
 						79,
 						60
 					],
-					75,
-					75,
+					74,
+					74,
 					70,
 					"nba-official-1627780-2026-09-23",
 					0
@@ -3620,17 +3635,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						81,
 						89,
 						74,
-						74,
-						74,
-						61,
+						73,
+						69,
+						59,
 						79,
-						81
+						84
 					],
-					87,
-					87,
+					88,
+					88,
 					84,
 					"nba-official-1627783-2026-09-23",
 					0
@@ -3667,8 +3682,8 @@ installEarlyRuntimeCompatibility();
 					[
 						61,
 						87,
-						47,
-						65,
+						46,
+						64,
 						84,
 						87,
 						71,
@@ -3689,8 +3704,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ATL",
 				"2",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				33,
 				200.66,
@@ -3710,17 +3725,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						65,
 						69,
 						56,
 						71,
 						65,
 						53,
 						76,
-						70
+						65
 					],
-					74,
-					74,
+					73,
+					73,
 					70,
 					"nba-official-1627827-2026-09-23",
 					0
@@ -3748,17 +3763,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						49,
-						82,
-						76,
+						84,
+						55,
+						83,
+						74,
 						51,
 						43,
 						80,
-						77
+						79
 					],
-					79,
-					79,
+					81,
+					81,
 					56,
 					"nba-official-1627832-2026-09-23",
 					0
@@ -3772,8 +3787,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				"5",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				29,
 				198.12,
@@ -3793,17 +3808,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
 						76,
+						75,
 						58,
 						75,
 						74,
-						48,
+						57,
 						81,
-						69
+						67
 					],
-					77,
-					77,
+					79,
+					79,
 					71,
 					"nba-official-1627884-2026-09-23",
 					0
@@ -3818,7 +3833,7 @@ installEarlyRuntimeCompatibility();
 				"OKC",
 				"9",
 				"SF",
-				"PG",
+				"PF",
 				"NBA2K",
 				32,
 				195.58,
@@ -3838,12 +3853,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						77,
 						62,
-						74,
+						76,
 						91,
-						65,
-						51,
+						68,
+						59,
 						82,
 						76
 					],
@@ -3886,9 +3901,9 @@ installEarlyRuntimeCompatibility();
 						83,
 						69,
 						86,
-						77,
-						51,
-						46,
+						79,
+						54,
+						52,
 						85,
 						80
 					],
@@ -3930,15 +3945,15 @@ installEarlyRuntimeCompatibility();
 					[
 						90,
 						85,
-						80,
+						82,
 						81,
-						71,
-						70,
+						78,
+						67,
 						86,
 						88
 					],
-					93,
-					93,
+					95,
+					95,
 					68,
 					"nba-official-1628369-2026-09-23",
 					0
@@ -3973,17 +3988,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						80,
 						65,
-						75,
+						77,
 						53,
-						50,
-						41,
+						45,
+						40,
 						76,
 						65
 					],
-					79,
-					79,
+					78,
+					78,
 					81,
 					"nba-official-1628370-2026-09-23",
 					0
@@ -4042,8 +4057,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"UTA",
 				"23",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				29,
 				215.9,
@@ -4063,17 +4078,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
-						85,
-						60,
-						60,
-						63,
-						62,
+						81,
+						84,
+						61,
+						59,
+						64,
+						65,
 						71,
-						76
+						72
 					],
-					86,
-					86,
+					84,
+					84,
 					73,
 					"nba-official-1628374-2026-09-23",
 					0
@@ -4110,15 +4125,15 @@ installEarlyRuntimeCompatibility();
 					[
 						88,
 						78,
-						86,
-						74,
-						64,
-						49,
+						84,
+						73,
+						66,
+						50,
 						89,
-						80
+						79
 					],
-					93,
-					93,
+					92,
+					92,
 					85,
 					"nba-official-1628378-2026-09-23",
 					0
@@ -4133,7 +4148,7 @@ installEarlyRuntimeCompatibility();
 				"PHX",
 				"10",
 				"SG",
-				"PG",
+				"SF",
 				"NBA2K",
 				30,
 				195.58,
@@ -4153,17 +4168,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
+						86,
 						59,
-						69,
-						47,
-						40,
-						43,
+						71,
+						45,
+						37,
+						44,
 						67,
-						59
+						62
 					],
-					75,
-					75,
+					76,
+					76,
 					79,
 					"nba-official-1628379-2026-09-23",
 					0
@@ -4246,9 +4261,9 @@ installEarlyRuntimeCompatibility();
 						73,
 						87,
 						53,
-						49,
-						68,
-						62,
+						47,
+						69,
+						66,
 						78,
 						56
 					],
@@ -4288,17 +4303,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						81,
 						66,
 						59,
-						90,
+						84,
 						83,
 						54,
 						85,
-						84
+						83
 					],
-					88,
-					88,
+					87,
+					87,
 					81,
 					"nba-official-1628384-2026-09-23",
 					0
@@ -4333,14 +4348,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						78,
 						85,
-						36,
-						70,
-						83,
-						80,
+						35,
+						68,
+						86,
+						82,
 						81,
-						76
+						75
 					],
 					85,
 					85,
@@ -4378,17 +4393,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						80,
 						84,
-						68,
-						81,
-						85,
-						77,
+						69,
+						89,
+						86,
+						75,
 						85,
 						84
 					],
-					87,
-					87,
+					88,
+					88,
 					86,
 					"nba-official-1628389-2026-09-23",
 					0
@@ -4423,17 +4438,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						71,
 						81,
 						55,
 						57,
-						80,
-						90,
 						75,
-						70
+						91,
+						75,
+						72
 					],
-					82,
-					82,
+					83,
+					83,
 					72,
 					"nba-official-1628392-2026-09-23",
 					0
@@ -4447,8 +4462,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"18",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				31,
 				203.2,
@@ -4471,8 +4486,8 @@ installEarlyRuntimeCompatibility();
 						75,
 						75,
 						70,
-						67,
-						66,
+						69,
+						65,
 						58,
 						79,
 						71
@@ -4516,9 +4531,9 @@ installEarlyRuntimeCompatibility();
 						81,
 						62,
 						84,
-						84,
-						73,
-						48,
+						87,
+						70,
+						43,
 						81,
 						83
 					],
@@ -4558,17 +4573,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
-						67,
-						76,
-						77,
-						73,
-						71,
+						70,
+						65,
+						74,
+						84,
+						72,
+						65,
 						85,
-						76
+						70
 					],
-					82,
-					82,
+					80,
+					80,
 					83,
 					"nba-official-1628404-2026-09-23",
 					0
@@ -4603,17 +4618,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						82,
 						73,
 						60,
-						85,
+						78,
 						69,
-						46,
+						48,
 						82,
 						76
 					],
-					82,
-					82,
+					81,
+					81,
 					78,
 					"nba-official-1628415-2026-09-23",
 					0
@@ -4648,17 +4663,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						77,
 						76,
-						44,
 						46,
-						68,
-						75,
+						46,
+						64,
+						70,
 						71,
-						52
+						57
 					],
-					74,
-					74,
+					75,
+					75,
 					77,
 					"nba-official-1628418-2026-09-23",
 					0
@@ -4695,10 +4710,10 @@ installEarlyRuntimeCompatibility();
 					[
 						73,
 						73,
-						47,
 						46,
-						76,
-						76,
+						44,
+						75,
+						74,
 						61,
 						70
 					],
@@ -4738,12 +4753,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
+						86,
 						60,
 						73,
-						67,
+						63,
+						48,
 						46,
-						43,
 						76,
 						72
 					],
@@ -4763,7 +4778,7 @@ installEarlyRuntimeCompatibility();
 				"DEN",
 				"35",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				27,
 				208.28,
@@ -4786,9 +4801,9 @@ installEarlyRuntimeCompatibility();
 						75,
 						79,
 						55,
-						49,
-						62,
-						79,
+						48,
+						65,
+						76,
 						79,
 						60
 					],
@@ -4828,17 +4843,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						62,
-						70,
-						40,
-						54,
+						69,
+						71,
+						41,
+						53,
 						78,
-						80,
+						82,
 						67,
-						53
+						62
 					],
-					70,
-					70,
+					75,
+					75,
 					77,
 					"nba-official-1628964-2026-09-23",
 					0
@@ -4873,17 +4888,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
 						70,
-						78,
-						83,
-						72,
-						46,
+						68,
+						76,
+						82,
+						71,
+						49,
 						84,
-						82
+						73
 					],
-					84,
-					84,
+					78,
+					78,
 					91,
 					"nba-official-1628969-2026-09-23",
 					0
@@ -4898,7 +4913,7 @@ installEarlyRuntimeCompatibility();
 				"PHX",
 				"0",
 				"PF",
-				"SF",
+				null,
 				"NBA2K",
 				28,
 				200.66,
@@ -4918,17 +4933,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						76,
 						84,
 						71,
-						54,
-						59,
-						59,
+						57,
+						62,
+						70,
 						82,
 						69
 					],
-					80,
-					80,
+					81,
+					81,
 					88,
 					"nba-official-1628970-2026-09-23",
 					0
@@ -5008,17 +5023,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						93,
-						74,
-						91,
+						92,
+						72,
+						92,
 						66,
-						55,
-						42,
+						59,
+						39,
 						83,
 						86
 					],
-					96,
-					96,
+					95,
+					95,
 					87,
 					"nba-official-1628973-2026-09-23",
 					0
@@ -5033,7 +5048,7 @@ installEarlyRuntimeCompatibility();
 				"ORL",
 				"2",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				31,
 				182.88,
@@ -5053,12 +5068,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						77,
 						49,
-						72,
 						74,
-						52,
-						42,
+						74,
+						51,
+						39,
 						76,
 						70
 					],
@@ -5098,17 +5113,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
-						80,
-						53,
+						81,
+						81,
+						52,
 						56,
+						74,
+						76,
 						73,
-						73,
-						73,
-						67
+						72
 					],
-					79,
-					79,
+					81,
+					81,
 					83,
 					"nba-official-1628976-2026-09-23",
 					0
@@ -5190,10 +5205,10 @@ installEarlyRuntimeCompatibility();
 					[
 						91,
 						84,
-						94,
+						93,
 						84,
-						73,
-						47,
+						74,
+						46,
 						86,
 						90
 					],
@@ -5212,8 +5227,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DET",
 				"27",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				28,
 				198.12,
@@ -5233,17 +5248,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						77,
 						65,
-						74,
+						73,
 						58,
-						52,
-						53,
+						57,
+						42,
 						75,
-						60
+						66
 					],
-					75,
-					75,
+					78,
+					78,
 					83,
 					"nba-official-1628989-2026-09-23",
 					0
@@ -5257,8 +5272,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"UTA",
 				"20",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				27,
 				208.28,
@@ -5302,7 +5317,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DAL",
 				"16",
-				"PF",
+				"SG",
 				"SF",
 				"NBA2K",
 				30,
@@ -5323,17 +5338,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						66,
+						71,
 						63,
-						62,
-						72,
-						65,
-						54,
+						63,
+						69,
+						58,
+						51,
 						74,
-						67
+						72
 					],
-					72,
-					72,
+					74,
+					74,
 					73,
 					"nba-official-1628997-2026-09-23",
 					0
@@ -5368,17 +5383,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						78,
 						62,
-						74,
-						85,
-						60,
-						51,
+						73,
+						82,
+						61,
+						58,
 						76,
 						77
 					],
-					76,
-					76,
+					77,
+					77,
 					69,
 					"nba-official-1629001-2026-09-23",
 					0
@@ -5413,17 +5428,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						80,
 						61,
-						64,
-						47,
-						39,
-						44,
+						63,
+						49,
+						38,
+						43,
 						73,
 						58
 					],
-					73,
-					73,
+					72,
+					72,
 					80,
 					"nba-official-1629004-2026-09-23",
 					0
@@ -5458,14 +5473,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						70,
 						61,
-						65,
-						75,
-						58,
-						51,
+						66,
+						72,
+						59,
+						57,
 						83,
-						71
+						68
 					],
 					74,
 					74,
@@ -5503,17 +5518,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						83,
 						78,
-						70,
-						57,
-						55,
+						65,
+						58,
+						58,
 						68,
 						81,
-						65
+						64
 					],
-					85,
-					85,
+					84,
+					84,
 					78,
 					"nba-official-1629008-2026-09-23",
 					0
@@ -5552,13 +5567,13 @@ installEarlyRuntimeCompatibility();
 						71,
 						47,
 						63,
-						86,
-						91,
+						85,
+						79,
 						73,
 						66
 					],
-					80,
-					80,
+					79,
+					79,
 					72,
 					"nba-official-1629011-2026-09-23",
 					0
@@ -5572,8 +5587,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAL",
 				"10",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				27,
 				190.5,
@@ -5593,17 +5608,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						62,
 						79,
 						62,
-						48,
-						41,
+						79,
+						58,
+						51,
+						42,
 						81,
 						66
 					],
-					79,
-					79,
+					78,
+					78,
 					81,
 					"nba-official-1629012-2026-09-23",
 					0
@@ -5617,8 +5632,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NYK",
 				"44",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				29,
 				195.58,
@@ -5638,17 +5653,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						80,
 						58,
-						73,
-						50,
-						39,
-						39,
+						74,
+						49,
+						40,
+						37,
 						77,
 						65
 					],
-					77,
-					77,
+					78,
+					78,
 					71,
 					"nba-official-1629013-2026-09-23",
 					0
@@ -5683,10 +5698,10 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						82,
 						74,
-						76,
-						51,
+						73,
+						50,
 						45,
 						42,
 						82,
@@ -5752,8 +5767,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAL",
 				"2",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				27,
 				203.2,
@@ -5773,17 +5788,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						63,
+						62,
 						60,
 						54,
-						77,
-						74,
-						75,
+						73,
+						70,
+						83,
 						80,
-						60
+						58
 					],
-					76,
-					76,
+					75,
+					75,
 					78,
 					"nba-official-1629020-2026-09-23",
 					0
@@ -5818,17 +5833,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						73,
-						48,
-						47,
-						52,
-						74,
+						82,
+						75,
+						51,
+						44,
+						53,
+						63,
 						76,
-						55
+						59
 					],
-					74,
-					74,
+					76,
+					76,
 					66,
 					"nba-official-1629021-2026-09-23",
 					0
@@ -5901,17 +5916,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
 						73,
-						58,
-						72,
-						76,
+						73,
+						57,
+						71,
+						75,
 						65,
 						77,
-						69
+						71
 					],
-					79,
-					79,
+					80,
+					80,
 					80,
 					"nba-official-1629023-2026-09-23",
 					0
@@ -5946,14 +5961,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						80,
 						68,
-						65,
-						71,
 						63,
-						62,
+						67,
+						64,
+						57,
 						74,
-						70
+						72
 					],
 					76,
 					76,
@@ -5991,12 +6006,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
-						61,
+						84,
+						60,
 						92,
 						53,
 						38,
-						38,
+						39,
 						78,
 						70
 					],
@@ -6038,10 +6053,10 @@ installEarlyRuntimeCompatibility();
 					[
 						68,
 						84,
-						55,
-						55,
-						75,
-						81,
+						56,
+						54,
+						73,
+						78,
 						72,
 						64
 					],
@@ -6081,17 +6096,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						92,
+						95,
 						87,
 						93,
-						58,
-						57,
-						66,
+						61,
+						59,
+						64,
 						83,
-						76
+						78
 					],
-					96,
-					96,
+					97,
+					97,
 					84,
 					"nba-official-1629029-2026-09-23",
 					0
@@ -6129,14 +6144,14 @@ installEarlyRuntimeCompatibility();
 						67,
 						72,
 						57,
-						47,
-						81,
-						81,
+						45,
+						80,
+						84,
 						64,
 						63
 					],
-					74,
-					74,
+					75,
+					75,
 					79,
 					"nba-official-1629048-2026-09-23",
 					0
@@ -6174,14 +6189,14 @@ installEarlyRuntimeCompatibility();
 						64,
 						77,
 						50,
-						75,
-						88,
-						91,
+						80,
+						86,
+						90,
 						76,
 						63
 					],
-					78,
-					78,
+					79,
+					79,
 					66,
 					"nba-official-1629057-2026-09-23",
 					0
@@ -6216,17 +6231,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						78,
-						56,
-						47,
+						75,
+						77,
 						57,
-						46,
+						50,
+						52,
+						64,
 						79,
-						61
+						56
 					],
-					79,
-					79,
+					77,
+					77,
 					79,
 					"nba-official-1629060-2026-09-23",
 					0
@@ -6266,12 +6281,12 @@ installEarlyRuntimeCompatibility();
 						52,
 						49,
 						65,
-						71,
+						81,
 						67,
 						59
 					],
-					75,
-					75,
+					76,
+					76,
 					76,
 					"nba-official-1629111-2026-09-23",
 					0
@@ -6306,17 +6321,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
+						89,
 						64,
 						63,
-						59,
-						53,
-						42,
 						65,
-						70
+						49,
+						35,
+						65,
+						72
 					],
-					79,
-					79,
+					81,
+					81,
 					81,
 					"nba-official-1629130-2026-09-23",
 					0
@@ -6356,7 +6371,7 @@ installEarlyRuntimeCompatibility();
 						78,
 						72,
 						37,
-						42,
+						55,
 						71,
 						68
 					],
@@ -6467,7 +6482,7 @@ installEarlyRuntimeCompatibility();
 				"99",
 				"C",
 				null,
-				"INFERRED",
+				"NBA2K",
 				30,
 				228.6,
 				141.06722707,
@@ -6479,20 +6494,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						55,
-						66,
-						53,
-						57,
-						68,
-						71,
-						60,
-						60
+						48,
+						64,
+						40,
+						37,
+						74,
+						82,
+						45,
+						63
 					],
-					62,
-					62,
-					75,
+					71,
+					71,
+					80,
 					"nba-official-1629605-2026-09-23",
-					1
+					3
 				]
 			],
 			[
@@ -6503,8 +6518,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BKN",
 				"14",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				29,
 				198.12,
@@ -6524,17 +6539,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						74,
 						68,
 						77,
 						57,
 						53,
-						51,
+						39,
 						74,
 						63
 					],
-					74,
-					74,
+					75,
+					75,
 					81,
 					"nba-official-1629611-2026-09-23",
 					0
@@ -6548,8 +6563,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"IND",
 				"2",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				26,
 				193.04,
@@ -6569,17 +6584,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						83,
 						65,
-						79,
-						77,
+						76,
+						75,
 						63,
-						41,
+						37,
 						73,
-						80
+						81
 					],
-					81,
-					81,
+					82,
+					82,
 					87,
 					"nba-official-1629614-2026-09-23",
 					0
@@ -6638,8 +6653,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				"2",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				30,
 				195.58,
@@ -6661,12 +6676,12 @@ installEarlyRuntimeCompatibility();
 					[
 						83,
 						63,
-						67,
-						55,
+						71,
+						61,
 						44,
-						69,
+						55,
 						74,
-						64
+						65
 					],
 					78,
 					78,
@@ -6704,17 +6719,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						78,
 						86,
-						71,
-						54,
+						70,
 						61,
-						60,
+						62,
+						56,
 						88,
 						67
 					],
-					85,
-					85,
+					86,
+					86,
 					76,
 					"nba-official-1629627-2026-09-23",
 					0
@@ -6749,17 +6764,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						80,
 						75,
-						79,
-						71,
+						80,
+						69,
 						64,
-						58,
+						63,
 						84,
-						77
+						78
 					],
-					82,
-					82,
+					83,
+					83,
 					84,
 					"nba-official-1629628-2026-09-23",
 					0
@@ -6839,12 +6854,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						79,
 						70,
-						64,
-						69,
 						62,
-						54,
+						68,
+						61,
+						52,
 						78,
 						69
 					],
@@ -6884,17 +6899,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						76,
 						65,
-						82,
-						57,
-						50,
-						50,
+						83,
+						55,
+						53,
+						43,
 						81,
-						71
+						69
 					],
-					80,
-					80,
+					79,
+					79,
 					84,
 					"nba-official-1629632-2026-09-23",
 					0
@@ -6909,7 +6924,7 @@ installEarlyRuntimeCompatibility();
 				"LAC",
 				"10",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				26,
 				185.42000000000002,
@@ -6932,9 +6947,9 @@ installEarlyRuntimeCompatibility();
 						88,
 						59,
 						87,
-						61,
-						43,
-						39,
+						60,
+						41,
+						37,
 						82,
 						75
 					],
@@ -6954,7 +6969,7 @@ installEarlyRuntimeCompatibility();
 				"UTA",
 				"11",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				26,
 				213.36,
@@ -6974,17 +6989,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						70,
 						80,
-						36,
-						52,
-						77,
-						68,
+						37,
+						54,
+						78,
+						70,
 						73,
-						60
+						63
 					],
-					76,
-					76,
+					78,
+					78,
 					84,
 					"nba-official-1629637-2026-09-23",
 					0
@@ -7019,17 +7034,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						86,
 						67,
-						74,
+						72,
+						79,
+						62,
+						45,
 						77,
-						63,
-						44,
-						77,
-						81
+						83
 					],
-					83,
-					83,
+					84,
+					84,
 					88,
 					"nba-official-1629638-2026-09-23",
 					0
@@ -7064,17 +7079,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						88,
-						67,
-						79,
-						58,
-						53,
+						86,
+						66,
+						80,
+						59,
 						50,
+						47,
 						74,
-						72
+						71
 					],
-					85,
-					85,
+					84,
+					84,
 					78,
 					"nba-official-1629639-2026-09-23",
 					0
@@ -7109,17 +7124,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
-						77,
-						69,
-						63,
-						60,
+						75,
+						76,
+						71,
 						65,
+						57,
+						66,
 						80,
-						67
+						66
 					],
-					79,
-					79,
+					78,
+					78,
 					87,
 					"nba-official-1629640-2026-09-23",
 					0
@@ -7199,17 +7214,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						58,
+						64,
 						70,
 						42,
-						55,
+						52,
 						77,
 						89,
 						76,
-						47
+						55
 					],
-					71,
-					72,
+					74,
+					75,
 					75,
 					"nba-official-1629646-2026-09-23",
 					0
@@ -7249,7 +7264,7 @@ installEarlyRuntimeCompatibility();
 						49,
 						70,
 						81,
-						73,
+						68,
 						79,
 						70
 					],
@@ -7268,8 +7283,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ATL",
 				"5",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				27,
 				193.04,
@@ -7289,17 +7304,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						69,
+						67,
 						60,
-						64,
-						87,
-						75,
+						65,
+						83,
+						72,
 						48,
-						87,
-						68
+						86,
+						65
 					],
-					78,
-					78,
+					77,
+					77,
 					84,
 					"nba-official-1629652-2026-09-23",
 					0
@@ -7336,10 +7351,10 @@ installEarlyRuntimeCompatibility();
 					[
 						55,
 						77,
-						37,
-						60,
-						83,
-						80,
+						39,
+						59,
+						86,
+						68,
 						78,
 						63
 					],
@@ -7379,17 +7394,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						64,
-						73,
-						73,
-						59,
-						47,
 						79,
-						75
+						64,
+						71,
+						75,
+						56,
+						44,
+						79,
+						76
 					],
-					78,
-					78,
+					79,
+					79,
 					89,
 					"nba-official-1629656-2026-09-23",
 					0
@@ -7424,17 +7439,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
-						63,
-						83,
-						56,
-						42,
-						47,
+						88,
+						64,
+						86,
+						49,
+						41,
+						44,
 						68,
-						69
+						71
 					],
-					80,
-					80,
+					86,
+					86,
 					54,
 					"nba-official-1629660-2026-09-23",
 					0
@@ -7449,7 +7464,7 @@ installEarlyRuntimeCompatibility();
 				"DEN",
 				"23",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				30,
 				203.2,
@@ -7469,17 +7484,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						78,
 						70,
 						55,
-						62,
-						61,
+						65,
+						54,
 						47,
 						75,
-						71
+						70
 					],
-					80,
-					80,
+					79,
+					79,
 					75,
 					"nba-official-1629661-2026-09-23",
 					0
@@ -7493,8 +7508,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"3",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				27,
 				193.04,
@@ -7516,10 +7531,10 @@ installEarlyRuntimeCompatibility();
 					[
 						72,
 						60,
-						81,
-						48,
-						50,
-						40,
+						82,
+						49,
+						52,
+						41,
 						74,
 						59
 					],
@@ -7561,10 +7576,10 @@ installEarlyRuntimeCompatibility();
 					[
 						67,
 						75,
-						45,
-						67,
-						87,
-						83,
+						46,
+						64,
+						89,
+						79,
 						72,
 						71
 					],
@@ -7583,8 +7598,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHA",
 				"11",
-				"C",
 				"PF",
+				"C",
 				"NBA2K",
 				27,
 				205.74,
@@ -7604,14 +7619,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						84,
-						57,
-						61,
-						78,
-						68,
-						73,
-						69
+						74,
+						83,
+						59,
+						59,
+						74,
+						74,
+						71,
+						67
 					],
 					82,
 					82,
@@ -7628,8 +7643,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAL",
 				"4",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				29,
 				195.58,
@@ -7649,17 +7664,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						59,
-						54,
-						53,
-						89,
 						69,
-						50,
+						55,
+						52,
+						90,
+						76,
+						42,
 						78,
-						58
+						69
 					],
-					74,
-					74,
+					77,
+					77,
 					61,
 					"nba-official-1629680-2026-09-23",
 					0
@@ -7764,7 +7779,7 @@ installEarlyRuntimeCompatibility();
 				"PHI",
 				"32",
 				"PF",
-				"SF",
+				"C",
 				"NBA2K",
 				29,
 				205.74,
@@ -7784,17 +7799,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						71,
 						76,
-						47,
+						54,
+						83,
+						75,
+						56,
 						77,
-						74,
-						59,
-						77,
-						67
+						69
 					],
-					76,
-					76,
+					77,
+					77,
 					73,
 					"nba-official-1629731-2026-09-23",
 					0
@@ -7808,8 +7823,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DET",
 				"31",
+				"PF",
 				"SF",
-				"SG",
 				"NBA2K",
 				33,
 				195.58,
@@ -7829,14 +7844,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						73,
 						68,
 						61,
-						80,
-						68,
-						53,
 						75,
-						66
+						68,
+						48,
+						75,
+						70
 					],
 					75,
 					75,
@@ -7919,17 +7934,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						85,
 						69,
 						92,
-						73,
-						55,
-						57,
+						79,
+						52,
+						47,
 						80,
-						83
+						84
 					],
-					86,
 					87,
+					88,
 					82,
 					"nba-official-1630163-2026-09-23",
 					0
@@ -8009,17 +8024,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						86,
 						72,
 						77,
-						71,
-						67,
-						63,
+						73,
+						65,
+						59,
 						82,
 						83
 					],
-					88,
 					89,
+					90,
 					89,
 					"nba-official-1630166-2026-09-23",
 					0
@@ -8054,17 +8069,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						69,
-						84,
-						59,
-						47,
-						55,
-						68,
 						76,
-						56
+						84,
+						55,
+						44,
+						59,
+						64,
+						76,
+						57
 					],
-					78,
-					78,
+					79,
+					79,
 					65,
 					"nba-official-1630167-2026-09-23",
 					0
@@ -8101,15 +8116,15 @@ installEarlyRuntimeCompatibility();
 					[
 						83,
 						80,
-						54,
+						52,
 						63,
-						77,
-						70,
+						76,
+						74,
 						80,
 						71
 					],
-					81,
 					82,
+					83,
 					89,
 					"nba-official-1630168-2026-09-23",
 					0
@@ -8162,7 +8177,7 @@ installEarlyRuntimeCompatibility();
 				"SAS",
 				"24",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				26,
 				195.58,
@@ -8182,14 +8197,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						79,
 						67,
-						71,
-						73,
-						65,
-						47,
+						72,
+						82,
+						62,
+						46,
 						77,
-						74
+						72
 					],
 					81,
 					81,
@@ -8227,12 +8242,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						65,
+						64,
 						63,
-						63,
+						64,
 						74,
-						68,
-						42,
+						67,
+						43,
 						81,
 						68
 					],
@@ -8272,17 +8287,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
-						56,
-						60,
-						66,
-						67,
-						50,
+						75,
+						59,
+						62,
+						68,
+						68,
+						49,
 						74,
-						65
+						66
 					],
-					74,
 					75,
+					76,
 					86,
 					"nba-official-1630172-2026-09-23",
 					0
@@ -8320,14 +8335,14 @@ installEarlyRuntimeCompatibility();
 						68,
 						73,
 						46,
-						63,
-						75,
-						77,
+						66,
+						79,
+						73,
 						79,
 						66
 					],
-					76,
-					76,
+					77,
+					77,
 					83,
 					"nba-official-1630173-2026-09-23",
 					0
@@ -8362,17 +8377,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						76,
 						65,
 						63,
-						65,
-						68,
-						50,
+						66,
+						66,
+						43,
 						79,
-						73
+						71
 					],
-					79,
-					79,
+					78,
+					78,
 					72,
 					"nba-official-1630174-2026-09-23",
 					0
@@ -8407,17 +8422,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						88,
+						90,
 						69,
 						86,
-						73,
-						59,
-						44,
+						72,
+						57,
+						41,
 						85,
 						78
 					],
-					92,
 					93,
+					94,
 					90,
 					"nba-official-1630178-2026-09-23",
 					0
@@ -8452,17 +8467,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
-						76,
-						65,
+						81,
+						77,
+						66,
 						62,
-						58,
-						58,
+						62,
+						53,
 						75,
-						72
+						74
 					],
-					80,
-					80,
+					81,
+					81,
 					83,
 					"nba-official-1630180-2026-09-23",
 					0
@@ -8497,12 +8512,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						68,
 						63,
 						63,
-						74,
-						51,
-						45,
+						69,
+						53,
+						39,
 						82,
 						62
 					],
@@ -8542,12 +8557,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
-						72,
-						56,
 						82,
+						72,
+						59,
 						81,
-						48,
+						81,
+						57,
 						82,
 						74
 					],
@@ -8587,17 +8602,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
-						74,
-						38,
-						47,
-						71,
-						79,
+						76,
+						76,
+						40,
+						48,
+						70,
+						81,
 						75,
-						60
+						61
 					],
-					76,
-					76,
+					78,
+					78,
 					77,
 					"nba-official-1630188-2026-09-23",
 					0
@@ -8632,17 +8647,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
-						77,
+						76,
+						78,
 						42,
-						65,
-						87,
-						66,
+						64,
+						85,
+						57,
 						75,
-						63
+						65
 					],
-					77,
-					78,
+					79,
+					80,
 					83,
 					"nba-official-1630191-2026-09-23",
 					0
@@ -8722,12 +8737,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
+						86,
 						67,
 						80,
-						72,
+						71,
 						49,
-						48,
+						50,
 						79,
 						81
 					],
@@ -8767,17 +8782,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						77,
 						80,
 						47,
-						57,
-						72,
-						82,
+						49,
+						70,
+						76,
 						67,
-						56
+						57
 					],
-					77,
-					77,
+					79,
+					79,
 					82,
 					"nba-official-1630194-2026-09-23",
 					0
@@ -8792,7 +8807,7 @@ installEarlyRuntimeCompatibility();
 				"DET",
 				"11",
 				"SG",
-				"PG",
+				"SF",
 				"NBA2K",
 				27,
 				193.04,
@@ -8812,17 +8827,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
+						83,
 						64,
 						64,
 						59,
 						48,
 						45,
 						72,
-						65
+						62
 					],
-					78,
-					78,
+					77,
+					77,
 					80,
 					"nba-official-1630198-2026-09-23",
 					0
@@ -8860,8 +8875,8 @@ installEarlyRuntimeCompatibility();
 						82,
 						59,
 						81,
-						68,
-						48,
+						72,
+						51,
 						44,
 						76,
 						73
@@ -8906,8 +8921,8 @@ installEarlyRuntimeCompatibility();
 						61,
 						80,
 						50,
-						42,
-						47,
+						43,
+						46,
 						71,
 						69
 					],
@@ -8947,18 +8962,18 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						62,
+						61,
 						62,
 						37,
 						50,
-						75,
+						76,
 						84,
-						74,
-						58
+						76,
+						56
 					],
 					73,
 					73,
-					84,
+					76,
 					"nba-official-1630208-2026-09-23",
 					0
 				]
@@ -8992,17 +9007,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
-						72,
-						74,
+						85,
+						68,
+						71,
 						70,
 						62,
-						47,
+						49,
 						77,
-						77
+						79
 					],
-					84,
-					84,
+					83,
+					83,
 					87,
 					"nba-official-1630217-2026-09-23",
 					0
@@ -9016,8 +9031,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"PHX",
 				"4",
+				"PG",
 				"SG",
-				"SF",
 				"NBA2K",
 				24,
 				193.04,
@@ -9037,17 +9052,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						77,
 						71,
-						79,
-						61,
+						78,
+						58,
+						53,
 						48,
-						52,
 						83,
-						67
+						66
 					],
-					81,
-					83,
+					78,
+					80,
 					79,
 					"nba-official-1630224-2026-09-23",
 					0
@@ -9082,17 +9097,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
+						79,
 						76,
-						68,
-						62,
-						65,
-						71,
+						66,
+						64,
+						66,
+						57,
 						83,
-						68
+						70
 					],
-					73,
-					76,
+					79,
+					82,
 					80,
 					"nba-official-1630228-2026-09-23",
 					0
@@ -9127,14 +9142,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						77,
 						74,
-						71,
-						56,
-						49,
+						72,
+						61,
 						53,
-						70,
-						68
+						45,
+						72,
+						67
 					],
 					79,
 					79,
@@ -9172,12 +9187,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						81,
 						57,
 						69,
 						59,
 						47,
-						43,
+						50,
 						64,
 						71
 					],
@@ -9217,17 +9232,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						86,
 						67,
+						74,
+						66,
+						52,
+						50,
 						75,
-						63,
-						51,
-						47,
-						75,
-						71
+						72
 					],
-					81,
-					81,
+					83,
+					83,
 					89,
 					"nba-official-1630245-2026-09-23",
 					0
@@ -9262,7 +9277,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						76,
 						66,
 						66,
 						54,
@@ -9271,8 +9286,8 @@ installEarlyRuntimeCompatibility();
 						73,
 						63
 					],
-					74,
-					74,
+					73,
+					73,
 					80,
 					"nba-official-1630249-2026-09-23",
 					0
@@ -9422,7 +9437,7 @@ installEarlyRuntimeCompatibility();
 				"GSW",
 				"12",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				26,
 				185.42000000000002,
@@ -9442,17 +9457,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						80,
 						61,
 						79,
 						57,
 						46,
 						47,
 						75,
-						64
+						67
 					],
-					76,
-					76,
+					77,
+					77,
 					77,
 					"nba-official-1630314-2026-09-23",
 					0
@@ -9466,8 +9481,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"2",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				27,
 				200.66,
@@ -9487,17 +9502,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						64,
 						63,
-						68,
-						88,
+						63,
+						65,
+						82,
 						77,
-						46,
-						80,
+						47,
+						78,
 						67
 					],
-					79,
-					79,
+					75,
+					75,
 					75,
 					"nba-official-1630529-2026-09-23",
 					0
@@ -9511,8 +9526,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"25",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				26,
 				203.2,
@@ -9532,17 +9547,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
-						70,
+						79,
+						68,
 						64,
-						65,
-						64,
-						54,
+						62,
+						62,
+						53,
 						80,
-						75
+						70
 					],
-					85,
-					85,
+					82,
+					82,
 					88,
 					"nba-official-1630530-2026-09-23",
 					0
@@ -9577,17 +9592,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						75,
-						78,
-						68,
-						61,
-						58,
+						84,
+						77,
+						84,
+						67,
+						57,
+						59,
 						76,
-						77
+						81
 					],
-					85,
-					86,
+					88,
+					89,
 					78,
 					"nba-official-1630532-2026-09-23",
 					0
@@ -9602,7 +9617,7 @@ installEarlyRuntimeCompatibility();
 				"LAL",
 				"11",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				25,
 				205.74,
@@ -9622,17 +9637,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
-						67,
-						60,
+						77,
+						69,
+						62,
 						76,
-						61,
+						59,
 						45,
 						81,
-						62
+						67
 					],
-					75,
-					76,
+					78,
+					79,
 					80,
 					"nba-official-1630533-2026-09-23",
 					0
@@ -9692,7 +9707,7 @@ installEarlyRuntimeCompatibility();
 				"MIN",
 				"8",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				26,
 				187.96,
@@ -9712,17 +9727,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						83,
 						56,
-						77,
-						60,
-						45,
-						43,
+						78,
+						68,
+						48,
+						41,
 						76,
-						65
+						71
 					],
-					74,
-					74,
+					78,
+					78,
 					85,
 					"nba-official-1630538-2026-09-23",
 					2
@@ -9759,10 +9774,10 @@ installEarlyRuntimeCompatibility();
 					[
 						81,
 						55,
-						74,
-						71,
-						52,
-						42,
+						72,
+						75,
+						56,
+						39,
 						79,
 						75
 					],
@@ -9827,7 +9842,7 @@ installEarlyRuntimeCompatibility();
 				"LAC",
 				"23",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				203.2,
@@ -9847,17 +9862,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						63,
-						72,
+						68,
+						73,
 						47,
-						55,
-						72,
-						83,
+						60,
+						71,
+						76,
 						79,
-						53
+						55
 					],
-					74,
-					76,
+					77,
+					79,
 					73,
 					"nba-official-1630543-2026-09-23",
 					0
@@ -9937,17 +9952,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
-						64,
-						68,
-						59,
-						49,
-						42,
+						77,
+						69,
+						75,
+						58,
+						50,
+						52,
 						82,
-						62
+						63
 					],
-					75,
-					75,
+					78,
+					78,
 					71,
 					"nba-official-1630545-2026-09-23",
 					0
@@ -9982,17 +9997,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						69,
-						59,
-						66,
-						67,
-						88,
 						74,
-						64
+						69,
+						63,
+						58,
+						74,
+						80,
+						74,
+						69
 					],
-					75,
-					77,
+					78,
+					80,
 					79,
 					"nba-official-1630549-2026-09-23",
 					0
@@ -10072,17 +10087,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						80,
 						86,
 						80,
-						58,
+						56,
 						60,
-						74,
+						72,
 						78,
-						73
+						72
 					],
-					87,
-					89,
+					86,
+					88,
 					86,
 					"nba-official-1630552-2026-09-23",
 					0
@@ -10117,7 +10132,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						76,
 						60,
 						65,
 						61,
@@ -10142,7 +10157,7 @@ installEarlyRuntimeCompatibility();
 				"MIA",
 				"2",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				28,
 				182.88,
@@ -10162,17 +10177,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						82,
 						57,
-						79,
-						77,
-						56,
-						41,
+						88,
+						78,
+						63,
+						37,
 						81,
-						74
+						83
 					],
-					77,
-					77,
+					83,
+					83,
 					84,
 					"nba-official-1630558-2026-09-23",
 					0
@@ -10207,17 +10222,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						87,
 						65,
 						82,
 						59,
 						48,
-						51,
+						42,
 						78,
-						77
+						78
 					],
-					88,
-					88,
+					89,
+					89,
 					78,
 					"nba-official-1630559-2026-09-23",
 					0
@@ -10254,10 +10269,10 @@ installEarlyRuntimeCompatibility();
 					[
 						83,
 						85,
-						81,
-						86,
-						87,
-						67,
+						80,
+						92,
+						83,
+						71,
 						86,
 						87
 					],
@@ -10276,8 +10291,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				"52",
-				"C",
 				"PF",
+				"C",
 				"NBA2K",
 				27,
 				208.28,
@@ -10297,17 +10312,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						80,
 						75,
-						44,
-						38,
-						55,
+						49,
+						39,
+						58,
 						66,
 						58,
 						56
 					],
-					75,
-					75,
+					76,
+					76,
 					79,
 					"nba-official-1630568-2026-09-23",
 					0
@@ -10322,7 +10337,7 @@ installEarlyRuntimeCompatibility();
 				"NOP",
 				"9",
 				"PF",
-				"PG",
+				"C",
 				"NBA2K",
 				25,
 				203.2,
@@ -10347,12 +10362,12 @@ installEarlyRuntimeCompatibility();
 						64,
 						47,
 						61,
-						62,
+						63,
 						74,
-						58
+						59
 					],
-					73,
 					74,
+					75,
 					77,
 					"nba-official-1630570-2026-09-23",
 					0
@@ -10387,17 +10402,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
-						71,
-						58,
-						52,
+						79,
+						73,
+						57,
+						51,
 						64,
-						67,
+						60,
 						71,
-						66
+						67
 					],
-					76,
-					76,
+					78,
+					78,
 					81,
 					"nba-official-1630572-2026-09-23",
 					0
@@ -10432,17 +10447,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						85,
 						60,
 						49,
 						48,
-						51,
+						47,
 						53,
 						70,
-						60
+						62
 					],
-					76,
-					76,
+					77,
+					77,
 					82,
 					"nba-official-1630573-2026-09-23",
 					0
@@ -10457,7 +10472,7 @@ installEarlyRuntimeCompatibility();
 				"PHI",
 				"55",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				213.36,
@@ -10501,8 +10516,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"SAS",
 				"30",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				25,
 				200.66,
@@ -10522,14 +10537,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						80,
 						63,
 						61,
-						66,
-						57,
-						61,
+						67,
+						58,
+						52,
 						73,
-						74
+						71
 					],
 					79,
 					80,
@@ -10567,17 +10582,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
-						87,
-						70,
-						66,
-						72,
-						72,
+						86,
+						88,
+						71,
+						64,
+						71,
 						74,
-						79
+						74,
+						82
 					],
-					87,
-					89,
+					90,
+					92,
 					91,
 					"nba-official-1630578-2026-09-23",
 					0
@@ -10591,8 +10606,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"00",
+				"PF",
 				"C",
-				null,
 				"NBA2K",
 				27,
 				208.28,
@@ -10617,7 +10632,7 @@ installEarlyRuntimeCompatibility();
 						33,
 						43,
 						60,
-						77,
+						53,
 						81,
 						50
 					],
@@ -10637,7 +10652,7 @@ installEarlyRuntimeCompatibility();
 				"CHI",
 				"3",
 				"PG",
-				"SG",
+				"SF",
 				"NBA2K",
 				23,
 				200.66,
@@ -10657,17 +10672,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						73,
-						87,
+						67,
+						69,
+						88,
+						52,
 						54,
-						53,
-						70,
+						57,
 						78,
-						72
+						70
 					],
+					81,
 					84,
-					87,
 					85,
 					"nba-official-1630581-2026-09-23",
 					0
@@ -10707,7 +10722,7 @@ installEarlyRuntimeCompatibility();
 						66,
 						62,
 						68,
-						67,
+						70,
 						68,
 						72
 					],
@@ -10726,8 +10741,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"1",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				25,
 				187.96,
@@ -10747,8 +10762,8 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
-						57,
+						77,
+						59,
 						84,
 						65,
 						46,
@@ -10756,8 +10771,8 @@ installEarlyRuntimeCompatibility();
 						74,
 						66
 					],
-					75,
 					76,
+					77,
 					61,
 					"nba-official-1630590-2026-09-23",
 					0
@@ -10792,7 +10807,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						73,
 						69,
 						78,
 						88,
@@ -10882,17 +10897,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						90,
+						91,
 						81,
 						91,
 						77,
 						69,
-						54,
+						52,
 						84,
 						86
 					],
-					94,
-					96,
+					95,
+					97,
 					85,
 					"nba-official-1630595-2026-09-23",
 					0
@@ -10927,14 +10942,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						78,
 						83,
-						67,
-						77,
-						89,
+						66,
 						76,
+						88,
+						71,
 						80,
-						81
+						83
 					],
 					87,
 					88,
@@ -10951,8 +10966,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ATL",
 				"21",
+				"SG",
 				"SF",
-				"PF",
 				"NBA2K",
 				27,
 				195.58,
@@ -10972,17 +10987,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						83,
 						66,
-						66,
-						57,
-						53,
-						49,
+						68,
+						55,
+						51,
+						52,
 						73,
-						63
+						66
 					],
-					76,
-					76,
+					78,
+					78,
 					81,
 					"nba-official-1630598-2026-09-23",
 					0
@@ -11017,17 +11032,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						73,
-						68,
-						63,
-						61,
-						61,
 						71,
-						67
+						68,
+						68,
+						58,
+						63,
+						65,
+						71,
+						64
 					],
-					78,
-					80,
+					74,
+					76,
 					86,
 					"nba-official-1630611-2026-09-23",
 					2
@@ -11107,17 +11122,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
-						52,
+						73,
+						50,
 						72,
 						85,
 						50,
 						47,
 						74,
-						79
+						75
 					],
-					77,
-					77,
+					76,
+					76,
 					78,
 					"nba-official-1630631-2026-09-23",
 					0
@@ -11152,17 +11167,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						80,
 						73,
-						46,
-						49,
-						81,
-						59,
+						45,
+						48,
+						79,
+						60,
 						64,
-						69
+						71
 					],
-					75,
-					75,
+					76,
+					76,
 					81,
 					"nba-official-1630643-2026-09-23",
 					0
@@ -11221,7 +11236,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"PHX",
 				"23",
-				"PG",
+				"SF",
 				"SG",
 				"NBA2K",
 				27,
@@ -11242,17 +11257,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						77,
 						55,
-						74,
+						76,
 						80,
-						60,
-						65,
+						58,
+						63,
 						75,
 						76
 					],
-					75,
-					75,
+					77,
+					77,
 					81,
 					"nba-official-1630692-2026-09-23",
 					0
@@ -11266,8 +11281,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"POR",
 				"11",
-				"C",
 				"PF",
+				"C",
 				"NBA2K",
 				28,
 				205.74,
@@ -11335,7 +11350,7 @@ installEarlyRuntimeCompatibility();
 						76,
 						59,
 						76,
-						78,
+						76,
 						54,
 						51,
 						68,
@@ -11357,7 +11372,7 @@ installEarlyRuntimeCompatibility();
 				"ATL",
 				"5",
 				"SF",
-				"SG",
+				"PG",
 				"NBA2K",
 				23,
 				200.66,
@@ -11381,13 +11396,13 @@ installEarlyRuntimeCompatibility();
 						67,
 						77,
 						94,
-						70,
-						62,
+						69,
+						68,
 						82,
 						73
 					],
-					81,
-					84,
+					83,
+					86,
 					92,
 					"nba-official-1630700-2026-09-23",
 					0
@@ -11467,17 +11482,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						71,
 						65,
-						81,
-						59,
-						50,
-						45,
+						75,
+						58,
+						46,
+						39,
 						83,
-						71
+						62
 					],
+					75,
 					79,
-					83,
 					68,
 					"nba-official-1630703-2026-09-23",
 					0
@@ -11492,7 +11507,7 @@ installEarlyRuntimeCompatibility();
 				"ORL",
 				"5",
 				"PF",
-				"SF",
+				null,
 				"NBA2K",
 				23,
 				208.28,
@@ -11558,16 +11573,16 @@ installEarlyRuntimeCompatibility();
 				[
 					[
 						82,
-						81,
+						80,
 						64,
 						60,
-						66,
+						67,
 						60,
 						78,
-						68
+						66
 					],
-					80,
-					83,
+					81,
+					84,
 					93,
 					"nba-official-1631095-2026-09-23",
 					0
@@ -11647,17 +11662,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
-						68,
+						71,
+						66,
 						73,
 						59,
 						49,
-						58,
+						47,
 						81,
-						71
+						65
 					],
-					79,
-					81,
+					75,
+					77,
 					85,
 					"nba-official-1631097-2026-09-23",
 					0
@@ -11692,17 +11707,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						74,
 						76,
-						77,
 						63,
+						71,
 						69,
-						70,
-						57,
+						45,
 						78,
-						68
+						67
 					],
-					79,
-					79,
+					77,
+					77,
 					76,
 					"nba-official-1631099-2026-09-23",
 					2
@@ -11851,8 +11866,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"HOU",
 				"17",
+				"PF",
 				"SF",
-				"SG",
 				"NBA2K",
 				25,
 				203.2,
@@ -11875,14 +11890,14 @@ installEarlyRuntimeCompatibility();
 						65,
 						66,
 						55,
+						78,
+						78,
+						70,
 						81,
-						73,
-						68,
-						81,
-						65
+						66
 					],
-					78,
 					79,
+					80,
 					79,
 					"nba-official-1631106-2026-09-23",
 					0
@@ -11896,7 +11911,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIA",
 				"5",
-				"C",
+				"SF",
 				"PF",
 				"NBA2K",
 				23,
@@ -11917,14 +11932,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						69,
 						63,
 						68,
 						55,
 						57,
 						58,
 						71,
-						63
+						60
 					],
 					73,
 					76,
@@ -11962,7 +11977,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						78,
 						61,
 						65,
 						69,
@@ -11971,8 +11986,8 @@ installEarlyRuntimeCompatibility();
 						83,
 						72
 					],
-					75,
-					78,
+					74,
+					77,
 					91,
 					"nba-official-1631108-2026-09-23",
 					0
@@ -12142,17 +12157,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						77,
+						76,
+						79,
 						42,
-						64,
+						67,
 						87,
-						90,
+						88,
 						66,
-						70
+						73
 					],
-					81,
-					82,
+					84,
+					85,
 					64,
 					"nba-official-1631117-2026-09-23",
 					0
@@ -12166,8 +12181,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"OKC",
 				"6",
+				"PF",
 				"C",
-				null,
 				"NBA2K",
 				24,
 				205.74,
@@ -12187,17 +12202,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						76,
 						75,
 						62,
 						53,
 						68,
 						70,
 						66,
-						69
+						65
 					],
-					77,
-					79,
+					76,
+					78,
 					81,
 					"nba-official-1631119-2026-09-23",
 					0
@@ -12302,7 +12317,7 @@ installEarlyRuntimeCompatibility();
 				"PHX",
 				"17",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				27,
 				187.96,
@@ -12502,14 +12517,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						76,
 						68,
-						67,
-						71,
+						66,
+						81,
 						55,
-						52,
+						48,
 						83,
-						74
+						75
 					],
 					79,
 					80,
@@ -12617,7 +12632,7 @@ installEarlyRuntimeCompatibility();
 				"PHI",
 				"33",
 				"PF",
-				"SF",
+				"C",
 				"NBA2K",
 				24,
 				200.66,
@@ -12637,17 +12652,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						66,
-						65,
-						54,
-						58,
-						64,
+						73,
 						69,
-						75,
-						58
+						54,
+						56,
+						60,
+						84,
+						76,
+						63
 					],
-					71,
-					73,
+					76,
+					78,
 					85,
 					"nba-official-1631133-2026-09-23",
 					0
@@ -12682,17 +12697,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						79,
 						63,
 						79,
-						66,
+						61,
 						51,
-						52,
+						61,
 						78,
 						71
 					],
-					80,
-					82,
+					79,
+					81,
 					84,
 					"nba-official-1631157-2026-09-23",
 					0
@@ -12707,7 +12722,7 @@ installEarlyRuntimeCompatibility();
 				"CHI",
 				"11",
 				"PF",
-				"SF",
+				"C",
 				"NBA2K",
 				22,
 				208.28,
@@ -12727,7 +12742,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						73,
 						76,
 						56,
 						54,
@@ -12751,8 +12766,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BKN",
 				"14",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				26,
 				193.04,
@@ -12774,15 +12789,15 @@ installEarlyRuntimeCompatibility();
 					[
 						67,
 						61,
-						64,
-						86,
-						68,
+						66,
+						84,
+						71,
 						41,
 						78,
 						67
 					],
-					76,
-					76,
+					75,
+					75,
 					88,
 					"nba-official-1631165-2026-09-23",
 					0
@@ -12817,14 +12832,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						77,
 						70,
 						59,
 						71,
 						63,
 						61,
 						77,
-						66
+						64
 					],
 					74,
 					77,
@@ -12862,17 +12877,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						79,
 						77,
 						71,
 						66,
-						65,
-						56,
-						78,
-						74
+						61,
+						60,
+						80,
+						76
 					],
-					78,
-					79,
+					81,
+					82,
 					91,
 					"nba-official-1631170-2026-09-23",
 					0
@@ -12886,8 +12901,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"21",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				23,
 				205.74,
@@ -12907,17 +12922,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
-						63,
+						75,
+						62,
 						69,
 						56,
 						60,
-						54,
+						41,
 						78,
 						63
 					],
+					73,
 					76,
-					79,
 					81,
 					"nba-official-1631172-2026-09-23",
 					0
@@ -12932,7 +12947,7 @@ installEarlyRuntimeCompatibility();
 				"BOS",
 				"13",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				26,
 				195.58,
@@ -12976,8 +12991,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"24",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				26,
 				203.2,
@@ -12997,17 +13012,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						71,
 						68,
 						59,
 						61,
 						59,
-						53,
+						51,
 						74,
-						65
+						62
 					],
-					74,
-					74,
+					73,
+					73,
 					83,
 					"nba-official-1631200-2026-09-23",
 					0
@@ -13022,7 +13037,7 @@ installEarlyRuntimeCompatibility();
 				"DAL",
 				"8",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				26,
 				185.42000000000002,
@@ -13042,17 +13057,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						71,
 						55,
 						75,
 						69,
 						47,
-						40,
+						37,
 						75,
-						73
+						68
 					],
-					74,
-					74,
+					73,
+					73,
 					79,
 					"nba-official-1631204-2026-09-23",
 					0
@@ -13132,17 +13147,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						76,
 						63,
-						62,
-						72,
-						77,
-						55,
+						63,
+						71,
 						79,
-						73
+						53,
+						79,
+						70
 					],
-					79,
-					81,
+					78,
+					80,
 					78,
 					"nba-official-1631212-2026-09-23",
 					0
@@ -13157,7 +13172,7 @@ installEarlyRuntimeCompatibility();
 				"CLE",
 				"18",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				210.82,
@@ -13240,7 +13255,7 @@ installEarlyRuntimeCompatibility();
 				"CHA",
 				"14",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				208.28,
@@ -13263,9 +13278,9 @@ installEarlyRuntimeCompatibility();
 						69,
 						74,
 						47,
-						47,
-						67,
-						84,
+						52,
+						68,
+						78,
 						78,
 						60
 					],
@@ -13285,7 +13300,7 @@ installEarlyRuntimeCompatibility();
 				"TOR",
 				"32",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				26,
 				205.74,
@@ -13305,8 +13320,8 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						51,
-						69,
+						53,
+						73,
 						62,
 						53,
 						66,
@@ -13314,8 +13329,8 @@ installEarlyRuntimeCompatibility();
 						80,
 						51
 					],
-					71,
-					71,
+					72,
+					72,
 					86,
 					"nba-official-1631218-2026-09-23",
 					0
@@ -13388,17 +13403,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						83,
 						62,
 						80,
-						60,
-						44,
-						52,
+						65,
+						42,
+						43,
 						75,
-						72
+						71
 					],
-					79,
-					79,
+					78,
+					78,
 					83,
 					"nba-official-1631221-2026-09-23",
 					0
@@ -13412,8 +13427,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAL",
 				"12",
+				"PF",
 				"SF",
-				"SG",
 				"NBA2K",
 				24,
 				200.66,
@@ -13433,17 +13448,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
-						74,
-						62,
-						76,
-						70,
-						55,
 						73,
-						68
+						74,
+						63,
+						76,
+						75,
+						54,
+						73,
+						73
 					],
-					75,
 					77,
+					79,
 					85,
 					"nba-official-1631222-2026-09-23",
 					0
@@ -13547,8 +13562,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"IND",
 				"29",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				28,
 				193.04,
@@ -13568,17 +13583,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
-						62,
+						76,
+						64,
+						76,
+						74,
+						53,
+						56,
 						77,
-						66,
-						51,
-						48,
-						77,
-						72
+						73
 					],
-					73,
-					73,
+					75,
+					75,
 					71,
 					"nba-official-1631245-2026-09-23",
 					0
@@ -13613,17 +13628,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						84,
+						85,
 						62,
 						66,
-						50,
+						56,
 						46,
-						59,
+						61,
 						73,
 						64
 					],
-					75,
 					76,
+					77,
 					89,
 					"nba-official-1631248-2026-09-23",
 					0
@@ -13637,8 +13652,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"35",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				26,
 				205.74,
@@ -13682,8 +13697,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"17",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				25,
 				208.28,
@@ -13703,17 +13718,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
-						74,
+						78,
+						76,
 						49,
 						47,
-						73,
-						70,
+						69,
+						65,
 						67,
-						59
+						64
 					],
-					74,
-					75,
+					76,
+					77,
 					80,
 					"nba-official-1631255-2026-09-23",
 					0
@@ -13727,8 +13742,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"20",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				26,
 				193.04,
@@ -13748,14 +13763,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						78,
 						57,
-						65,
-						53,
-						42,
-						41,
+						66,
+						52,
+						45,
+						39,
 						69,
-						62
+						59
 					],
 					74,
 					74,
@@ -13793,12 +13808,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
 						72,
-						48,
-						56,
+						72,
+						47,
+						55,
 						52,
-						53,
+						60,
 						70,
 						56
 					],
@@ -13818,7 +13833,7 @@ installEarlyRuntimeCompatibility();
 				"POR",
 				"91",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				22,
 				198.12,
@@ -13838,17 +13853,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
+						73,
 						64,
-						60,
-						59,
-						60,
-						46,
+						61,
+						56,
+						58,
+						52,
 						77,
-						65
+						66
 					],
-					73,
-					77,
+					74,
+					78,
 					86,
 					"nba-official-1631321-2026-09-23",
 					0
@@ -13862,8 +13877,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIA",
 				"0",
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				30,
 				200.66,
@@ -13883,7 +13898,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						77,
 						63,
 						55,
 						55,
@@ -13892,8 +13907,8 @@ installEarlyRuntimeCompatibility();
 						68,
 						60
 					],
-					74,
-					74,
+					73,
+					73,
 					78,
 					"nba-official-1631323-2026-09-23",
 					0
@@ -13952,8 +13967,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ORL",
 				"30",
-				"SG",
 				"SF",
+				"PF",
 				"NBA2K",
 				28,
 				198.12,
@@ -13973,14 +13988,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						61,
 						63,
 						67,
-						69,
-						55,
-						62,
+						63,
+						54,
+						61,
 						73,
-						60
+						55
 					],
 					68,
 					68,
@@ -14019,9 +14034,9 @@ installEarlyRuntimeCompatibility();
 				[
 					[
 						87,
-						89,
-						73,
-						81,
+						90,
+						76,
+						80,
 						95,
 						89,
 						78,
@@ -14042,8 +14057,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHA",
 				"24",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				23,
 				200.66,
@@ -14063,17 +14078,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						85,
-						70,
-						77,
-						65,
+						82,
+						69,
+						76,
+						66,
 						59,
-						56,
+						55,
 						80,
-						76
+						73
 					],
-					85,
-					88,
+					83,
+					86,
 					84,
 					"nba-official-1641706-2026-09-23",
 					0
@@ -14087,8 +14102,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"22",
+				"C",
 				"PF",
-				"SF",
 				"NBA2K",
 				22,
 				205.74,
@@ -14108,17 +14123,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						73,
 						71,
 						59,
-						63,
-						65,
-						61,
+						58,
+						60,
+						72,
 						77,
 						60
 					],
-					73,
-					77,
+					74,
+					78,
 					78,
 					"nba-official-1641707-2026-09-23",
 					0
@@ -14153,11 +14168,11 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						66,
+						69,
 						73,
-						82,
-						86,
-						76,
+						80,
+						83,
+						77,
 						63,
 						90,
 						80
@@ -14200,10 +14215,10 @@ installEarlyRuntimeCompatibility();
 					[
 						57,
 						71,
-						73,
-						97,
-						86,
-						66,
+						75,
+						96,
+						85,
+						79,
 						93,
 						67
 					],
@@ -14222,8 +14237,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ORL",
 				"0",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				22,
 				200.66,
@@ -14243,17 +14258,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						81,
+						68,
 						79,
-						68,
-						78,
-						80,
-						68,
-						47,
+						84,
+						69,
+						56,
 						79,
 						82
 					],
-					80,
-					84,
+					82,
+					86,
 					87,
 					"nba-official-1641710-2026-09-23",
 					0
@@ -14288,17 +14303,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
+						76,
 						59,
 						64,
-						67,
-						54,
-						51,
+						66,
+						56,
+						60,
 						76,
-						62
+						63
 					],
-					73,
-					77,
+					75,
+					79,
 					86,
 					"nba-official-1641711-2026-09-23",
 					0
@@ -14357,8 +14372,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"45",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				21,
 				205.74,
@@ -14378,8 +14393,8 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
-						73,
+						76,
+						72,
 						58,
 						55,
 						63,
@@ -14404,7 +14419,7 @@ installEarlyRuntimeCompatibility();
 				"1",
 				"SF",
 				"PF",
-				"NBA2K",
+				"MANUAL_OVERRIDE",
 				22,
 				198.12,
 				104.32624510000001,
@@ -14468,17 +14483,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
 						71,
-						65,
-						58,
+						70,
 						63,
-						62,
+						57,
+						66,
+						72,
 						84,
-						68
+						65
 					],
-					78,
-					81,
+					77,
+					80,
 					88,
 					"nba-official-1641716-2026-09-23",
 					0
@@ -14558,14 +14573,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						87,
+						84,
 						69,
 						83,
-						57,
-						45,
-						45,
+						56,
+						43,
+						51,
 						76,
-						73
+						70
 					],
 					84,
 					88,
@@ -14583,7 +14598,7 @@ installEarlyRuntimeCompatibility();
 				"MEM",
 				"24",
 				"SG",
-				"PG",
+				"SF",
 				"NBA2K",
 				24,
 				195.58,
@@ -14603,7 +14618,7 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						69,
 						54,
 						65,
 						57,
@@ -14718,8 +14733,8 @@ installEarlyRuntimeCompatibility();
 				"UTA",
 				"23",
 				"PG",
-				"SF",
-				"NBA2K",
+				"SG",
+				"MANUAL_OVERRIDE",
 				23,
 				195.58,
 				83.91458845000001,
@@ -14808,7 +14823,7 @@ installEarlyRuntimeCompatibility();
 				"UTA",
 				"28",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				22,
 				198.12,
@@ -14828,17 +14843,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						70,
+						77,
+						69,
 						64,
-						49,
-						49,
-						49,
+						48,
+						52,
+						60,
 						70,
-						62
+						58
 					],
-					79,
-					83,
+					78,
+					82,
 					89,
 					"nba-official-1641729-2026-09-23",
 					0
@@ -14853,7 +14868,7 @@ installEarlyRuntimeCompatibility();
 				"BKN",
 				"21",
 				"PF",
-				"C",
+				"SF",
 				"NBA2K",
 				22,
 				208.28,
@@ -14873,17 +14888,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
-						72,
-						57,
+						68,
+						70,
 						56,
+						55,
+						68,
 						65,
-						56,
 						73,
-						73
+						71
 					],
-					76,
-					80,
+					75,
+					79,
 					83,
 					"nba-official-1641730-2026-09-23",
 					0
@@ -14918,17 +14933,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						68,
+						65,
 						66,
-						67,
-						78,
-						71,
+						63,
+						75,
+						72,
 						55,
 						81,
-						72
+						67
 					],
-					78,
-					82,
+					76,
+					80,
 					81,
 					"nba-official-1641731-2026-09-23",
 					0
@@ -15053,17 +15068,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
-						71,
-						62,
-						90,
-						79,
-						53,
+						73,
+						73,
+						60,
+						89,
+						80,
+						44,
 						81,
-						72
+						80
 					],
-					80,
-					80,
+					81,
+					81,
 					96,
 					"nba-official-1641739-2026-09-23",
 					0
@@ -15077,8 +15092,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIN",
 				"7",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				24,
 				195.58,
@@ -15098,17 +15113,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						68,
 						61,
 						61,
-						80,
+						82,
 						60,
-						50,
+						51,
 						78,
 						68
 					],
-					72,
 					74,
+					76,
 					87,
 					"nba-official-1641740-2026-09-23",
 					0
@@ -15146,9 +15161,9 @@ installEarlyRuntimeCompatibility();
 						77,
 						76,
 						46,
-						52,
-						83,
-						91,
+						49,
+						81,
+						89,
 						63,
 						71
 					],
@@ -15194,7 +15209,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					78,
 					"nba-official-1641745-2026-09-23",
-					2
+					4
 				]
 			],
 			[
@@ -15316,17 +15331,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						64,
 						74,
-						41,
+						43,
 						47,
 						80,
-						72,
+						74,
 						63,
-						70
+						62
 					],
-					79,
-					81,
+					78,
+					80,
 					87,
 					"nba-official-1641750-2026-09-23",
 					0
@@ -15340,8 +15355,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAL",
 				null,
+				"PF",
 				"SF",
-				null,
 				"NBA2K",
 				24,
 				200.66,
@@ -15423,8 +15438,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				null,
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				22,
 				203.2,
@@ -15440,11 +15455,11 @@ installEarlyRuntimeCompatibility();
 						43,
 						67,
 						64,
-						65,
 						64,
+						63,
 						66,
-						79,
-						54
+						78,
+						53
 					],
 					68,
 					72,
@@ -15461,8 +15476,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BKN",
 				"16",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				24,
 				213.36,
@@ -15552,8 +15567,8 @@ installEarlyRuntimeCompatibility();
 				"GSW",
 				"2",
 				"PG",
-				null,
-				"NBA2K",
+				"SG",
+				"MANUAL_OVERRIDE",
 				23,
 				193.04,
 				92.98643585,
@@ -15572,17 +15587,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						84,
 						70,
 						74,
 						60,
-						48,
-						59,
+						52,
+						53,
 						79,
-						68
+						69
 					],
-					79,
-					82,
+					81,
+					84,
 					93,
 					"nba-official-1641764-2026-09-23",
 					0
@@ -15596,8 +15611,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"18",
-				"C",
 				"PF",
+				"SF",
 				"NBA2K",
 				24,
 				200.66,
@@ -15709,10 +15724,10 @@ installEarlyRuntimeCompatibility();
 					[
 						71,
 						65,
-						60,
-						65,
+						56,
+						64,
 						68,
-						62,
+						67,
 						69,
 						60
 					],
@@ -15777,7 +15792,7 @@ installEarlyRuntimeCompatibility();
 				"WAS",
 				"00",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				23,
 				213.36,
@@ -15821,7 +15836,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				"27",
-				"PF",
+				"SG",
 				"SF",
 				"NBA2K",
 				22,
@@ -15845,14 +15860,14 @@ installEarlyRuntimeCompatibility();
 						68,
 						64,
 						60,
-						78,
-						75,
-						66,
-						81,
-						66
+						82,
+						69,
+						60,
+						83,
+						70
 					],
-					74,
-					78,
+					77,
+					81,
 					86,
 					"nba-official-1641775-2026-09-23",
 					0
@@ -15932,17 +15947,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						76,
 						74,
 						61,
-						58,
-						58,
-						53,
+						55,
+						57,
+						50,
 						76,
 						66
 					],
-					76,
 					77,
+					78,
 					92,
 					"nba-official-1641783-2026-09-23",
 					0
@@ -15977,14 +15992,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						69,
+						68,
 						66,
 						52,
 						49,
 						56,
 						81,
 						73,
-						53
+						51
 					],
 					70,
 					72,
@@ -16047,7 +16062,7 @@ installEarlyRuntimeCompatibility();
 				"MIA",
 				"9",
 				"SF",
-				"SG",
+				"PG",
 				"NBA2K",
 				25,
 				195.58,
@@ -16067,12 +16082,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						82,
 						66,
 						67,
-						56,
-						52,
-						48,
+						60,
+						49,
+						46,
 						79,
 						64
 					],
@@ -16118,7 +16133,7 @@ installEarlyRuntimeCompatibility();
 					62,
 					68,
 					"nba-official-1641800-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -16129,8 +16144,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHI",
 				"14",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				21,
 				203.2,
@@ -16150,14 +16165,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
-						76,
-						65,
-						56,
-						66,
-						59,
 						80,
-						71
+						74,
+						65,
+						55,
+						61,
+						56,
+						80,
+						68
 					],
 					81,
 					86,
@@ -16195,17 +16210,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						62,
-						69,
-						63,
-						85,
-						74,
-						63,
+						60,
+						64,
+						67,
+						77,
+						80,
+						68,
 						83,
-						62
+						61
 					],
-					75,
-					80,
+					74,
+					79,
 					90,
 					"nba-official-1641842-2026-09-23",
 					0
@@ -16280,10 +16295,10 @@ installEarlyRuntimeCompatibility();
 					[
 						72,
 						58,
-						75,
 						74,
-						56,
-						58,
+						69,
+						55,
+						57,
 						76,
 						69
 					],
@@ -16329,7 +16344,7 @@ installEarlyRuntimeCompatibility();
 					62,
 					74,
 					"nba-official-1641868-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -16340,8 +16355,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"TOR",
 				"18",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				26,
 				193.04,
@@ -16361,14 +16376,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						74,
 						58,
 						74,
 						63,
 						49,
 						47,
 						70,
-						65
+						63
 					],
 					70,
 					70,
@@ -16475,8 +16490,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIA",
 				"15",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				25,
 				195.58,
@@ -16496,17 +16511,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						75,
 						65,
 						67,
-						68,
-						54,
-						76,
+						63,
+						60,
+						67,
 						74,
-						64
+						67
 					],
-					72,
 					73,
+					74,
 					85,
 					"nba-official-1642066-2026-09-23",
 					0
@@ -16520,8 +16535,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DAL",
 				"10",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				21,
 				203.2,
@@ -16541,17 +16556,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						70,
-						65,
-						73,
-						64,
-						56,
-						75,
-						73
+						76,
+						71,
+						67,
+						78,
+						68,
+						62,
+						77,
+						75
 					],
-					76,
-					81,
+					78,
+					83,
 					86,
 					"nba-official-1642258-2026-09-23",
 					0
@@ -16586,17 +16601,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						72,
 						77,
-						67,
-						69,
-						82,
+						63,
+						70,
+						78,
 						73,
 						76,
-						77
+						74
 					],
-					83,
-					88,
+					81,
+					86,
 					78,
 					"nba-official-1642259-2026-09-23",
 					0
@@ -16766,17 +16781,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						78,
 						62,
 						78,
-						77,
-						61,
-						44,
+						79,
+						57,
+						38,
 						85,
-						73
+						72
 					],
-					79,
-					83,
+					78,
+					82,
 					91,
 					"nba-official-1642263-2026-09-23",
 					0
@@ -16791,7 +16806,7 @@ installEarlyRuntimeCompatibility();
 				"SAS",
 				"5",
 				"SG",
-				"PG",
+				"SF",
 				"NBA2K",
 				21,
 				198.12,
@@ -16811,17 +16826,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						81,
 						78,
-						83,
+						82,
 						82,
 						75,
-						56,
+						58,
 						83,
-						89
+						87
 					],
-					87,
-					92,
+					86,
+					91,
 					89,
 					"nba-official-1642264-2026-09-23",
 					0
@@ -16880,8 +16895,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"TOR",
 				"14",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				22,
 				193.04,
@@ -16901,17 +16916,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						80,
 						65,
 						66,
-						63,
+						59,
 						51,
-						49,
+						51,
 						80,
 						67
 					],
-					76,
-					80,
+					78,
+					82,
 					84,
 					"nba-official-1642266-2026-09-23",
 					0
@@ -16946,17 +16961,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						78,
 						60,
-						79,
-						48,
+						78,
+						49,
 						44,
-						47,
+						39,
 						76,
-						66
+						65
 					],
-					76,
-					81,
+					75,
+					80,
 					96,
 					"nba-official-1642267-2026-09-23",
 					0
@@ -16971,7 +16986,7 @@ installEarlyRuntimeCompatibility();
 				"UTA",
 				"8",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				21,
 				193.04,
@@ -16991,17 +17006,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						68,
 						66,
 						89,
-						59,
-						46,
-						42,
+						55,
+						40,
+						58,
 						82,
-						66
+						62
 					],
-					80,
-					85,
+					78,
+					83,
 					83,
 					"nba-official-1642268-2026-09-23",
 					0
@@ -17081,17 +17096,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						81,
 						74,
-						50,
+						49,
 						56,
-						85,
+						88,
 						91,
 						62,
-						74
+						76
 					],
-					82,
-					86,
+					84,
+					88,
 					88,
 					"nba-official-1642270-2026-09-23",
 					0
@@ -17126,17 +17141,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
-						75,
+						69,
+						70,
 						62,
 						56,
 						61,
 						79,
 						73,
-						63
+						60
 					],
+					74,
 					78,
-					82,
 					90,
 					"nba-official-1642271-2026-09-23",
 					0
@@ -17150,8 +17165,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"OKC",
 				"3",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				22,
 				190.5,
@@ -17171,17 +17186,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						84,
 						61,
 						72,
-						57,
-						47,
+						58,
+						50,
 						46,
 						73,
-						71
+						72
 					],
-					78,
-					82,
+					80,
+					84,
 					78,
 					"nba-official-1642272-2026-09-23",
 					0
@@ -17195,7 +17210,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"WAS",
 				"18",
-				"PF",
+				"SG",
 				"SF",
 				"NBA2K",
 				22,
@@ -17216,17 +17231,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						85,
 						68,
 						68,
-						64,
-						67,
-						57,
+						62,
+						68,
+						49,
 						74,
-						74
+						75
 					],
-					80,
-					84,
+					81,
+					85,
 					80,
 					"nba-official-1642273-2026-09-23",
 					0
@@ -17306,17 +17321,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
-						68,
-						52,
-						60,
-						61,
 						72,
+						68,
+						51,
+						63,
+						61,
+						70,
 						78,
-						58
+						60
 					],
-					73,
-					78,
+					74,
+					79,
 					81,
 					"nba-official-1642275-2026-09-23",
 					0
@@ -17351,17 +17366,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						67,
 						72,
-						73,
-						44,
-						47,
-						74,
-						90,
+						45,
+						46,
+						75,
+						86,
 						78,
-						61
+						58
 					],
-					79,
-					83,
+					78,
+					82,
 					89,
 					"nba-official-1642276-2026-09-23",
 					0
@@ -17421,7 +17436,7 @@ installEarlyRuntimeCompatibility();
 				"NYK",
 				"13",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				25,
 				187.96,
@@ -17443,15 +17458,15 @@ installEarlyRuntimeCompatibility();
 					[
 						75,
 						60,
-						77,
-						60,
-						43,
-						50,
+						82,
+						63,
+						44,
+						51,
 						78,
-						62
+						66
 					],
-					73,
-					74,
+					76,
+					77,
 					85,
 					"nba-official-1642278-2026-09-23",
 					0
@@ -17486,12 +17501,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						74,
 						68,
 						66,
-						62,
-						57,
-						60,
+						61,
+						58,
+						46,
 						78,
 						67
 					],
@@ -17548,8 +17563,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MEM",
 				"24",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				26,
 				190.5,
@@ -17569,17 +17584,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						86,
 						58,
 						79,
-						52,
-						45,
-						44,
+						54,
+						43,
+						51,
 						71,
-						61
+						66
 					],
-					76,
-					76,
+					78,
+					78,
 					84,
 					"nba-official-1642285-2026-09-23",
 					0
@@ -17594,7 +17609,7 @@ installEarlyRuntimeCompatibility();
 				"PHX",
 				"11",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				210.82,
@@ -17616,15 +17631,15 @@ installEarlyRuntimeCompatibility();
 					[
 						57,
 						75,
-						59,
-						52,
 						62,
+						46,
+						64,
 						68,
 						81,
 						61
 					],
-					75,
-					77,
+					76,
+					78,
 					91,
 					"nba-official-1642345-2026-09-23",
 					0
@@ -17659,17 +17674,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						65,
-						62,
-						60,
-						77,
-						72,
 						66,
+						62,
+						59,
+						73,
+						76,
+						67,
 						83,
 						65
 					],
-					74,
-					77,
+					75,
+					78,
 					87,
 					"nba-official-1642346-2026-09-23",
 					0
@@ -17684,7 +17699,7 @@ installEarlyRuntimeCompatibility();
 				"TOR",
 				"23",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				24,
 				185.42000000000002,
@@ -17706,15 +17721,15 @@ installEarlyRuntimeCompatibility();
 					[
 						69,
 						52,
-						84,
-						67,
+						86,
+						71,
 						46,
-						40,
+						43,
 						83,
 						72
 					],
-					76,
-					78,
+					77,
+					79,
 					91,
 					"nba-official-1642347-2026-09-23",
 					0
@@ -17773,7 +17788,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"OKC",
 				"25",
-				"PG",
+				"SF",
 				"SG",
 				"NBA2K",
 				24,
@@ -17794,17 +17809,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						85,
 						67,
 						76,
-						75,
+						74,
 						56,
-						48,
+						47,
 						75,
 						79
 					],
-					82,
 					84,
+					86,
 					76,
 					"nba-official-1642349-2026-09-23",
 					0
@@ -17832,17 +17847,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						61,
-						67,
-						62,
-						59,
-						64,
-						54,
+						71,
+						72,
+						60,
+						55,
+						63,
+						75,
 						78,
-						55
+						63
 					],
-					69,
-					72,
+					76,
+					79,
 					83,
 					"nba-official-1642350-2026-09-23",
 					2
@@ -17877,18 +17892,18 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						69,
+						67,
 						69,
 						58,
 						53,
 						58,
 						67,
 						84,
-						55
+						52
 					],
 					70,
 					71,
-					80,
+					84,
 					"nba-official-1642352-2026-09-23",
 					2
 				]
@@ -18081,8 +18096,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"8",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				21,
 				195.58,
@@ -18102,18 +18117,18 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
+						68,
 						53,
 						75,
 						46,
 						43,
 						48,
 						73,
-						54
+						56
 					],
 					70,
 					75,
-					80,
+					71,
 					"nba-official-1642358-2026-09-23",
 					0
 				]
@@ -18192,17 +18207,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						72,
 						64,
 						67,
-						60,
-						56,
-						53,
+						58,
+						50,
+						50,
 						80,
-						63
+						61
 					],
-					75,
-					77,
+					74,
+					76,
 					89,
 					"nba-official-1642363-2026-09-23",
 					0
@@ -18217,7 +18232,7 @@ installEarlyRuntimeCompatibility();
 				"WAS",
 				"5",
 				"SF",
-				"PF",
+				"SG",
 				"NBA2K",
 				25,
 				198.12,
@@ -18282,17 +18297,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						80,
+						81,
 						73,
 						49,
 						41,
 						62,
-						68,
+						72,
 						55,
 						61
 					],
-					73,
-					73,
+					75,
+					75,
 					85,
 					"nba-official-1642366-2026-09-23",
 					0
@@ -18352,7 +18367,7 @@ installEarlyRuntimeCompatibility();
 				"CHA",
 				null,
 				"PF",
-				null,
+				"SF",
 				"NBA2K",
 				23,
 				200.66,
@@ -18410,20 +18425,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						81,
 						66,
 						63,
 						72,
-						57,
-						46,
+						55,
+						44,
 						79,
-						68
+						69
 					],
-					78,
-					81,
+					79,
+					82,
 					89,
 					"nba-official-1642377-2026-09-23",
-					4
+					6
 				]
 			],
 			[
@@ -18461,7 +18476,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					81,
 					"nba-official-1642378-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -18473,7 +18488,7 @@ installEarlyRuntimeCompatibility();
 				"POR",
 				"15",
 				"C",
-				null,
+				"PF",
 				"NBA2K",
 				27,
 				213.36,
@@ -18538,17 +18553,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						80,
 						60,
 						77,
 						55,
-						47,
-						42,
+						45,
+						57,
 						75,
-						58
+						61
 					],
-					74,
-					77,
+					76,
+					79,
 					88,
 					"nba-official-1642383-2026-09-23",
 					0
@@ -18562,8 +18577,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"HOU",
 				"27",
+				"PF",
 				"SF",
-				"SG",
 				"NBA2K",
 				24,
 				198.12,
@@ -18717,7 +18732,7 @@ installEarlyRuntimeCompatibility();
 					64,
 					73,
 					"nba-official-1642392-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -18729,7 +18744,7 @@ installEarlyRuntimeCompatibility();
 				"LAC",
 				null,
 				"PF",
-				"SF",
+				"C",
 				"NBA2K",
 				22,
 				210.82,
@@ -18742,17 +18757,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						55,
-						66,
-						60,
-						58,
+						67,
+						71,
+						61,
+						62,
 						60,
 						68,
 						73,
-						53
+						59
 					],
-					69,
 					73,
+					77,
 					80,
 					"nba-official-1642394-2026-09-23",
 					0
@@ -18890,7 +18905,7 @@ installEarlyRuntimeCompatibility();
 					69,
 					84,
 					"nba-official-1642402-2026-09-23",
-					0
+					7
 				]
 			],
 			[
@@ -19012,17 +19027,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						81,
+						84,
 						66,
-						52,
-						50,
 						51,
-						58,
+						51,
+						49,
+						42,
 						65,
-						53
+						58
 					],
-					74,
 					75,
+					76,
 					83,
 					"nba-official-1642419-2026-09-23",
 					0
@@ -19082,7 +19097,7 @@ installEarlyRuntimeCompatibility();
 				"DET",
 				"35",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				26,
 				210.82,
@@ -19115,7 +19130,7 @@ installEarlyRuntimeCompatibility();
 					68,
 					84,
 					"nba-official-1642449-2026-09-23",
-					4
+					6
 				]
 			],
 			[
@@ -19147,17 +19162,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
+						81,
 						57,
 						80,
-						68,
-						49,
-						46,
+						65,
+						44,
+						47,
 						72,
 						73
 					],
-					79,
 					80,
+					81,
 					86,
 					"nba-official-1642450-2026-09-23",
 					0
@@ -19171,8 +19186,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DEN",
 				"21",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				25,
 				200.66,
@@ -19195,14 +19210,14 @@ installEarlyRuntimeCompatibility();
 						75,
 						64,
 						55,
-						59,
-						57,
-						52,
+						54,
+						61,
+						49,
 						70,
 						62
 					],
-					72,
 					73,
+					74,
 					82,
 					"nba-official-1642461-2026-09-23",
 					0
@@ -19255,7 +19270,7 @@ installEarlyRuntimeCompatibility();
 				"ATL",
 				"00",
 				"PG",
-				"SG",
+				null,
 				"NBA2K",
 				25,
 				185.42000000000002,
@@ -19455,17 +19470,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						84,
 						82,
-						80,
-						72,
-						74,
-						76,
-						59,
+						77,
+						82,
+						75,
+						61,
 						83,
 						80
 					],
-					87,
-					94,
+					90,
+					97,
 					91,
 					"nba-official-1642843-2026-09-23",
 					0
@@ -19500,17 +19515,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						86,
+						85,
 						70,
-						81,
-						69,
-						58,
-						51,
+						84,
+						68,
+						54,
+						55,
 						83,
-						78
+						80
 					],
-					85,
-					91,
+					86,
+					92,
 					85,
 					"nba-official-1642844-2026-09-23",
 					0
@@ -19545,14 +19560,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						81,
 						68,
-						79,
-						73,
+						78,
+						76,
 						60,
-						54,
+						59,
 						83,
-						78
+						77
 					],
 					83,
 					88,
@@ -19569,8 +19584,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"UTA",
 				"19",
-				"SG",
 				"SF",
+				"PF",
 				"NBA2K",
 				20,
 				205.74,
@@ -19590,14 +19605,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						83,
+						80,
 						73,
 						66,
-						62,
-						62,
-						52,
+						61,
+						65,
+						63,
 						80,
-						72
+						70
 					],
 					79,
 					85,
@@ -19637,15 +19652,15 @@ installEarlyRuntimeCompatibility();
 					[
 						76,
 						62,
-						81,
-						62,
-						50,
-						50,
+						82,
+						58,
+						51,
+						56,
 						80,
-						69
+						70
 					],
-					79,
-					86,
+					80,
+					87,
 					94,
 					"nba-official-1642847-2026-09-23",
 					0
@@ -19660,7 +19675,7 @@ installEarlyRuntimeCompatibility();
 				"WAS",
 				"12",
 				"SG",
-				"PG",
+				null,
 				"NBA2K",
 				20,
 				195.58,
@@ -19680,17 +19695,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						82,
+						80,
 						67,
-						70,
-						56,
-						50,
-						45,
+						68,
+						57,
+						46,
+						40,
 						78,
 						63
 					],
-					78,
-					84,
+					77,
+					83,
 					81,
 					"nba-official-1642848-2026-09-23",
 					0
@@ -19725,17 +19740,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						65,
+						75,
+						67,
 						81,
-						55,
-						50,
+						62,
+						52,
 						40,
 						79,
-						65
+						66
 					],
-					76,
-					82,
+					78,
+					84,
 					88,
 					"nba-official-1642849-2026-09-23",
 					0
@@ -19750,7 +19765,7 @@ installEarlyRuntimeCompatibility();
 				"OKC",
 				"12",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				20,
 				205.74,
@@ -19787,8 +19802,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHA",
 				"7",
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				21,
 				198.12,
@@ -19832,8 +19847,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"NOP",
 				"22",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				21,
 				205.74,
@@ -19853,14 +19868,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						76,
 						78,
-						72,
+						71,
 						58,
-						70,
-						75,
+						71,
+						78,
 						68,
-						71
+						70
 					],
 					79,
 					84,
@@ -19967,8 +19982,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHI",
 				"24",
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				19,
 				203.2,
@@ -19990,15 +20005,15 @@ installEarlyRuntimeCompatibility();
 					[
 						66,
 						67,
-						61,
-						62,
-						54,
-						54,
-						78,
-						57
+						64,
+						58,
+						57,
+						65,
+						79,
+						58
 					],
-					72,
-					79,
+					73,
+					80,
 					48,
 					"nba-official-1642855-2026-09-23",
 					0
@@ -20033,17 +20048,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						76,
 						69,
 						81,
 						60,
 						53,
-						51,
+						41,
 						76,
-						68
+						71
 					],
-					76,
-					82,
+					77,
+					83,
 					78,
 					"nba-official-1642856-2026-09-23",
 					0
@@ -20057,8 +20072,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"25",
-				"PG",
 				"SG",
+				"PG",
 				"NBA2K",
 				20,
 				195.58,
@@ -20078,17 +20093,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
+						74,
 						61,
-						81,
-						60,
-						56,
-						50,
+						82,
+						63,
+						54,
+						47,
 						80,
 						70
 					],
-					74,
-					80,
+					75,
+					81,
 					84,
 					"nba-official-1642857-2026-09-23",
 					0
@@ -20102,8 +20117,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"ORL",
 				"11",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				20,
 				185.42000000000002,
@@ -20126,14 +20141,14 @@ installEarlyRuntimeCompatibility();
 						76,
 						66,
 						73,
-						58,
-						45,
-						46,
+						60,
+						53,
+						41,
 						79,
-						63
+						64
 					],
-					72,
-					78,
+					73,
+					79,
 					84,
 					"nba-official-1642859-2026-09-23",
 					0
@@ -20147,8 +20162,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"WAS",
 				"27",
-				"PF",
 				"SF",
+				"SG",
 				"NBA2K",
 				20,
 				205.74,
@@ -20168,17 +20183,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
-						70,
+						68,
+						68,
 						65,
 						57,
 						54,
-						47,
+						38,
 						74,
-						71
+						62
 					],
-					78,
-					84,
+					74,
+					80,
 					92,
 					"nba-official-1642860-2026-09-23",
 					0
@@ -20258,17 +20273,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						56,
+						66,
 						70,
-						44,
-						60,
-						83,
+						45,
+						61,
 						80,
+						83,
 						68,
-						58
+						64
 					],
-					73,
-					79,
+					76,
+					82,
 					85,
 					"nba-official-1642863-2026-09-23",
 					0
@@ -20282,8 +20297,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				"28",
+				"SG",
 				"SF",
-				"PG",
 				"NBA2K",
 				20,
 				198.12,
@@ -20303,14 +20318,14 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
-						65,
-						60,
-						68,
-						61,
+						75,
 						66,
+						61,
+						71,
+						61,
+						58,
 						78,
-						70
+						72
 					],
 					75,
 					81,
@@ -20341,17 +20356,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						71,
-						71,
-						64,
+						85,
+						76,
+						73,
+						60,
 						65,
-						58,
+						67,
 						77,
-						61
+						73
 					],
-					73,
-					76,
+					83,
+					86,
 					80,
 					"nba-official-1642865-2026-09-23",
 					0
@@ -20386,17 +20401,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						44,
-						68,
-						44,
-						44,
+						54,
 						70,
-						78,
+						44,
+						44,
+						71,
+						85,
 						73,
-						52
+						57
 					],
-					72,
-					79,
+					76,
+					83,
 					85,
 					"nba-official-1642866-2026-09-23",
 					0
@@ -20431,12 +20446,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
-						76,
-						67,
-						72,
 						73,
+						76,
 						66,
+						70,
+						73,
+						67,
 						83,
 						69
 					],
@@ -20478,15 +20493,15 @@ installEarlyRuntimeCompatibility();
 					[
 						68,
 						62,
-						61,
-						74,
-						68,
-						64,
+						62,
+						73,
+						67,
+						39,
 						83,
-						68
+						67
 					],
-					76,
-					82,
+					75,
+					81,
 					87,
 					"nba-official-1642868-2026-09-23",
 					0
@@ -20572,7 +20587,7 @@ installEarlyRuntimeCompatibility();
 					63,
 					60,
 					"nba-official-1642870-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -20584,7 +20599,7 @@ installEarlyRuntimeCompatibility();
 				"BOS",
 				"77",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				24,
 				210.82,
@@ -20649,12 +20664,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						76,
 						71,
-						66,
-						50,
-						58,
-						72,
+						64,
+						48,
+						56,
+						73,
 						65,
 						62
 					],
@@ -20764,7 +20779,7 @@ installEarlyRuntimeCompatibility();
 				"MEM",
 				"14",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				25,
 				200.66,
@@ -20786,10 +20801,10 @@ installEarlyRuntimeCompatibility();
 					[
 						66,
 						62,
-						69,
-						64,
-						57,
-						49,
+						67,
+						63,
+						58,
+						60,
 						77,
 						62
 					],
@@ -20808,8 +20823,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CLE",
 				"24",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				22,
 				193.04,
@@ -20829,17 +20844,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
-						61,
-						76,
-						54,
-						42,
-						45,
+						82,
+						66,
+						80,
+						53,
+						43,
+						56,
 						77,
-						61
+						66
 					],
-					71,
-					75,
+					77,
+					81,
 					80,
 					"nba-official-1642878-2026-09-23",
 					0
@@ -20898,8 +20913,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"7",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				24,
 				193.04,
@@ -21002,17 +21017,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						68,
 						62,
-						66,
-						64,
+						70,
 						65,
-						54,
+						59,
+						53,
 						83,
-						69
+						66
 					],
-					74,
-					77,
+					73,
+					76,
 					93,
 					"nba-official-1642883-2026-09-23",
 					0
@@ -21072,7 +21087,7 @@ installEarlyRuntimeCompatibility();
 				"NYK",
 				"51",
 				"PF",
-				"C",
+				"SF",
 				"NBA2K",
 				21,
 				205.74,
@@ -21097,7 +21112,7 @@ installEarlyRuntimeCompatibility();
 						54,
 						54,
 						60,
-						53,
+						57,
 						77,
 						58
 					],
@@ -21213,17 +21228,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						81,
 						53,
-						83,
-						55,
-						38,
-						38,
+						75,
+						56,
+						42,
+						36,
 						69,
-						57
+						65
 					],
-					70,
-					74,
+					75,
+					79,
 					80,
 					"nba-official-1642892-2026-09-23",
 					0
@@ -21264,7 +21279,7 @@ installEarlyRuntimeCompatibility();
 					65,
 					67,
 					"nba-official-1642893-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -21341,17 +21356,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						77,
+						80,
 						68,
+						72,
 						70,
-						63,
-						59,
-						66,
+						58,
+						75,
 						82,
-						70
+						72
 					],
-					80,
-					83,
+					82,
+					85,
 					84,
 					"nba-official-1642907-2026-09-23",
 					0
@@ -21514,17 +21529,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						79,
-						60,
-						77,
-						57,
-						49,
-						53,
 						81,
-						66
+						60,
+						78,
+						52,
+						46,
+						44,
+						81,
+						67
 					],
-					74,
-					77,
+					76,
+					79,
 					73,
 					"nba-official-1642914-2026-09-23",
 					2
@@ -21559,17 +21574,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						76,
+						62,
 						66,
-						61,
-						68,
-						75,
-						58,
-						50,
+						71,
+						57,
+						56,
 						82,
-						58
+						67
 					],
-					70,
-					72,
+					73,
+					75,
 					84,
 					"nba-official-1642918-2026-09-23",
 					0
@@ -21583,7 +21598,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				"4",
-				"PG",
+				"PF",
 				"SF",
 				"NBA2K",
 				24,
@@ -21604,17 +21619,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						77,
 						71,
-						70,
+						73,
 						52,
-						46,
-						46,
+						44,
+						48,
 						74,
 						62
 					],
-					74,
-					76,
+					75,
+					77,
 					86,
 					"nba-official-1642920-2026-09-23",
 					0
@@ -21655,7 +21670,7 @@ installEarlyRuntimeCompatibility();
 					72,
 					80,
 					"nba-official-1642923-2026-09-23",
-					0
+					7
 				]
 			],
 			[
@@ -21706,7 +21721,7 @@ installEarlyRuntimeCompatibility();
 				null,
 				"C",
 				null,
-				"INFERRED",
+				"NBA2K",
 				23,
 				213.36,
 				97.52235955,
@@ -21718,20 +21733,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						58,
-						70,
-						57,
+						68,
 						61,
-						72,
-						72,
-						64,
-						64
+						41,
+						40,
+						57,
+						65,
+						55,
+						52
 					],
-					65,
 					68,
 					71,
+					75,
 					"nba-official-1642927-2026-09-23",
-					3
+					8
 				]
 			],
 			[
@@ -21765,15 +21780,15 @@ installEarlyRuntimeCompatibility();
 					[
 						52,
 						71,
-						49,
-						60,
+						52,
+						62,
 						83,
-						88,
+						87,
 						72,
 						60
 					],
-					74,
-					76,
+					75,
+					77,
 					82,
 					"nba-official-1642928-2026-09-23",
 					0
@@ -21866,7 +21881,7 @@ installEarlyRuntimeCompatibility();
 					71,
 					78,
 					"nba-official-1642935-2026-09-23",
-					2
+					4
 				]
 			],
 			[
@@ -21968,7 +21983,7 @@ installEarlyRuntimeCompatibility();
 				"LAC",
 				"14",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				23,
 				210.82,
@@ -22057,8 +22072,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"GSW",
 				"3",
-				"SG",
 				"SF",
+				"SG",
 				"NBA2K",
 				23,
 				190.5,
@@ -22078,17 +22093,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
+						77,
 						64,
 						61,
-						75,
-						53,
-						48,
+						66,
+						56,
+						47,
 						76,
-						70
+						67
 					],
-					74,
-					77,
+					75,
+					78,
 					83,
 					"nba-official-1642954-2026-09-23",
 					2
@@ -22123,20 +22138,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
-						54,
+						75,
+						59,
 						57,
 						54,
 						44,
-						57,
+						43,
 						71,
-						55
+						59
 					],
-					68,
 					70,
+					72,
 					84,
 					"nba-official-1642959-2026-09-23",
-					4
+					6
 				]
 			],
 			[
@@ -22148,7 +22163,7 @@ installEarlyRuntimeCompatibility();
 				"BKN",
 				"4",
 				"SG",
-				"PG",
+				"SF",
 				"NBA2K",
 				21,
 				195.58,
@@ -22193,7 +22208,7 @@ installEarlyRuntimeCompatibility();
 				"OKC",
 				"23",
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				24,
 				195.58,
@@ -22395,18 +22410,18 @@ installEarlyRuntimeCompatibility();
 					[
 						78,
 						50,
-						72,
-						49,
+						78,
+						50,
 						34,
-						43,
+						34,
 						72,
 						63
 					],
-					71,
-					73,
+					72,
+					74,
 					77,
 					"nba-official-1643018-2026-09-23",
-					5
+					9
 				]
 			],
 			[
@@ -22507,7 +22522,7 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BKN",
 				"31",
-				"SF",
+				"SG",
 				"PF",
 				"NBA2K",
 				24,
@@ -22528,17 +22543,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						67,
-						70,
-						62,
 						69,
+						71,
+						62,
+						63,
 						65,
-						65,
+						54,
 						79,
-						56
+						58
 					],
-					71,
-					73,
+					72,
+					74,
 					85,
 					"nba-official-1643052-2026-09-23",
 					0
@@ -22579,7 +22594,7 @@ installEarlyRuntimeCompatibility();
 					62,
 					77,
 					"nba-official-1643070-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -22617,7 +22632,7 @@ installEarlyRuntimeCompatibility();
 					62,
 					60,
 					"nba-official-1643093-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -22655,7 +22670,7 @@ installEarlyRuntimeCompatibility();
 					66,
 					65,
 					"nba-official-1643148-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -22667,7 +22682,7 @@ installEarlyRuntimeCompatibility();
 				"POR",
 				null,
 				"SF",
-				"SG",
+				"PF",
 				"NBA2K",
 				24,
 				203.2,
@@ -22738,7 +22753,7 @@ installEarlyRuntimeCompatibility();
 					65,
 					72,
 					"nba-official-1643394-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -22764,16 +22779,16 @@ installEarlyRuntimeCompatibility();
 				[
 					[
 						75,
-						73,
-						69,
+						77,
+						68,
 						62,
-						56,
-						59,
+						58,
+						58,
 						83,
-						62
+						63
 					],
-					79,
-					86,
+					80,
+					87,
 					83,
 					"nba-official-1643407-2026-09-23",
 					0
@@ -22801,17 +22816,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						78,
-						70,
-						72,
-						70,
-						54,
-						46,
+						81,
+						73,
+						76,
+						67,
+						59,
+						49,
 						82,
-						67
+						70
 					],
-					79,
-					86,
+					81,
+					88,
 					80,
 					"nba-official-1643408-2026-09-23",
 					0
@@ -22839,17 +22854,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
+						81,
+						76,
+						73,
+						57,
+						69,
 						77,
 						76,
-						67,
-						58,
-						59,
-						76,
-						75,
-						67
+						74
 					],
-					79,
-					86,
+					84,
+					91,
 					80,
 					"nba-official-1643409-2026-09-23",
 					0
@@ -22864,7 +22879,7 @@ installEarlyRuntimeCompatibility();
 				"CHI",
 				"8",
 				"PF",
-				"C",
+				"SF",
 				"NBA2K",
 				20,
 				208.28,
@@ -22877,17 +22892,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						65,
-						76,
-						61,
-						71,
+						79,
+						79,
+						62,
 						74,
 						72,
+						61,
 						82,
-						64
+						74
 					],
-					77,
-					83,
+					82,
+					88,
 					67,
 					"nba-official-1643410-2026-09-23",
 					0
@@ -22902,8 +22917,8 @@ installEarlyRuntimeCompatibility();
 				"SAC",
 				"5",
 				"PG",
-				"SF",
-				"NBA2K",
+				"SG",
+				"MANUAL_OVERRIDE",
 				19,
 				187.96,
 				86.1825503,
@@ -22915,20 +22930,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						76,
-						63,
-						85,
-						55,
-						41,
+						84,
+						64,
+						87,
+						54,
 						40,
+						43,
 						82,
-						60
+						69
 					],
-					77,
-					82,
+					84,
+					91,
 					80,
 					"nba-official-1643411-2026-09-23",
-					6
+					10
 				]
 			],
 			[
@@ -22953,17 +22968,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						59,
-						83,
-						70,
-						48,
-						38,
+						76,
+						61,
 						82,
-						63
+						64,
+						54,
+						46,
+						82,
+						67
 					],
-					74,
-					81,
+					76,
+					83,
 					80,
 					"nba-official-1643412-2026-09-23",
 					0
@@ -22977,8 +22992,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				"1",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				19,
 				198.12,
@@ -22991,17 +23006,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						75,
+						79,
 						57,
-						80,
-						59,
-						48,
-						42,
+						78,
+						60,
+						49,
+						53,
 						74,
-						65
+						69
 					],
-					75,
-					82,
+					78,
+					85,
 					80,
 					"nba-official-1643413-2026-09-23",
 					0
@@ -23029,17 +23044,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						74,
+						79,
 						67,
 						80,
-						61,
-						45,
-						40,
+						57,
+						47,
+						41,
 						77,
-						60
+						66
 					],
-					74,
-					80,
+					77,
+					83,
 					80,
 					"nba-official-1643414-2026-09-23",
 					0
@@ -23053,8 +23068,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIL",
 				"0",
+				"PG",
 				"SG",
-				"SF",
 				"NBA2K",
 				21,
 				193.04,
@@ -23067,17 +23082,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						64,
-						69,
-						63,
-						50,
-						49,
-						77,
-						60
+						78,
+						68,
+						76,
+						59,
+						51,
+						66,
+						78,
+						67
 					],
-					73,
-					78,
+					77,
+					82,
 					80,
 					"nba-official-1643415-2026-09-23",
 					0
@@ -23091,8 +23106,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"BOS",
 				"12",
-				"C",
 				"PF",
+				"C",
 				"NBA2K",
 				19,
 				210.82,
@@ -23143,17 +23158,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						69,
-						64,
-						68,
+						74,
+						65,
+						65,
 						55,
-						49,
-						49,
+						52,
+						50,
 						69,
-						56
+						61
 					],
-					72,
-					79,
+					75,
+					82,
 					80,
 					"nba-official-1643417-2026-09-23",
 					0
@@ -23232,7 +23247,7 @@ installEarlyRuntimeCompatibility();
 					77,
 					80,
 					"nba-official-1643419-2026-09-23",
-					4
+					6
 				]
 			],
 			[
@@ -23243,8 +23258,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CLE",
 				"15",
+				"SF",
 				"SG",
-				"PG",
 				"NBA2K",
 				20,
 				195.58,
@@ -23257,17 +23272,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
-						52,
-						70,
-						61,
-						41,
-						42,
-						74,
-						58
+						81,
+						57,
+						67,
+						62,
+						46,
+						46,
+						75,
+						65
 					],
-					70,
-					76,
+					78,
+					84,
 					80,
 					"nba-official-1643509-2026-09-23",
 					0
@@ -23333,17 +23348,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						68,
-						66,
-						52,
-						48,
-						46,
+						74,
+						70,
+						62,
+						51,
+						55,
+						59,
 						73,
-						53
+						57
 					],
-					71,
-					77,
+					73,
+					79,
 					80,
 					"nba-official-1643512-2026-09-23",
 					0
@@ -23371,17 +23386,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						73,
 						53,
-						81,
-						57,
-						40,
-						38,
+						83,
+						60,
+						49,
+						47,
 						78,
-						57
+						62
 					],
-					70,
-					76,
+					72,
+					78,
 					79,
 					"nba-official-1643515-2026-09-23",
 					0
@@ -23395,8 +23410,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DAL",
 				"14",
-				"PF",
 				"C",
+				"PF",
 				"NBA2K",
 				20,
 				205.74,
@@ -23409,17 +23424,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						62,
 						69,
+						73,
 						52,
-						57,
-						68,
-						67,
+						58,
+						62,
+						73,
 						83,
-						52
+						59
 					],
-					73,
-					79,
+					76,
+					82,
 					77,
 					"nba-official-1643516-2026-09-23",
 					0
@@ -23434,7 +23449,7 @@ installEarlyRuntimeCompatibility();
 				"CHI",
 				"5",
 				"SF",
-				"SG",
+				"PG",
 				"NBA2K",
 				21,
 				200.66,
@@ -23561,17 +23576,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						59,
 						68,
-						56,
-						49,
-						75,
-						69,
+						71,
+						53,
+						48,
+						80,
+						77,
 						63,
-						64
+						71
 					],
-					73,
 					78,
+					83,
 					80,
 					"nba-official-1643530-2026-09-23",
 					0
@@ -23751,17 +23766,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						59,
+						65,
 						68,
-						62,
-						63,
-						73,
+						64,
+						64,
 						68,
+						71,
 						78,
-						56
+						61
 					],
-					71,
-					75,
+					73,
+					77,
 					84,
 					"nba-official-1643544-2026-09-23",
 					0
@@ -23775,8 +23790,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DAL",
 				"55",
-				"SG",
 				"PG",
+				"SG",
 				"NBA2K",
 				20,
 				195.58,
@@ -23789,17 +23804,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
-						62,
-						69,
+						74,
+						64,
+						71,
 						53,
 						48,
 						51,
 						73,
-						57
+						61
 					],
-					69,
-					75,
+					70,
+					76,
 					80,
 					"nba-official-1643547-2026-09-23",
 					0
@@ -23814,7 +23829,7 @@ installEarlyRuntimeCompatibility();
 				"BKN",
 				"34",
 				"PF",
-				"C",
+				null,
 				"NBA2K",
 				22,
 				205.74,
@@ -23903,17 +23918,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						72,
+						76,
 						50,
 						82,
-						58,
-						40,
-						38,
+						60,
+						50,
+						33,
 						71,
-						60
+						63
 					],
-					70,
-					73,
+					72,
+					75,
 					83,
 					"nba-official-1643552-2026-09-23",
 					0
@@ -23927,8 +23942,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"MIA",
 				"4",
+				"PG",
 				"SG",
-				"SF",
 				"NBA2K",
 				22,
 				193.04,
@@ -23941,17 +23956,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						73,
+						75,
 						55,
 						65,
-						54,
-						43,
+						67,
+						48,
 						45,
 						75,
-						56
+						67
 					],
-					69,
-					73,
+					72,
+					76,
 					85,
 					"nba-official-1643553-2026-09-23",
 					0
@@ -23967,7 +23982,7 @@ installEarlyRuntimeCompatibility();
 				"10",
 				"SG",
 				null,
-				"NBA2K",
+				"MANUAL_OVERRIDE",
 				24,
 				195.58,
 				95.2543977,
@@ -24068,7 +24083,7 @@ installEarlyRuntimeCompatibility();
 					64,
 					59,
 					"nba-official-1643564-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24093,17 +24108,17 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						71,
-						51,
-						63,
-						57,
-						43,
-						39,
+						75,
+						54,
+						62,
+						58,
+						49,
+						38,
 						74,
-						58
+						60
 					],
-					68,
-					72,
+					70,
+					74,
 					81,
 					"nba-official-1643567-2026-09-23",
 					0
@@ -24117,8 +24132,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"LAC",
 				null,
-				"SF",
 				"PF",
+				"SF",
 				"NBA2K",
 				22,
 				200.66,
@@ -24232,7 +24247,7 @@ installEarlyRuntimeCompatibility();
 				"CHA",
 				null,
 				"PG",
-				null,
+				"SG",
 				"NBA2K",
 				21,
 				187.96,
@@ -24296,7 +24311,7 @@ installEarlyRuntimeCompatibility();
 					63,
 					67,
 					"nba-official-1643575-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24421,8 +24436,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHI",
 				null,
+				"C",
 				"PF",
-				null,
 				"NBA2K",
 				22,
 				203.2,
@@ -24486,7 +24501,7 @@ installEarlyRuntimeCompatibility();
 					65,
 					80,
 					"nba-official-1643592-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24498,7 +24513,7 @@ installEarlyRuntimeCompatibility();
 				"ORL",
 				"25",
 				"C",
-				"PF",
+				null,
 				"NBA2K",
 				22,
 				208.28,
@@ -24535,8 +24550,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"HOU",
 				null,
-				"PG",
-				null,
+				"SG",
+				"SF",
 				"NBA2K",
 				23,
 				198.12,
@@ -24600,7 +24615,7 @@ installEarlyRuntimeCompatibility();
 					62,
 					77,
 					"nba-official-1643614-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24638,7 +24653,7 @@ installEarlyRuntimeCompatibility();
 					65,
 					58,
 					"nba-official-1643620-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -24687,8 +24702,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DEN",
 				null,
-				"PF",
 				"SF",
+				"PF",
 				"NBA2K",
 				25,
 				null,
@@ -24701,20 +24716,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						64,
-						66,
+						67,
+						67,
 						62,
-						62,
-						56,
+						63,
+						58,
 						59,
 						76,
-						54
+						57
 					],
-					68,
-					69,
+					70,
+					71,
 					83,
 					"nba-official-1643624-2026-09-23",
-					8
+					12
 				]
 			],
 			[
@@ -24752,7 +24767,7 @@ installEarlyRuntimeCompatibility();
 					64,
 					67,
 					"nba-official-1643627-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24763,9 +24778,9 @@ installEarlyRuntimeCompatibility();
 				[],
 				"GSW",
 				null,
-				"SF",
-				null,
-				"INFERRED",
+				"C",
+				"PF",
+				"NBA2K",
 				24,
 				null,
 				null,
@@ -24777,20 +24792,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						65,
-						65,
-						63,
-						65,
-						63,
-						64,
-						64,
-						64
+						71,
+						69,
+						57,
+						57,
+						59,
+						75,
+						68,
+						56
 					],
-					64,
-					66,
-					72,
+					71,
+					73,
+					80,
 					"nba-official-1643633-2026-09-23",
-					7
+					13
 				]
 			],
 			[
@@ -24828,7 +24843,7 @@ installEarlyRuntimeCompatibility();
 					68,
 					63,
 					"nba-official-1643634-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24839,8 +24854,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"CHI",
 				null,
+				"PG",
 				"SG",
-				null,
 				"NBA2K",
 				23,
 				null,
@@ -24853,20 +24868,20 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						73,
 						57,
 						62,
 						66,
 						48,
 						62,
 						75,
-						55
+						58
 					],
-					68,
-					71,
+					69,
+					72,
 					81,
 					"nba-official-1643637-2026-09-23",
-					9
+					14
 				]
 			],
 			[
@@ -24942,7 +24957,7 @@ installEarlyRuntimeCompatibility();
 					66,
 					64,
 					"nba-official-1643655-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -24980,7 +24995,7 @@ installEarlyRuntimeCompatibility();
 					70,
 					70,
 					"nba-official-1643709-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -25018,7 +25033,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					72,
 					"nba-official-1643710-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25030,7 +25045,7 @@ installEarlyRuntimeCompatibility();
 				"OKC",
 				null,
 				"SG",
-				null,
+				"SF",
 				"NBA2K",
 				22,
 				null,
@@ -25043,12 +25058,12 @@ installEarlyRuntimeCompatibility();
 				},
 				[
 					[
-						70,
+						69,
 						62,
 						61,
 						53,
 						46,
-						45,
+						41,
 						68,
 						55
 					],
@@ -25056,7 +25071,7 @@ installEarlyRuntimeCompatibility();
 					72,
 					77,
 					"nba-official-1643717-2026-09-23",
-					9
+					14
 				]
 			],
 			[
@@ -25094,7 +25109,7 @@ installEarlyRuntimeCompatibility();
 					63,
 					77,
 					"nba-official-1643724-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25132,7 +25147,7 @@ installEarlyRuntimeCompatibility();
 					64,
 					74,
 					"nba-official-1643727-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25170,7 +25185,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					64,
 					"nba-official-1643732-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25182,7 +25197,7 @@ installEarlyRuntimeCompatibility();
 				"NOP",
 				"8",
 				"PF",
-				null,
+				"C",
 				"NBA2K",
 				22,
 				205.74,
@@ -25246,7 +25261,7 @@ installEarlyRuntimeCompatibility();
 					64,
 					75,
 					"nba-official-1643740-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25284,7 +25299,7 @@ installEarlyRuntimeCompatibility();
 					68,
 					63,
 					"nba-official-1643744-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25322,7 +25337,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					80,
 					"nba-official-1643754-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25398,7 +25413,7 @@ installEarlyRuntimeCompatibility();
 					61,
 					76,
 					"nba-official-1643761-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -25436,7 +25451,7 @@ installEarlyRuntimeCompatibility();
 					69,
 					78,
 					"nba-official-1643778-2026-09-23",
-					7
+					11
 				]
 			],
 			[
@@ -25474,7 +25489,7 @@ installEarlyRuntimeCompatibility();
 					67,
 					70,
 					"nba-official-1643792-2026-09-23",
-					3
+					5
 				]
 			],
 			[
@@ -25485,8 +25500,8 @@ installEarlyRuntimeCompatibility();
 				[],
 				"DEN",
 				null,
-				"SF",
 				"SG",
+				"SF",
 				"NBA2K",
 				29,
 				null,
@@ -25512,7 +25527,7 @@ installEarlyRuntimeCompatibility();
 					71,
 					72,
 					"nba-official-1643813-2026-09-23",
-					8
+					12
 				]
 			]
 		];
@@ -25520,7 +25535,7 @@ installEarlyRuntimeCompatibility();
 		return {
 			...{
 				"schemaVersion": 2,
-				"datasetVersion": "nba-official-2026-27-2026-09-23+nba2k27-api-2026-09-22+potential-age1.v1",
+				"datasetVersion": "nba-official-2026-27-2026-09-23+nba2k27-api-2026-11-28+potential-age1.v1",
 				"generatedAt": "2026-09-23T00:00:00.000Z",
 				"ratingModelVersion": "nba2k27-api-full-profile-map-v1",
 				"source": {
@@ -25560,12 +25575,11 @@ installEarlyRuntimeCompatibility();
 					],
 					"hupuMappingVersion": "unmapped",
 					"nba2k": {
-						"snapshotVersion": "nba2kapi-2k27-2026-09-22",
+						"snapshotVersion": "nba2kapi-2k27-2026-11-28",
 						"provider": "NBA2K API",
-						"url": "build-time NBA2K API snapshot; no runtime request",
 						"official": false,
 						"mappingVersion": "nba2k27-eight-attribute-map.v1",
-						"syncedAt": "2026-09-23T00:00:00.000Z"
+						"syncedAt": "2026-12-04T01:46:35.033Z"
 					}
 				},
 				"historicalTemplates": [
@@ -26620,7 +26634,7 @@ installEarlyRuntimeCompatibility();
 						"eligible": true
 					}
 				],
-				"positionModelVersion": "nba2k27-official-roster-positions-v1"
+				"positionModelVersion": "nba2k27-primary-secondary-v1+nba2k27-position-overrides-2026-10-20.1"
 			},
 			players
 		};
@@ -53501,11 +53515,11 @@ installEarlyRuntimeCompatibility();
 			};
 		}) };
 	})();
-	d["retiredLegend2kRatings"] = JSON.parse("{\"players\":[{\"sourcePlayerId\":\"nba:76003\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":73,\"finishing\":94,\"playmaking\":57,\"perimeterDefense\":76,\"interiorDefense\":94,\"rebounding\":98,\"athleticism\":85,\"basketballIq\":92},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:951\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":96,\"finishing\":76,\"playmaking\":85,\"perimeterDefense\":83,\"interiorDefense\":55,\"rebounding\":58,\"athleticism\":87,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2546\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":92,\"finishing\":81,\"playmaking\":87,\"perimeterDefense\":78,\"interiorDefense\":74,\"rebounding\":83,\"athleticism\":87,\"basketballIq\":89},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76054\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":89,\"finishing\":67,\"playmaking\":94,\"perimeterDefense\":78,\"interiorDefense\":49,\"rebounding\":30,\"athleticism\":90,\"basketballIq\":89},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:76056\",\"peakOverall\":91,\"peakAttributes\":{\"shooting\":92,\"finishing\":77,\"playmaking\":76,\"perimeterDefense\":91,\"interiorDefense\":65,\"rebounding\":88,\"athleticism\":86,\"basketballIq\":93},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:600013\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":91,\"finishing\":87,\"playmaking\":82,\"perimeterDefense\":83,\"interiorDefense\":81,\"rebounding\":85,\"athleticism\":86,\"basketballIq\":88},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76127\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":93,\"finishing\":88,\"playmaking\":81,\"perimeterDefense\":89,\"interiorDefense\":84,\"rebounding\":95,\"athleticism\":91,\"basketballIq\":92},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76166\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":88,\"finishing\":67,\"playmaking\":90,\"perimeterDefense\":84,\"interiorDefense\":55,\"rebounding\":44,\"athleticism\":87,\"basketballIq\":89},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:1449\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":97,\"finishing\":74,\"playmaking\":85,\"perimeterDefense\":88,\"interiorDefense\":77,\"rebounding\":76,\"athleticism\":77,\"basketballIq\":98},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:977\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":93,\"finishing\":84,\"playmaking\":89,\"perimeterDefense\":91,\"interiorDefense\":71,\"rebounding\":51,\"athleticism\":90,\"basketballIq\":97},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:76375\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":71,\"finishing\":92,\"playmaking\":60,\"perimeterDefense\":72,\"interiorDefense\":95,\"rebounding\":99,\"athleticism\":88,\"basketballIq\":91},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:600003\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":94,\"finishing\":64,\"playmaking\":96,\"perimeterDefense\":91,\"interiorDefense\":50,\"rebounding\":75,\"athleticism\":86,\"basketballIq\":94},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:76462\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":89,\"playmaking\":55,\"perimeterDefense\":76,\"interiorDefense\":97,\"rebounding\":96,\"athleticism\":82,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:76487\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":84,\"finishing\":92,\"playmaking\":75,\"perimeterDefense\":77,\"interiorDefense\":78,\"rebounding\":94,\"athleticism\":86,\"basketballIq\":86},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76545\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":86,\"finishing\":88,\"playmaking\":69,\"perimeterDefense\":81,\"interiorDefense\":91,\"rebounding\":94,\"athleticism\":84,\"basketballIq\":88},\"positions\":[\"PF\",\"SF\"]},{\"sourcePlayerId\":\"nba:17\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":90,\"finishing\":87,\"playmaking\":79,\"perimeterDefense\":87,\"interiorDefense\":70,\"rebounding\":76,\"athleticism\":90,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:1495\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":62,\"perimeterDefense\":79,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":84,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:76681\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":90,\"finishing\":91,\"playmaking\":86,\"perimeterDefense\":88,\"interiorDefense\":80,\"rebounding\":76,\"athleticism\":93,\"basketballIq\":95},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:121\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":86,\"finishing\":88,\"playmaking\":54,\"perimeterDefense\":65,\"interiorDefense\":94,\"rebounding\":94,\"athleticism\":74,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:76750\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":89,\"finishing\":68,\"playmaking\":94,\"perimeterDefense\":94,\"interiorDefense\":63,\"rebounding\":54,\"athleticism\":89,\"basketballIq\":94},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:708\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":86,\"finishing\":92,\"playmaking\":74,\"perimeterDefense\":71,\"interiorDefense\":88,\"rebounding\":94,\"athleticism\":89,\"basketballIq\":92},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:76804\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":89,\"playmaking\":76,\"perimeterDefense\":87,\"interiorDefense\":74,\"rebounding\":86,\"athleticism\":90,\"basketballIq\":89},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:76882\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":92,\"finishing\":62,\"playmaking\":87,\"perimeterDefense\":88,\"interiorDefense\":54,\"rebounding\":36,\"athleticism\":82,\"basketballIq\":94},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:76970\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":93,\"finishing\":81,\"playmaking\":83,\"perimeterDefense\":97,\"interiorDefense\":78,\"rebounding\":77,\"athleticism\":86,\"basketballIq\":94},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:76979\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":88,\"playmaking\":65,\"perimeterDefense\":77,\"interiorDefense\":95,\"rebounding\":98,\"athleticism\":83,\"basketballIq\":92},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:947\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":90,\"finishing\":67,\"playmaking\":92,\"perimeterDefense\":91,\"interiorDefense\":52,\"rebounding\":41,\"athleticism\":93,\"basketballIq\":89},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77142\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":91,\"finishing\":86,\"playmaking\":97,\"perimeterDefense\":85,\"interiorDefense\":86,\"rebounding\":83,\"athleticism\":90,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77196\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":93,\"finishing\":73,\"playmaking\":81,\"perimeterDefense\":84,\"interiorDefense\":72,\"rebounding\":53,\"athleticism\":87,\"basketballIq\":93},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:893\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":92,\"finishing\":88,\"playmaking\":87,\"perimeterDefense\":96,\"interiorDefense\":77,\"rebounding\":59,\"athleticism\":91,\"basketballIq\":98},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:467\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":87,\"finishing\":67,\"playmaking\":96,\"perimeterDefense\":95,\"interiorDefense\":68,\"rebounding\":65,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77418\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":93,\"finishing\":87,\"playmaking\":65,\"perimeterDefense\":61,\"interiorDefense\":92,\"rebounding\":98,\"athleticism\":74,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:252\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":90,\"finishing\":84,\"playmaking\":77,\"perimeterDefense\":73,\"interiorDefense\":93,\"rebounding\":96,\"athleticism\":87,\"basketballIq\":96},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:77449\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":75,\"finishing\":93,\"playmaking\":52,\"perimeterDefense\":76,\"interiorDefense\":96,\"rebounding\":98,\"athleticism\":83,\"basketballIq\":92},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:77459\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":95,\"finishing\":71,\"playmaking\":91,\"perimeterDefense\":81,\"interiorDefense\":54,\"rebounding\":58,\"athleticism\":81,\"basketballIq\":93},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:77498\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":71,\"finishing\":95,\"playmaking\":68,\"perimeterDefense\":73,\"interiorDefense\":89,\"rebounding\":97,\"athleticism\":82,\"basketballIq\":83},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:1450\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":56,\"perimeterDefense\":78,\"interiorDefense\":91,\"rebounding\":94,\"athleticism\":79,\"basketballIq\":94},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:600012\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":88,\"finishing\":90,\"playmaking\":52,\"perimeterDefense\":64,\"interiorDefense\":95,\"rebounding\":97,\"athleticism\":72,\"basketballIq\":88},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:600006\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":86,\"finishing\":62,\"playmaking\":86,\"perimeterDefense\":82,\"interiorDefense\":53,\"rebounding\":36,\"athleticism\":84,\"basketballIq\":90},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:959\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":95,\"finishing\":58,\"playmaking\":96,\"perimeterDefense\":86,\"interiorDefense\":48,\"rebounding\":60,\"athleticism\":83,\"basketballIq\":94},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1717\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":97,\"finishing\":83,\"playmaking\":66,\"perimeterDefense\":63,\"interiorDefense\":85,\"rebounding\":91,\"athleticism\":75,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:406\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":58,\"finishing\":93,\"playmaking\":61,\"perimeterDefense\":78,\"interiorDefense\":98,\"rebounding\":98,\"athleticism\":85,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:165\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":86,\"finishing\":90,\"playmaking\":62,\"perimeterDefense\":75,\"interiorDefense\":97,\"rebounding\":97,\"athleticism\":73,\"basketballIq\":95},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:305\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":67,\"finishing\":86,\"playmaking\":43,\"perimeterDefense\":71,\"interiorDefense\":90,\"rebounding\":96,\"athleticism\":72,\"basketballIq\":86},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:101108\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":91,\"finishing\":65,\"playmaking\":96,\"perimeterDefense\":96,\"interiorDefense\":66,\"rebounding\":48,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:56\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":83,\"finishing\":70,\"playmaking\":92,\"perimeterDefense\":97,\"interiorDefense\":66,\"rebounding\":46,\"athleticism\":87,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77847\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":95,\"finishing\":88,\"playmaking\":64,\"perimeterDefense\":67,\"interiorDefense\":84,\"rebounding\":97,\"athleticism\":78,\"basketballIq\":84},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:1718\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":93,\"finishing\":79,\"playmaking\":79,\"perimeterDefense\":86,\"interiorDefense\":72,\"rebounding\":73,\"athleticism\":83,\"basketballIq\":93},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:937\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":86,\"finishing\":84,\"playmaking\":84,\"perimeterDefense\":96,\"interiorDefense\":82,\"rebounding\":89,\"athleticism\":88,\"basketballIq\":94},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:77929\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":91,\"playmaking\":52,\"perimeterDefense\":74,\"interiorDefense\":94,\"rebounding\":95,\"athleticism\":81,\"basketballIq\":86},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:600015\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":93,\"finishing\":76,\"playmaking\":95,\"perimeterDefense\":88,\"interiorDefense\":67,\"rebounding\":86,\"athleticism\":86,\"basketballIq\":97},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:764\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":86,\"finishing\":85,\"playmaking\":47,\"perimeterDefense\":74,\"interiorDefense\":94,\"rebounding\":87,\"athleticism\":75,\"basketballIq\":87},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:23\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":72,\"finishing\":71,\"playmaking\":55,\"perimeterDefense\":81,\"interiorDefense\":85,\"rebounding\":98,\"athleticism\":87,\"basketballIq\":88},\"positions\":[\"PF\",\"SF\"]},{\"sourcePlayerId\":\"nba:78049\",\"peakOverall\":98,\"peakAttributes\":null,\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:78076\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":90,\"finishing\":89,\"playmaking\":66,\"perimeterDefense\":76,\"interiorDefense\":85,\"rebounding\":96,\"athleticism\":79,\"basketballIq\":85},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:78126\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":94,\"finishing\":77,\"playmaking\":84,\"perimeterDefense\":88,\"interiorDefense\":66,\"rebounding\":80,\"athleticism\":84,\"basketballIq\":91},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:304\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":92,\"finishing\":57,\"playmaking\":97,\"perimeterDefense\":97,\"interiorDefense\":62,\"rebounding\":42,\"athleticism\":91,\"basketballIq\":98},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:78318\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":65,\"playmaking\":97,\"perimeterDefense\":84,\"interiorDefense\":55,\"rebounding\":42,\"athleticism\":88,\"basketballIq\":91},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:600001\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":67,\"finishing\":83,\"playmaking\":40,\"perimeterDefense\":70,\"interiorDefense\":90,\"rebounding\":96,\"athleticism\":84,\"basketballIq\":86},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:78392\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":95,\"playmaking\":79,\"perimeterDefense\":78,\"interiorDefense\":89,\"rebounding\":97,\"athleticism\":87,\"basketballIq\":82},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:2548\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":89,\"finishing\":81,\"playmaking\":94,\"perimeterDefense\":91,\"interiorDefense\":74,\"rebounding\":59,\"athleticism\":91,\"basketballIq\":96},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:78450\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":71,\"finishing\":87,\"playmaking\":72,\"perimeterDefense\":72,\"interiorDefense\":95,\"rebounding\":98,\"athleticism\":78,\"basketballIq\":94},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:78497\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":94,\"finishing\":68,\"playmaking\":94,\"perimeterDefense\":96,\"interiorDefense\":61,\"rebounding\":35,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:201566\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":85,\"finishing\":76,\"playmaking\":94,\"perimeterDefense\":82,\"interiorDefense\":60,\"rebounding\":80,\"athleticism\":92,\"basketballIq\":92},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:78530\",\"peakOverall\":84,\"peakAttributes\":{\"shooting\":87,\"finishing\":61,\"playmaking\":90,\"perimeterDefense\":85,\"interiorDefense\":55,\"rebounding\":53,\"athleticism\":79,\"basketballIq\":83},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1122\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":91,\"playmaking\":74,\"perimeterDefense\":82,\"interiorDefense\":77,\"rebounding\":80,\"athleticism\":90,\"basketballIq\":88},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:1460\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":93,\"playmaking\":75,\"perimeterDefense\":82,\"interiorDefense\":80,\"rebounding\":86,\"athleticism\":89,\"basketballIq\":89},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:2225\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":92,\"finishing\":65,\"playmaking\":93,\"perimeterDefense\":83,\"interiorDefense\":57,\"rebounding\":41,\"athleticism\":86,\"basketballIq\":91},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1938\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":91,\"finishing\":70,\"playmaking\":89,\"perimeterDefense\":83,\"interiorDefense\":60,\"rebounding\":59,\"athleticism\":78,\"basketballIq\":93},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2547\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":87,\"finishing\":83,\"playmaking\":58,\"perimeterDefense\":76,\"interiorDefense\":80,\"rebounding\":93,\"athleticism\":79,\"basketballIq\":88},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:1713\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":92,\"finishing\":83,\"playmaking\":82,\"perimeterDefense\":78,\"interiorDefense\":68,\"rebounding\":63,\"athleticism\":89,\"basketballIq\":89},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:1503\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":93,\"finishing\":86,\"playmaking\":87,\"perimeterDefense\":80,\"interiorDefense\":67,\"rebounding\":51,\"athleticism\":86,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2397\",\"peakOverall\":91,\"peakAttributes\":{\"shooting\":78,\"finishing\":76,\"playmaking\":48,\"perimeterDefense\":56,\"interiorDefense\":93,\"rebounding\":97,\"athleticism\":54,\"basketballIq\":84},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:1112\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":50,\"finishing\":62,\"playmaking\":45,\"perimeterDefense\":79,\"interiorDefense\":97,\"rebounding\":85,\"athleticism\":80,\"basketballIq\":85},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:87\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":57,\"finishing\":63,\"playmaking\":36,\"perimeterDefense\":76,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":76,\"basketballIq\":83},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:255\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":86,\"finishing\":84,\"playmaking\":86,\"perimeterDefense\":85,\"interiorDefense\":57,\"rebounding\":70,\"athleticism\":90,\"basketballIq\":91},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:2200\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":86,\"finishing\":86,\"playmaking\":62,\"perimeterDefense\":60,\"interiorDefense\":90,\"rebounding\":87,\"athleticism\":69,\"basketballIq\":87},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:1497\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":90,\"finishing\":59,\"playmaking\":91,\"perimeterDefense\":88,\"interiorDefense\":63,\"rebounding\":44,\"athleticism\":88,\"basketballIq\":93},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:185\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":82,\"finishing\":89,\"playmaking\":77,\"perimeterDefense\":67,\"interiorDefense\":82,\"rebounding\":92,\"athleticism\":79,\"basketballIq\":82},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:297\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":88,\"playmaking\":42,\"perimeterDefense\":78,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":81,\"basketballIq\":90},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:431\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":74,\"finishing\":86,\"playmaking\":50,\"perimeterDefense\":68,\"interiorDefense\":82,\"rebounding\":87,\"athleticism\":87,\"basketballIq\":78},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:2405\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":88,\"finishing\":89,\"playmaking\":54,\"perimeterDefense\":56,\"interiorDefense\":81,\"rebounding\":89,\"athleticism\":77,\"basketballIq\":78},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:896\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":89,\"finishing\":59,\"playmaking\":92,\"perimeterDefense\":91,\"interiorDefense\":54,\"rebounding\":44,\"athleticism\":89,\"basketballIq\":91},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:201565\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":75,\"playmaking\":94,\"perimeterDefense\":78,\"interiorDefense\":57,\"rebounding\":53,\"athleticism\":91,\"basketballIq\":87},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:201933\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":79,\"finishing\":88,\"playmaking\":74,\"perimeterDefense\":60,\"interiorDefense\":70,\"rebounding\":86,\"athleticism\":82,\"basketballIq\":77},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:200746\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":91,\"finishing\":83,\"playmaking\":48,\"perimeterDefense\":56,\"interiorDefense\":77,\"rebounding\":89,\"athleticism\":62,\"basketballIq\":83},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:201188\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":91,\"finishing\":85,\"playmaking\":60,\"perimeterDefense\":71,\"interiorDefense\":94,\"rebounding\":86,\"athleticism\":68,\"basketballIq\":92},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:200765\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":75,\"finishing\":62,\"playmaking\":95,\"perimeterDefense\":93,\"interiorDefense\":53,\"rebounding\":51,\"athleticism\":83,\"basketballIq\":90},\"positions\":[\"PG\"]}]}");
+	d["retiredLegend2kRatings"] = JSON.parse("{\"players\":[{\"sourcePlayerId\":\"nba:76003\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":73,\"finishing\":94,\"playmaking\":57,\"perimeterDefense\":76,\"interiorDefense\":94,\"rebounding\":98,\"athleticism\":85,\"basketballIq\":92},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:951\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":96,\"finishing\":76,\"playmaking\":85,\"perimeterDefense\":83,\"interiorDefense\":55,\"rebounding\":58,\"athleticism\":87,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2546\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":92,\"finishing\":81,\"playmaking\":87,\"perimeterDefense\":78,\"interiorDefense\":74,\"rebounding\":83,\"athleticism\":87,\"basketballIq\":89},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76054\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":89,\"finishing\":67,\"playmaking\":94,\"perimeterDefense\":78,\"interiorDefense\":49,\"rebounding\":30,\"athleticism\":90,\"basketballIq\":89},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:76056\",\"peakOverall\":91,\"peakAttributes\":{\"shooting\":92,\"finishing\":77,\"playmaking\":76,\"perimeterDefense\":91,\"interiorDefense\":65,\"rebounding\":88,\"athleticism\":86,\"basketballIq\":93},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:600013\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":91,\"finishing\":87,\"playmaking\":82,\"perimeterDefense\":83,\"interiorDefense\":81,\"rebounding\":85,\"athleticism\":86,\"basketballIq\":88},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76127\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":93,\"finishing\":88,\"playmaking\":81,\"perimeterDefense\":89,\"interiorDefense\":84,\"rebounding\":95,\"athleticism\":91,\"basketballIq\":92},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76166\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":88,\"finishing\":67,\"playmaking\":90,\"perimeterDefense\":84,\"interiorDefense\":55,\"rebounding\":44,\"athleticism\":87,\"basketballIq\":89},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:1449\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":97,\"finishing\":74,\"playmaking\":85,\"perimeterDefense\":88,\"interiorDefense\":77,\"rebounding\":76,\"athleticism\":77,\"basketballIq\":98},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:977\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":93,\"finishing\":84,\"playmaking\":89,\"perimeterDefense\":91,\"interiorDefense\":71,\"rebounding\":51,\"athleticism\":90,\"basketballIq\":97},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:76375\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":71,\"finishing\":92,\"playmaking\":60,\"perimeterDefense\":72,\"interiorDefense\":95,\"rebounding\":99,\"athleticism\":88,\"basketballIq\":91},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:600003\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":94,\"finishing\":64,\"playmaking\":96,\"perimeterDefense\":91,\"interiorDefense\":50,\"rebounding\":75,\"athleticism\":86,\"basketballIq\":94},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:76462\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":89,\"playmaking\":55,\"perimeterDefense\":76,\"interiorDefense\":97,\"rebounding\":96,\"athleticism\":82,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:76487\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":84,\"finishing\":92,\"playmaking\":75,\"perimeterDefense\":77,\"interiorDefense\":78,\"rebounding\":94,\"athleticism\":86,\"basketballIq\":86},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:76545\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":86,\"finishing\":88,\"playmaking\":69,\"perimeterDefense\":81,\"interiorDefense\":91,\"rebounding\":94,\"athleticism\":84,\"basketballIq\":88},\"positions\":[\"PF\",\"SF\"]},{\"sourcePlayerId\":\"nba:17\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":90,\"finishing\":87,\"playmaking\":79,\"perimeterDefense\":87,\"interiorDefense\":70,\"rebounding\":76,\"athleticism\":90,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:1495\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":62,\"perimeterDefense\":79,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":84,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:76681\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":90,\"finishing\":91,\"playmaking\":86,\"perimeterDefense\":88,\"interiorDefense\":80,\"rebounding\":76,\"athleticism\":93,\"basketballIq\":95},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:121\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":86,\"finishing\":88,\"playmaking\":54,\"perimeterDefense\":65,\"interiorDefense\":94,\"rebounding\":94,\"athleticism\":74,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:76750\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":89,\"finishing\":68,\"playmaking\":94,\"perimeterDefense\":94,\"interiorDefense\":63,\"rebounding\":54,\"athleticism\":89,\"basketballIq\":94},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:708\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":86,\"finishing\":92,\"playmaking\":74,\"perimeterDefense\":71,\"interiorDefense\":88,\"rebounding\":94,\"athleticism\":89,\"basketballIq\":92},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:76804\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":89,\"playmaking\":76,\"perimeterDefense\":87,\"interiorDefense\":74,\"rebounding\":86,\"athleticism\":90,\"basketballIq\":89},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:76882\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":92,\"finishing\":62,\"playmaking\":87,\"perimeterDefense\":88,\"interiorDefense\":54,\"rebounding\":36,\"athleticism\":82,\"basketballIq\":94},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:76970\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":93,\"finishing\":81,\"playmaking\":83,\"perimeterDefense\":97,\"interiorDefense\":78,\"rebounding\":77,\"athleticism\":86,\"basketballIq\":94},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:76979\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":88,\"playmaking\":65,\"perimeterDefense\":77,\"interiorDefense\":95,\"rebounding\":98,\"athleticism\":83,\"basketballIq\":92},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:947\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":90,\"finishing\":67,\"playmaking\":92,\"perimeterDefense\":91,\"interiorDefense\":52,\"rebounding\":41,\"athleticism\":93,\"basketballIq\":89},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77142\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":91,\"finishing\":86,\"playmaking\":97,\"perimeterDefense\":85,\"interiorDefense\":86,\"rebounding\":83,\"athleticism\":90,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77196\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":93,\"finishing\":73,\"playmaking\":81,\"perimeterDefense\":84,\"interiorDefense\":72,\"rebounding\":53,\"athleticism\":87,\"basketballIq\":93},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:893\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":92,\"finishing\":88,\"playmaking\":87,\"perimeterDefense\":96,\"interiorDefense\":77,\"rebounding\":59,\"athleticism\":91,\"basketballIq\":98},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:467\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":87,\"finishing\":67,\"playmaking\":96,\"perimeterDefense\":95,\"interiorDefense\":68,\"rebounding\":65,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77418\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":93,\"finishing\":87,\"playmaking\":65,\"perimeterDefense\":61,\"interiorDefense\":92,\"rebounding\":98,\"athleticism\":74,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:252\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":90,\"finishing\":84,\"playmaking\":77,\"perimeterDefense\":73,\"interiorDefense\":93,\"rebounding\":96,\"athleticism\":87,\"basketballIq\":96},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:77449\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":75,\"finishing\":93,\"playmaking\":52,\"perimeterDefense\":76,\"interiorDefense\":96,\"rebounding\":98,\"athleticism\":83,\"basketballIq\":92},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:77459\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":95,\"finishing\":71,\"playmaking\":91,\"perimeterDefense\":81,\"interiorDefense\":54,\"rebounding\":58,\"athleticism\":81,\"basketballIq\":93},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:77498\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":71,\"finishing\":95,\"playmaking\":68,\"perimeterDefense\":73,\"interiorDefense\":89,\"rebounding\":97,\"athleticism\":82,\"basketballIq\":83},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:1450\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":56,\"perimeterDefense\":78,\"interiorDefense\":91,\"rebounding\":94,\"athleticism\":79,\"basketballIq\":94},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:600012\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":88,\"finishing\":90,\"playmaking\":52,\"perimeterDefense\":64,\"interiorDefense\":95,\"rebounding\":97,\"athleticism\":72,\"basketballIq\":88},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:600006\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":86,\"finishing\":62,\"playmaking\":86,\"perimeterDefense\":82,\"interiorDefense\":53,\"rebounding\":36,\"athleticism\":84,\"basketballIq\":90},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:959\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":95,\"finishing\":58,\"playmaking\":96,\"perimeterDefense\":86,\"interiorDefense\":48,\"rebounding\":60,\"athleticism\":83,\"basketballIq\":94},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1717\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":97,\"finishing\":83,\"playmaking\":66,\"perimeterDefense\":63,\"interiorDefense\":85,\"rebounding\":91,\"athleticism\":75,\"basketballIq\":91},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:406\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":58,\"finishing\":93,\"playmaking\":61,\"perimeterDefense\":78,\"interiorDefense\":98,\"rebounding\":98,\"athleticism\":85,\"basketballIq\":93},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:165\",\"peakOverall\":99,\"peakAttributes\":{\"shooting\":86,\"finishing\":90,\"playmaking\":62,\"perimeterDefense\":75,\"interiorDefense\":97,\"rebounding\":97,\"athleticism\":73,\"basketballIq\":95},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:305\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":67,\"finishing\":86,\"playmaking\":43,\"perimeterDefense\":71,\"interiorDefense\":90,\"rebounding\":96,\"athleticism\":72,\"basketballIq\":86},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:101108\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":91,\"finishing\":65,\"playmaking\":96,\"perimeterDefense\":96,\"interiorDefense\":66,\"rebounding\":48,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:56\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":83,\"finishing\":70,\"playmaking\":92,\"perimeterDefense\":97,\"interiorDefense\":66,\"rebounding\":46,\"athleticism\":87,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:77847\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":95,\"finishing\":88,\"playmaking\":64,\"perimeterDefense\":67,\"interiorDefense\":84,\"rebounding\":97,\"athleticism\":78,\"basketballIq\":84},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:1718\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":93,\"finishing\":79,\"playmaking\":79,\"perimeterDefense\":86,\"interiorDefense\":72,\"rebounding\":73,\"athleticism\":83,\"basketballIq\":93},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:937\",\"peakOverall\":98,\"peakAttributes\":{\"shooting\":86,\"finishing\":84,\"playmaking\":84,\"perimeterDefense\":96,\"interiorDefense\":82,\"rebounding\":89,\"athleticism\":88,\"basketballIq\":94},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:77929\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":91,\"playmaking\":52,\"perimeterDefense\":74,\"interiorDefense\":94,\"rebounding\":95,\"athleticism\":81,\"basketballIq\":86},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:600015\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":93,\"finishing\":76,\"playmaking\":95,\"perimeterDefense\":88,\"interiorDefense\":67,\"rebounding\":86,\"athleticism\":86,\"basketballIq\":97},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:764\",\"peakOverall\":96,\"peakAttributes\":{\"shooting\":86,\"finishing\":85,\"playmaking\":47,\"perimeterDefense\":74,\"interiorDefense\":94,\"rebounding\":87,\"athleticism\":75,\"basketballIq\":87},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:23\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":72,\"finishing\":71,\"playmaking\":55,\"perimeterDefense\":81,\"interiorDefense\":85,\"rebounding\":98,\"athleticism\":87,\"basketballIq\":88},\"positions\":[\"PF\",\"SF\"]},{\"sourcePlayerId\":\"nba:78049\",\"peakOverall\":98,\"peakAttributes\":null,\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:78076\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":90,\"finishing\":89,\"playmaking\":66,\"perimeterDefense\":76,\"interiorDefense\":85,\"rebounding\":96,\"athleticism\":79,\"basketballIq\":85},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:78126\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":94,\"finishing\":77,\"playmaking\":84,\"perimeterDefense\":88,\"interiorDefense\":66,\"rebounding\":80,\"athleticism\":84,\"basketballIq\":91},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:304\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":92,\"finishing\":57,\"playmaking\":97,\"perimeterDefense\":97,\"interiorDefense\":62,\"rebounding\":42,\"athleticism\":91,\"basketballIq\":98},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:78318\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":65,\"playmaking\":97,\"perimeterDefense\":84,\"interiorDefense\":55,\"rebounding\":42,\"athleticism\":88,\"basketballIq\":91},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:600001\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":67,\"finishing\":83,\"playmaking\":40,\"perimeterDefense\":70,\"interiorDefense\":90,\"rebounding\":96,\"athleticism\":84,\"basketballIq\":86},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:78392\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":95,\"playmaking\":79,\"perimeterDefense\":78,\"interiorDefense\":89,\"rebounding\":97,\"athleticism\":87,\"basketballIq\":82},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:2548\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":89,\"finishing\":81,\"playmaking\":94,\"perimeterDefense\":91,\"interiorDefense\":74,\"rebounding\":59,\"athleticism\":91,\"basketballIq\":96},\"positions\":[\"SG\",\"PG\"]},{\"sourcePlayerId\":\"nba:78450\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":71,\"finishing\":87,\"playmaking\":72,\"perimeterDefense\":72,\"interiorDefense\":95,\"rebounding\":98,\"athleticism\":78,\"basketballIq\":94},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:78497\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":94,\"finishing\":68,\"playmaking\":94,\"perimeterDefense\":96,\"interiorDefense\":61,\"rebounding\":35,\"athleticism\":89,\"basketballIq\":96},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:201566\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":85,\"finishing\":76,\"playmaking\":94,\"perimeterDefense\":82,\"interiorDefense\":60,\"rebounding\":80,\"athleticism\":92,\"basketballIq\":92},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:78530\",\"peakOverall\":84,\"peakAttributes\":{\"shooting\":87,\"finishing\":61,\"playmaking\":90,\"perimeterDefense\":85,\"interiorDefense\":55,\"rebounding\":53,\"athleticism\":79,\"basketballIq\":83},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1122\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":91,\"playmaking\":74,\"perimeterDefense\":82,\"interiorDefense\":77,\"rebounding\":80,\"athleticism\":90,\"basketballIq\":88},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:1460\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":89,\"finishing\":93,\"playmaking\":75,\"perimeterDefense\":82,\"interiorDefense\":80,\"rebounding\":86,\"athleticism\":89,\"basketballIq\":89},\"positions\":[\"SF\",\"PF\"]},{\"sourcePlayerId\":\"nba:2225\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":92,\"finishing\":65,\"playmaking\":93,\"perimeterDefense\":83,\"interiorDefense\":57,\"rebounding\":41,\"athleticism\":86,\"basketballIq\":91},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:1938\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":91,\"finishing\":70,\"playmaking\":89,\"perimeterDefense\":83,\"interiorDefense\":60,\"rebounding\":59,\"athleticism\":78,\"basketballIq\":93},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2547\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":87,\"finishing\":83,\"playmaking\":58,\"perimeterDefense\":76,\"interiorDefense\":80,\"rebounding\":93,\"athleticism\":79,\"basketballIq\":88},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:1713\",\"peakOverall\":97,\"peakAttributes\":{\"shooting\":92,\"finishing\":83,\"playmaking\":82,\"perimeterDefense\":78,\"interiorDefense\":68,\"rebounding\":63,\"athleticism\":89,\"basketballIq\":89},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:1503\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":93,\"finishing\":86,\"playmaking\":87,\"perimeterDefense\":80,\"interiorDefense\":67,\"rebounding\":51,\"athleticism\":86,\"basketballIq\":90},\"positions\":[\"SG\",\"SF\"]},{\"sourcePlayerId\":\"nba:2397\",\"peakOverall\":91,\"peakAttributes\":{\"shooting\":78,\"finishing\":76,\"playmaking\":48,\"perimeterDefense\":56,\"interiorDefense\":93,\"rebounding\":97,\"athleticism\":54,\"basketballIq\":84},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:1112\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":50,\"finishing\":62,\"playmaking\":45,\"perimeterDefense\":79,\"interiorDefense\":97,\"rebounding\":85,\"athleticism\":80,\"basketballIq\":85},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:87\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":57,\"finishing\":63,\"playmaking\":36,\"perimeterDefense\":76,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":76,\"basketballIq\":83},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:255\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":86,\"finishing\":84,\"playmaking\":86,\"perimeterDefense\":85,\"interiorDefense\":57,\"rebounding\":70,\"athleticism\":90,\"basketballIq\":91},\"positions\":[\"SF\",\"SG\"]},{\"sourcePlayerId\":\"nba:2200\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":86,\"finishing\":86,\"playmaking\":62,\"perimeterDefense\":60,\"interiorDefense\":90,\"rebounding\":87,\"athleticism\":69,\"basketballIq\":87},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:1497\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":90,\"finishing\":59,\"playmaking\":91,\"perimeterDefense\":88,\"interiorDefense\":63,\"rebounding\":44,\"athleticism\":88,\"basketballIq\":93},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:185\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":82,\"finishing\":89,\"playmaking\":77,\"perimeterDefense\":67,\"interiorDefense\":82,\"rebounding\":92,\"athleticism\":79,\"basketballIq\":82},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:297\",\"peakOverall\":94,\"peakAttributes\":{\"shooting\":80,\"finishing\":88,\"playmaking\":42,\"perimeterDefense\":78,\"interiorDefense\":97,\"rebounding\":95,\"athleticism\":81,\"basketballIq\":90},\"positions\":[\"C\",\"PF\"]},{\"sourcePlayerId\":\"nba:431\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":74,\"finishing\":86,\"playmaking\":50,\"perimeterDefense\":68,\"interiorDefense\":82,\"rebounding\":87,\"athleticism\":87,\"basketballIq\":78},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:2405\",\"peakOverall\":92,\"peakAttributes\":{\"shooting\":88,\"finishing\":89,\"playmaking\":54,\"perimeterDefense\":56,\"interiorDefense\":81,\"rebounding\":89,\"athleticism\":77,\"basketballIq\":78},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:896\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":89,\"finishing\":59,\"playmaking\":92,\"perimeterDefense\":91,\"interiorDefense\":54,\"rebounding\":44,\"athleticism\":89,\"basketballIq\":91},\"positions\":[\"PG\",\"SG\"]},{\"sourcePlayerId\":\"nba:201565\",\"peakOverall\":95,\"peakAttributes\":{\"shooting\":88,\"finishing\":75,\"playmaking\":94,\"perimeterDefense\":78,\"interiorDefense\":57,\"rebounding\":53,\"athleticism\":91,\"basketballIq\":87},\"positions\":[\"PG\"]},{\"sourcePlayerId\":\"nba:201933\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":79,\"finishing\":88,\"playmaking\":74,\"perimeterDefense\":60,\"interiorDefense\":70,\"rebounding\":86,\"athleticism\":82,\"basketballIq\":77},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:200746\",\"peakOverall\":89,\"peakAttributes\":{\"shooting\":91,\"finishing\":83,\"playmaking\":48,\"perimeterDefense\":56,\"interiorDefense\":77,\"rebounding\":89,\"athleticism\":62,\"basketballIq\":83},\"positions\":[\"PF\",\"C\"]},{\"sourcePlayerId\":\"nba:201188\",\"peakOverall\":93,\"peakAttributes\":{\"shooting\":91,\"finishing\":85,\"playmaking\":60,\"perimeterDefense\":71,\"interiorDefense\":94,\"rebounding\":86,\"athleticism\":68,\"basketballIq\":92},\"positions\":[\"C\"]},{\"sourcePlayerId\":\"nba:200765\",\"peakOverall\":90,\"peakAttributes\":{\"shooting\":75,\"finishing\":62,\"playmaking\":95,\"perimeterDefense\":93,\"interiorDefense\":53,\"rebounding\":51,\"athleticism\":83,\"basketballIq\":90},\"positions\":[\"PG\"]}]}");
 	d["modernHistoricalStarRatings"] = JSON.parse("{\"players\":[{\"sourcePlayerId\":\"nba:358\",\"nbaDebutSeason\":\"1993-94\",\"positions\":[\"PG\",\"SG\"],\"peakAttributes\":{\"shooting\":91,\"finishing\":82,\"playmaking\":93,\"perimeterDefense\":86,\"interiorDefense\":67,\"rebounding\":66,\"athleticism\":87,\"basketballIq\":94},\"heightCm\":201,\"weightKg\":88,\"durability\":82,\"gameVersion\":\"2K27\",\"team\":\"All-Time Orlando Magic\"},{\"sourcePlayerId\":\"nba:1883\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"PG\",\"SG\"],\"peakAttributes\":{\"shooting\":84,\"finishing\":71,\"playmaking\":83,\"perimeterDefense\":82,\"interiorDefense\":60,\"rebounding\":57,\"athleticism\":85,\"basketballIq\":86},\"heightCm\":191,\"weightKg\":88,\"durability\":88,\"gameVersion\":\"2K27\",\"team\":\"All-Time Houston Rockets\"},{\"sourcePlayerId\":\"nba:950\",\"nbaDebutSeason\":\"1996-97\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":82,\"finishing\":64,\"playmaking\":89,\"perimeterDefense\":67,\"interiorDefense\":53,\"rebounding\":43,\"athleticism\":85,\"basketballIq\":77},\"heightCm\":191,\"weightKg\":86,\"durability\":78,\"gameVersion\":\"2K27\",\"team\":\"All-Time Minnesota Timberwolves\"},{\"sourcePlayerId\":\"nba:275\",\"nbaDebutSeason\":\"1993-94\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":94,\"finishing\":66,\"playmaking\":78,\"perimeterDefense\":77,\"interiorDefense\":67,\"rebounding\":61,\"athleticism\":80,\"basketballIq\":86},\"heightCm\":198,\"weightKg\":90,\"durability\":93,\"gameVersion\":\"2K27\",\"team\":\"All-Time New York Knicks\"},{\"sourcePlayerId\":\"nba:978\",\"nbaDebutSeason\":\"1998-99\",\"positions\":[\"SF\"],\"peakAttributes\":{\"shooting\":93,\"finishing\":64,\"playmaking\":73,\"perimeterDefense\":71,\"interiorDefense\":58,\"rebounding\":57,\"athleticism\":78,\"basketballIq\":84},\"heightCm\":206,\"weightKg\":99,\"durability\":94,\"gameVersion\":\"2K27\",\"team\":\"All-Time Sacramento Kings\"},{\"sourcePlayerId\":\"nba:2240\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"PG\",\"SG\"],\"peakAttributes\":{\"shooting\":91,\"finishing\":78,\"playmaking\":89,\"perimeterDefense\":77,\"interiorDefense\":66,\"rebounding\":59,\"athleticism\":92,\"basketballIq\":86},\"heightCm\":191,\"weightKg\":86,\"durability\":95,\"gameVersion\":\"2K27\",\"team\":\"All-Time Washington Wizards\"},{\"sourcePlayerId\":\"nba:2207\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"SF\",\"SG\"],\"peakAttributes\":{\"shooting\":92,\"finishing\":75,\"playmaking\":82,\"perimeterDefense\":72,\"interiorDefense\":58,\"rebounding\":47,\"athleticism\":80,\"basketballIq\":83},\"heightCm\":201,\"weightKg\":108,\"durability\":89,\"gameVersion\":\"2K27\",\"team\":\"All-Time Atlanta Hawks\"},{\"sourcePlayerId\":\"nba:2216\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"PF\",\"C\"],\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":46,\"perimeterDefense\":56,\"interiorDefense\":67,\"rebounding\":91,\"athleticism\":70,\"basketballIq\":77},\"heightCm\":206,\"weightKg\":117,\"durability\":77,\"gameVersion\":\"2K27\",\"team\":\"All-Time Memphis Grizzlies\"},{\"sourcePlayerId\":\"nba:101114\",\"nbaDebutSeason\":\"2005-06\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":89,\"finishing\":66,\"playmaking\":94,\"perimeterDefense\":74,\"interiorDefense\":61,\"rebounding\":41,\"athleticism\":80,\"basketballIq\":85},\"heightCm\":191,\"weightKg\":94,\"durability\":82,\"gameVersion\":\"2K27\",\"team\":\"All-Time Utah Jazz\"},{\"sourcePlayerId\":\"nba:1884\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"PG\",\"SG\"],\"peakAttributes\":{\"shooting\":86,\"finishing\":68,\"playmaking\":90,\"perimeterDefense\":89,\"interiorDefense\":51,\"rebounding\":60,\"athleticism\":86,\"basketballIq\":90},\"heightCm\":191,\"weightKg\":88,\"durability\":98,\"gameVersion\":\"2K27\",\"team\":\"All-Time New Orleans Pelicans\"},{\"sourcePlayerId\":\"nba:1891\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"PG\",\"SG\"],\"peakAttributes\":{\"shooting\":94,\"finishing\":63,\"playmaking\":83,\"perimeterDefense\":64,\"interiorDefense\":44,\"rebounding\":36,\"athleticism\":74,\"basketballIq\":76},\"heightCm\":188,\"weightKg\":81,\"durability\":77,\"gameVersion\":\"2K27\",\"team\":\"All-Time Dallas Mavericks\"},{\"sourcePlayerId\":\"nba:2037\",\"nbaDebutSeason\":\"2000-01\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":87,\"finishing\":63,\"playmaking\":77,\"perimeterDefense\":60,\"interiorDefense\":45,\"rebounding\":36,\"athleticism\":65,\"basketballIq\":69},\"heightCm\":196,\"weightKg\":90,\"durability\":85,\"gameVersion\":\"2K27\",\"team\":\"2013-14 Los Angeles Clippers\"},{\"sourcePlayerId\":\"nba:2736\",\"nbaDebutSeason\":\"2004-05\",\"positions\":[\"SF\",\"PF\"],\"peakAttributes\":{\"shooting\":84,\"finishing\":74,\"playmaking\":59,\"perimeterDefense\":84,\"interiorDefense\":73,\"rebounding\":59,\"athleticism\":83,\"basketballIq\":82},\"heightCm\":206,\"weightKg\":99,\"durability\":89,\"gameVersion\":\"2K27\",\"team\":\"2010-11 Chicago Bulls\"},{\"sourcePlayerId\":\"nba:2561\",\"nbaDebutSeason\":\"2003-04\",\"positions\":[\"PF\",\"C\"],\"peakAttributes\":{\"shooting\":83,\"finishing\":78,\"playmaking\":54,\"perimeterDefense\":81,\"interiorDefense\":86,\"rebounding\":85,\"athleticism\":74,\"basketballIq\":87},\"heightCm\":206,\"weightKg\":113,\"durability\":80,\"gameVersion\":\"2K27\",\"team\":\"All-Time New Orleans Pelicans\"},{\"sourcePlayerId\":\"nba:2744\",\"nbaDebutSeason\":\"2004-05\",\"positions\":[\"C\"],\"peakAttributes\":{\"shooting\":72,\"finishing\":83,\"playmaking\":47,\"perimeterDefense\":73,\"interiorDefense\":82,\"rebounding\":91,\"athleticism\":70,\"basketballIq\":81},\"heightCm\":208,\"weightKg\":130,\"durability\":81,\"gameVersion\":\"2K27\",\"team\":\"All-Time Minnesota Timberwolves\"},{\"sourcePlayerId\":\"nba:2045\",\"nbaDebutSeason\":\"2000-01\",\"positions\":[\"SF\",\"PF\"],\"peakAttributes\":{\"shooting\":84,\"finishing\":75,\"playmaking\":77,\"perimeterDefense\":68,\"interiorDefense\":64,\"rebounding\":72,\"athleticism\":77,\"basketballIq\":74},\"heightCm\":208,\"weightKg\":99,\"durability\":82,\"gameVersion\":\"2K27\",\"team\":\"All-Time Orlando Magic\"},{\"sourcePlayerId\":\"nba:2590\",\"nbaDebutSeason\":\"2003-04\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":81,\"finishing\":54,\"playmaking\":80,\"perimeterDefense\":67,\"interiorDefense\":48,\"rebounding\":45,\"athleticism\":72,\"basketballIq\":77},\"heightCm\":185,\"weightKg\":89,\"durability\":81,\"gameVersion\":\"2K27\",\"team\":\"2015-16 Cleveland Cavaliers\"},{\"sourcePlayerId\":\"nba:2749\",\"nbaDebutSeason\":\"2004-05\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":90,\"finishing\":54,\"playmaking\":85,\"perimeterDefense\":74,\"interiorDefense\":52,\"rebounding\":45,\"athleticism\":79,\"basketballIq\":87},\"heightCm\":183,\"weightKg\":86,\"durability\":80,\"gameVersion\":\"2K27\",\"team\":\"All-Time Orlando Magic\"},{\"sourcePlayerId\":\"nba:101145\",\"nbaDebutSeason\":\"2005-06\",\"positions\":[\"SG\",\"PG\"],\"peakAttributes\":{\"shooting\":80,\"finishing\":68,\"playmaking\":82,\"perimeterDefense\":65,\"interiorDefense\":48,\"rebounding\":42,\"athleticism\":74,\"basketballIq\":73},\"heightCm\":191,\"weightKg\":83,\"durability\":78,\"gameVersion\":\"2K27\",\"team\":\"2006-07 Golden State Warriors\"},{\"sourcePlayerId\":\"nba:1889\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":74,\"finishing\":65,\"playmaking\":87,\"perimeterDefense\":83,\"interiorDefense\":47,\"rebounding\":52,\"athleticism\":72,\"basketballIq\":82},\"heightCm\":193,\"weightKg\":81,\"durability\":87,\"gameVersion\":\"2K27\",\"team\":\"2009-10 Portland Trail Blazers\"},{\"sourcePlayerId\":\"nba:2755\",\"nbaDebutSeason\":\"2004-05\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":90,\"finishing\":67,\"playmaking\":81,\"perimeterDefense\":70,\"interiorDefense\":42,\"rebounding\":59,\"athleticism\":67,\"basketballIq\":81},\"heightCm\":201,\"weightKg\":83,\"durability\":79,\"gameVersion\":\"2K27\",\"team\":\"All-Time Sacramento Kings\"},{\"sourcePlayerId\":\"nba:1710\",\"nbaDebutSeason\":\"1998-99\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":90,\"finishing\":63,\"playmaking\":89,\"perimeterDefense\":76,\"interiorDefense\":48,\"rebounding\":45,\"athleticism\":73,\"basketballIq\":85},\"heightCm\":185,\"weightKg\":86,\"durability\":84,\"gameVersion\":\"2K27\",\"team\":\"All-Time Sacramento Kings\"},{\"sourcePlayerId\":\"nba:202689\",\"nbaDebutSeason\":\"2011-12\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":90,\"finishing\":55,\"playmaking\":89,\"perimeterDefense\":68,\"interiorDefense\":49,\"rebounding\":47,\"athleticism\":80,\"basketballIq\":83},\"heightCm\":185,\"weightKg\":83,\"durability\":86,\"gameVersion\":\"2K27\",\"team\":\"All-Time Charlotte Hornets\"},{\"sourcePlayerId\":\"nba:101122\",\"nbaDebutSeason\":\"2005-06\",\"positions\":[\"SF\",\"PF\"],\"peakAttributes\":{\"shooting\":87,\"finishing\":74,\"playmaking\":78,\"perimeterDefense\":72,\"interiorDefense\":63,\"rebounding\":70,\"athleticism\":84,\"basketballIq\":81},\"heightCm\":206,\"weightKg\":103,\"durability\":75,\"gameVersion\":\"2K27\",\"team\":\"All-Time Indiana Pacers\"},{\"sourcePlayerId\":\"nba:202322\",\"nbaDebutSeason\":\"2010-11\",\"positions\":[\"PG\"],\"peakAttributes\":{\"shooting\":82,\"finishing\":67,\"playmaking\":91,\"perimeterDefense\":85,\"interiorDefense\":58,\"rebounding\":46,\"athleticism\":88,\"basketballIq\":91},\"heightCm\":193,\"weightKg\":88,\"durability\":83,\"gameVersion\":\"2K27\",\"team\":\"All-Time Washington Wizards\"},{\"sourcePlayerId\":\"nba:202330\",\"nbaDebutSeason\":\"2010-11\",\"positions\":[\"SF\"],\"peakAttributes\":{\"shooting\":87,\"finishing\":72,\"playmaking\":76,\"perimeterDefense\":76,\"interiorDefense\":61,\"rebounding\":72,\"athleticism\":79,\"basketballIq\":85},\"heightCm\":201,\"weightKg\":102,\"durability\":78,\"gameVersion\":\"2K27\",\"team\":\"All-Time Utah Jazz\"},{\"sourcePlayerId\":\"nba:200794\",\"nbaDebutSeason\":\"2006-07\",\"positions\":[\"PF\",\"SF\"],\"peakAttributes\":{\"shooting\":81,\"finishing\":81,\"playmaking\":65,\"perimeterDefense\":75,\"interiorDefense\":85,\"rebounding\":67,\"athleticism\":75,\"basketballIq\":88},\"heightCm\":203,\"weightKg\":111,\"durability\":91,\"gameVersion\":\"2K27\",\"team\":\"All-Time Atlanta Hawks\"},{\"sourcePlayerId\":\"nba:201149\",\"nbaDebutSeason\":\"2007-08\",\"positions\":[\"C\"],\"peakAttributes\":{\"shooting\":55,\"finishing\":64,\"playmaking\":50,\"perimeterDefense\":71,\"interiorDefense\":92,\"rebounding\":93,\"athleticism\":76,\"basketballIq\":81},\"heightCm\":211,\"weightKg\":104,\"durability\":76,\"gameVersion\":\"2K27\",\"team\":\"All-Time Chicago Bulls\"},{\"sourcePlayerId\":\"nba:201579\",\"nbaDebutSeason\":\"2008-09\",\"positions\":[\"C\"],\"peakAttributes\":{\"shooting\":72,\"finishing\":72,\"playmaking\":39,\"perimeterDefense\":56,\"interiorDefense\":92,\"rebounding\":79,\"athleticism\":54,\"basketballIq\":83},\"heightCm\":218,\"weightKg\":126,\"durability\":80,\"gameVersion\":\"2K27\",\"team\":\"All-Time Indiana Pacers\"},{\"sourcePlayerId\":\"nba:2210\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"SF\",\"SG\"],\"peakAttributes\":{\"shooting\":88,\"finishing\":76,\"playmaking\":71,\"perimeterDefense\":72,\"interiorDefense\":66,\"rebounding\":47,\"athleticism\":83,\"basketballIq\":81},\"heightCm\":201,\"weightKg\":104,\"durability\":78,\"gameVersion\":\"2K27\",\"team\":\"All-Time Brooklyn Nets\"},{\"sourcePlayerId\":\"nba:2754\",\"nbaDebutSeason\":\"2004-05\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":68,\"finishing\":68,\"playmaking\":60,\"perimeterDefense\":95,\"interiorDefense\":71,\"rebounding\":63,\"athleticism\":85,\"basketballIq\":79},\"heightCm\":193,\"weightKg\":96,\"durability\":73,\"gameVersion\":\"2K27\",\"team\":\"All-Time Memphis Grizzlies\"},{\"sourcePlayerId\":\"nba:2203\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"SF\",\"SG\"],\"peakAttributes\":{\"shooting\":84,\"finishing\":68,\"playmaking\":68,\"perimeterDefense\":89,\"interiorDefense\":73,\"rebounding\":56,\"athleticism\":81,\"basketballIq\":86},\"heightCm\":203,\"weightKg\":99,\"durability\":77,\"gameVersion\":\"2K27\",\"team\":\"All-Time Memphis Grizzlies\"},{\"sourcePlayerId\":\"nba:2202\",\"nbaDebutSeason\":\"2001-02\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":89,\"finishing\":85,\"playmaking\":72,\"perimeterDefense\":74,\"interiorDefense\":66,\"rebounding\":64,\"athleticism\":85,\"basketballIq\":80},\"heightCm\":198,\"weightKg\":101,\"durability\":70,\"gameVersion\":\"2K27\",\"team\":\"All-Time Golden State Warriors\"},{\"sourcePlayerId\":\"nba:1888\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":91,\"finishing\":68,\"playmaking\":76,\"perimeterDefense\":84,\"interiorDefense\":63,\"rebounding\":44,\"athleticism\":76,\"basketballIq\":89},\"heightCm\":198,\"weightKg\":83,\"durability\":70,\"gameVersion\":\"2K27\",\"team\":\"All-Time Detroit Pistons\"},{\"sourcePlayerId\":\"nba:1740\",\"nbaDebutSeason\":\"1998-99\",\"positions\":[\"PF\",\"SF\"],\"peakAttributes\":{\"shooting\":93,\"finishing\":79,\"playmaking\":75,\"perimeterDefense\":67,\"interiorDefense\":66,\"rebounding\":55,\"athleticism\":76,\"basketballIq\":84},\"heightCm\":208,\"weightKg\":97,\"durability\":80,\"gameVersion\":\"2K27\",\"team\":\"All-Time Oklahoma City Thunder\"},{\"sourcePlayerId\":\"nba:1890\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"SF\",\"PF\"],\"peakAttributes\":{\"shooting\":87,\"finishing\":85,\"playmaking\":63,\"perimeterDefense\":77,\"interiorDefense\":76,\"rebounding\":89,\"athleticism\":83,\"basketballIq\":84},\"heightCm\":201,\"weightKg\":99,\"durability\":85,\"gameVersion\":\"2K27\",\"team\":\"All-Time Phoenix Suns\"},{\"sourcePlayerId\":\"nba:1885\",\"nbaDebutSeason\":\"1999-00\",\"positions\":[\"C\",\"SF\"],\"peakAttributes\":{\"shooting\":78,\"finishing\":66,\"playmaking\":68,\"perimeterDefense\":68,\"interiorDefense\":76,\"rebounding\":71,\"athleticism\":77,\"basketballIq\":76},\"heightCm\":208,\"weightKg\":104,\"durability\":93,\"gameVersion\":\"2K27\",\"team\":\"All-Time Los Angeles Clippers\"},{\"sourcePlayerId\":\"nba:2564\",\"nbaDebutSeason\":\"2003-04\",\"positions\":[\"PF\",\"C\"],\"peakAttributes\":{\"shooting\":77,\"finishing\":67,\"playmaking\":69,\"perimeterDefense\":56,\"interiorDefense\":55,\"rebounding\":63,\"athleticism\":67,\"basketballIq\":70},\"heightCm\":203,\"weightKg\":113,\"durability\":81,\"gameVersion\":\"2K27\",\"team\":\"2013-14 San Antonio Spurs\"},{\"sourcePlayerId\":\"nba:2034\",\"nbaDebutSeason\":\"2000-01\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":89,\"finishing\":57,\"playmaking\":73,\"perimeterDefense\":72,\"interiorDefense\":60,\"rebounding\":58,\"athleticism\":75,\"basketballIq\":82},\"heightCm\":203,\"weightKg\":98,\"durability\":82,\"gameVersion\":\"2K27\",\"team\":\"All-Time Memphis Grizzlies\"},{\"sourcePlayerId\":\"nba:2594\",\"nbaDebutSeason\":\"2003-04\",\"positions\":[\"SG\",\"SF\"],\"peakAttributes\":{\"shooting\":86,\"finishing\":47,\"playmaking\":70,\"perimeterDefense\":56,\"interiorDefense\":49,\"rebounding\":43,\"athleticism\":63,\"basketballIq\":72},\"heightCm\":201,\"weightKg\":95,\"durability\":79,\"gameVersion\":\"2K27\",\"team\":\"2010-11 Chicago Bulls\"},{\"sourcePlayerId\":\"nba:2449\",\"nbaDebutSeason\":\"2007-08\",\"positions\":[\"PF\",\"C\"],\"peakAttributes\":{\"shooting\":78,\"finishing\":69,\"playmaking\":44,\"perimeterDefense\":48,\"interiorDefense\":63,\"rebounding\":77,\"athleticism\":58,\"basketballIq\":67},\"heightCm\":206,\"weightKg\":108,\"durability\":86,\"gameVersion\":\"2K27\",\"team\":\"2007-08 Houston Rockets\"},{\"sourcePlayerId\":\"nba:200755\",\"nbaDebutSeason\":\"2006-07\",\"positions\":[\"SG\"],\"peakAttributes\":{\"shooting\":95,\"finishing\":54,\"playmaking\":73,\"perimeterDefense\":75,\"interiorDefense\":48,\"rebounding\":44,\"athleticism\":72,\"basketballIq\":85},\"heightCm\":193,\"weightKg\":86,\"durability\":81,\"gameVersion\":\"2K27\",\"team\":\"All-Time Los Angeles Clippers\"},{\"sourcePlayerId\":\"nba:101112\",\"nbaDebutSeason\":\"2005-06\",\"positions\":[\"C\"],\"peakAttributes\":{\"shooting\":76,\"finishing\":67,\"playmaking\":40,\"perimeterDefense\":48,\"interiorDefense\":62,\"rebounding\":54,\"athleticism\":58,\"basketballIq\":64},\"heightCm\":213,\"weightKg\":115,\"durability\":78,\"gameVersion\":\"2K27\",\"team\":\"2015-16 Cleveland Cavaliers\"},{\"sourcePlayerId\":\"nba:2617\",\"nbaDebutSeason\":\"2003-04\",\"positions\":[\"PF\",\"C\"],\"peakAttributes\":{\"shooting\":67,\"finishing\":77,\"playmaking\":43,\"perimeterDefense\":53,\"interiorDefense\":72,\"rebounding\":88,\"athleticism\":64,\"basketballIq\":81},\"heightCm\":203,\"weightKg\":104,\"durability\":76,\"gameVersion\":\"2K27\",\"team\":\"All-Time Miami Heat\"}]}");
 	d["playerDrafts"] = JSON.parse("{\"players\":{\"2544\":{\"status\":\"DRAFTED\",\"year\":2003,\"round\":1,\"pickNumber\":1},\"201142\":{\"status\":\"DRAFTED\",\"year\":2007,\"round\":1,\"pickNumber\":2},\"201143\":{\"status\":\"DRAFTED\",\"year\":2007,\"round\":1,\"pickNumber\":3},\"201144\":{\"status\":\"DRAFTED\",\"year\":2007,\"round\":1,\"pickNumber\":4},\"201145\":{\"status\":\"DRAFTED\",\"year\":2007,\"round\":1,\"pickNumber\":5},\"201567\":{\"status\":\"DRAFTED\",\"year\":2008,\"round\":1,\"pickNumber\":5},\"201572\":{\"status\":\"DRAFTED\",\"year\":2008,\"round\":1,\"pickNumber\":10},\"201599\":{\"status\":\"DRAFTED\",\"year\":2008,\"round\":2,\"pickNumber\":35},\"201935\":{\"status\":\"DRAFTED\",\"year\":2009,\"round\":1,\"pickNumber\":3},\"201939\":{\"status\":\"DRAFTED\",\"year\":2009,\"round\":1,\"pickNumber\":7},\"201942\":{\"status\":\"DRAFTED\",\"year\":2009,\"round\":1,\"pickNumber\":9},\"201949\":{\"status\":\"DRAFTED\",\"year\":2009,\"round\":1,\"pickNumber\":16},\"201950\":{\"status\":\"DRAFTED\",\"year\":2009,\"round\":1,\"pickNumber\":17},\"202066\":{\"status\":\"UNDRAFTED\"},\"202331\":{\"status\":\"DRAFTED\",\"year\":2010,\"round\":1,\"pickNumber\":10},\"202681\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":1},\"202685\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":5},\"202687\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":7},\"202691\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":11},\"202695\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":15},\"202696\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":16},\"202699\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":19},\"202710\":{\"status\":\"DRAFTED\",\"year\":2011,\"round\":1,\"pickNumber\":30},\"203076\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":1,\"pickNumber\":1},\"203078\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":1,\"pickNumber\":3},\"203081\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":1,\"pickNumber\":6},\"203083\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":1,\"pickNumber\":9},\"203084\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":1,\"pickNumber\":7},\"203110\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":2,\"pickNumber\":35},\"203114\":{\"status\":\"DRAFTED\",\"year\":2012,\"round\":2,\"pickNumber\":39},\"203468\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":10},\"203471\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":17},\"203482\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":13},\"203484\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":8},\"203486\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":22},\"203497\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":27},\"203500\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":12},\"203501\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":24},\"203507\":{\"status\":\"DRAFTED\",\"year\":2013,\"round\":1,\"pickNumber\":15},\"203552\":{\"status\":\"UNDRAFTED\"},\"203648\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":2,\"pickNumber\":51},\"203897\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":13},\"203901\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":10},\"203903\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":2,\"pickNumber\":46},\"203914\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":19},\"203924\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":2,\"pickNumber\":39},\"203926\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":11},\"203932\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":4},\"203935\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":6},\"203937\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":30},\"203939\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":2,\"pickNumber\":45},\"203944\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":7},\"203952\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":1},\"203954\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":3},\"203991\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":25},\"203992\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":27},\"203994\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":1,\"pickNumber\":16},\"203999\":{\"status\":\"DRAFTED\",\"year\":2014,\"round\":2,\"pickNumber\":41},\"204001\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":4},\"204060\":{\"status\":\"UNDRAFTED\"},\"204456\":{\"status\":\"UNDRAFTED\",\"year\":2015},\"1626145\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":24},\"1626156\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":2},\"1626157\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":1},\"1626162\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":15},\"1626164\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":13},\"1626167\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":11},\"1626168\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":12},\"1626171\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":22},\"1626172\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":30},\"1626181\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":2,\"pickNumber\":46},\"1626192\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":2,\"pickNumber\":41},\"1626204\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":27},\"1626209\":{\"status\":\"DRAFTED\",\"year\":2015,\"round\":1,\"pickNumber\":5},\"1626220\":{\"status\":\"UNDRAFTED\"},\"1627732\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":1},\"1627734\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":11},\"1627739\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":5},\"1627741\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":6},\"1627742\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":2},\"1627747\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":20},\"1627749\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":29},\"1627750\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":7},\"1627751\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":9},\"1627752\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":12},\"1627759\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":3},\"1627777\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":2,\"pickNumber\":50},\"1627780\":{\"status\":\"UNDRAFTED\"},\"1627783\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":1,\"pickNumber\":27},\"1627826\":{\"status\":\"DRAFTED\",\"year\":2016,\"round\":2,\"pickNumber\":32},\"1627827\":{\"status\":\"UNDRAFTED\"},\"1627832\":{\"status\":\"UNDRAFTED\"},\"1627884\":{\"status\":\"UNDRAFTED\"},\"1627936\":{\"status\":\"UNDRAFTED\"},\"1628368\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":5},\"1628369\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":3},\"1628370\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":11},\"1628371\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":6},\"1628374\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":7},\"1628378\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":13},\"1628379\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":12},\"1628380\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":10},\"1628381\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":19},\"1628384\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":23},\"1628386\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":22},\"1628389\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":14},\"1628392\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":2,\"pickNumber\":43},\"1628396\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":28},\"1628398\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":27},\"1628401\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":29},\"1628404\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":1,\"pickNumber\":30},\"1628415\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":2,\"pickNumber\":45},\"1628418\":{\"status\":\"DRAFTED\",\"year\":2017,\"round\":2,\"pickNumber\":42},\"1628436\":{\"status\":\"UNDRAFTED\"},\"1628467\":{\"status\":\"UNDRAFTED\"},\"1628960\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":21},\"1628963\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":2},\"1628964\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":6},\"1628969\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":10},\"1628970\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":12},\"1628971\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":42},\"1628973\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":33},\"1628975\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":32},\"1628976\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":7},\"1628978\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":17},\"1628983\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":11},\"1628988\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":23},\"1628989\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":19},\"1628991\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":4},\"1628997\":{\"status\":\"UNDRAFTED\"},\"1629001\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":46},\"1629004\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":47},\"1629006\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":20},\"1629008\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":14},\"1629011\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":36},\"1629012\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":8},\"1629013\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":26},\"1629014\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":24},\"1629018\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":37},\"1629020\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":2,\"pickNumber\":41},\"1629021\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":25},\"1629022\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":18},\"1629023\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":12},\"1629026\":{\"status\":\"UNDRAFTED\"},\"1629027\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":5},\"1629028\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":1},\"1629029\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":3},\"1629048\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":18},\"1629057\":{\"status\":\"DRAFTED\",\"year\":2018,\"round\":1,\"pickNumber\":27},\"1629060\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":9},\"1629111\":{\"status\":\"UNDRAFTED\"},\"1629130\":{\"status\":\"UNDRAFTED\"},\"1629162\":{\"status\":\"UNDRAFTED\"},\"1629216\":{\"status\":\"UNDRAFTED\"},\"1629234\":{\"status\":\"UNDRAFTED\"},\"1629312\":{\"status\":\"UNDRAFTED\",\"year\":2018},\"1629599\":{\"status\":\"UNDRAFTED\"},\"1629605\":{\"status\":\"UNDRAFTED\"},\"1629611\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":2,\"pickNumber\":48},\"1629614\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":31},\"1629618\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":32},\"1629622\":{\"status\":\"UNDRAFTED\"},\"1629627\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":1},\"1629628\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":3},\"1629630\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":2},\"1629631\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":4},\"1629632\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":7},\"1629636\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":5},\"1629637\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":8},\"1629638\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":17},\"1629639\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":13},\"1629640\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":29},\"1629645\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":30},\"1629646\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":53},\"1629651\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":2,\"pickNumber\":31},\"1629652\":{\"status\":\"UNDRAFTED\"},\"1629655\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":2,\"pickNumber\":38},\"1629656\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":25},\"1629660\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":24},\"1629661\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":11},\"1629673\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":28},\"1629674\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":39},\"1629675\":{\"status\":\"UNDRAFTED\"},\"1629680\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":20},\"1629684\":{\"status\":\"DRAFTED\",\"year\":2019,\"round\":1,\"pickNumber\":22},\"1629723\":{\"status\":\"UNDRAFTED\"},\"1629731\":{\"status\":\"UNDRAFTED\"},\"1629750\":{\"status\":\"UNDRAFTED\"},\"1630162\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":1},\"1630163\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":3},\"1630164\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":2},\"1630165\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":7},\"1630166\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":9},\"1630167\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":8},\"1630168\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":6},\"1630169\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":12},\"1630170\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":11},\"1630171\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":5},\"1630172\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":4},\"1630173\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":20},\"1630174\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":14},\"1630178\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":21},\"1630180\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":19},\"1630182\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":18},\"1630183\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":28},\"1630188\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":10},\"1630191\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":16},\"1630192\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":22},\"1630193\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":25},\"1630194\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":58},\"1630198\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":49},\"1630200\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":41},\"1630202\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":26},\"1630208\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":42},\"1630214\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":35},\"1630217\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":1,\"pickNumber\":30},\"1630224\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":2},\"1630228\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":7},\"1630230\":{\"status\":\"UNDRAFTED\"},\"1630241\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":60},\"1630245\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":38},\"1630249\":{\"status\":\"DRAFTED\",\"year\":2020,\"round\":2,\"pickNumber\":37},\"1630256\":{\"status\":\"UNDRAFTED\"},\"1630264\":{\"status\":\"UNDRAFTED\"},\"1630311\":{\"status\":\"UNDRAFTED\"},\"1630314\":{\"status\":\"UNDRAFTED\"},\"1630322\":{\"status\":\"UNDRAFTED\"},\"1630529\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":35},\"1630530\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":17},\"1630532\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":8},\"1630533\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":10},\"1630534\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":14},\"1630536\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":48},\"1630538\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":26},\"1630540\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":36},\"1630541\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":14},\"1630543\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":22},\"1630544\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":18},\"1630545\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":27},\"1630549\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":29},\"1630551\":{\"status\":\"UNDRAFTED\"},\"1630552\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":20},\"1630557\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":15},\"1630558\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":9},\"1630559\":{\"status\":\"UNDRAFTED\"},\"1630567\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":4},\"1630568\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":52},\"1630570\":{\"status\":\"UNDRAFTED\"},\"1630572\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":54},\"1630573\":{\"status\":\"UNDRAFTED\"},\"1630574\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":58},\"1630577\":{\"status\":\"UNDRAFTED\"},\"1630578\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":16},\"1630579\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":58},\"1630581\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":6},\"1630583\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":30},\"1630587\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":42},\"1630590\":{\"status\":\"UNDRAFTED\"},\"1630591\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":5},\"1630592\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":51},\"1630595\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":1},\"1630596\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":1,\"pickNumber\":3},\"1630598\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":55},\"1630604\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":41},\"1630611\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":55},\"1630619\":{\"status\":\"UNDRAFTED\"},\"1630623\":{\"status\":\"UNDRAFTED\"},\"1630625\":{\"status\":\"DRAFTED\",\"year\":2021,\"round\":2,\"pickNumber\":46},\"1630631\":{\"status\":\"UNDRAFTED\"},\"1630639\":{\"status\":\"UNDRAFTED\"},\"1630643\":{\"status\":\"UNDRAFTED\"},\"1630644\":{\"status\":\"UNDRAFTED\"},\"1630658\":{\"status\":\"UNDRAFTED\"},\"1630692\":{\"status\":\"UNDRAFTED\"},\"1630695\":{\"status\":\"UNDRAFTED\"},\"1630696\":{\"status\":\"UNDRAFTED\"},\"1630699\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":24},\"1630700\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":8},\"1630702\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":37},\"1630703\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":3},\"1630811\":{\"status\":\"UNDRAFTED\"},\"1630828\":{\"status\":\"UNDRAFTED\"},\"1630846\":{\"status\":\"UNDRAFTED\"},\"1631094\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":1},\"1631095\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":3},\"1631096\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":2},\"1631097\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":6},\"1631099\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":4},\"1631101\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":7},\"1631102\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":29},\"1631103\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":20},\"1631104\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":25},\"1631105\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":13},\"1631106\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":17},\"1631107\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":27},\"1631108\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":35},\"1631109\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":15},\"1631110\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":9},\"1631111\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":26},\"1631114\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":12},\"1631116\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":28},\"1631117\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":22},\"1631119\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":34},\"1631120\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":53},\"1631121\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":40},\"1631123\":{\"status\":\"UNDRAFTED\"},\"1631124\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":29},\"1631126\":{\"status\":\"UNDRAFTED\"},\"1631127\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":48},\"1631128\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":21},\"1631131\":{\"status\":\"UNDRAFTED\"},\"1631132\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":33},\"1631133\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":57},\"1631157\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":44},\"1631159\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":33},\"1631165\":{\"status\":\"UNDRAFTED\"},\"1631166\":{\"status\":\"UNDRAFTED\"},\"1631169\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":45},\"1631170\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":18},\"1631172\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":11},\"1631199\":{\"status\":\"UNDRAFTED\"},\"1631200\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":23},\"1631204\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":25},\"1631207\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":18},\"1631211\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":42},\"1631212\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":30},\"1631213\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":51},\"1631215\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":39},\"1631216\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":32},\"1631217\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":43},\"1631218\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":57},\"1631219\":{\"status\":\"UNDRAFTED\"},\"1631221\":{\"status\":\"UNDRAFTED\"},\"1631222\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":19},\"1631223\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":1,\"pickNumber\":23},\"1631230\":{\"status\":\"UNDRAFTED\"},\"1631243\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":39},\"1631245\":{\"status\":\"UNDRAFTED\"},\"1631248\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":30},\"1631250\":{\"status\":\"UNDRAFTED\"},\"1631255\":{\"status\":\"DRAFTED\",\"year\":2022,\"round\":2,\"pickNumber\":52},\"1631260\":{\"status\":\"UNDRAFTED\"},\"1631288\":{\"status\":\"UNDRAFTED\"},\"1631321\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":44},\"1631323\":{\"status\":\"UNDRAFTED\"},\"1631338\":{\"status\":\"UNDRAFTED\"},\"1631342\":{\"status\":\"UNDRAFTED\"},\"1631457\":{\"status\":\"UNDRAFTED\"},\"1631466\":{\"status\":\"UNDRAFTED\"},\"1641705\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":1},\"1641706\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":2},\"1641707\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":9},\"1641708\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":4},\"1641709\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":5},\"1641710\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":6},\"1641711\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":13},\"1641712\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":43},\"1641713\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":45},\"1641715\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":20},\"1641716\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":8},\"1641717\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":10},\"1641718\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":16},\"1641722\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":14},\"1641723\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":15},\"1641724\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":11},\"1641725\":{\"status\":\"UNDRAFTED\"},\"1641726\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":12},\"1641729\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":28},\"1641730\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":21},\"1641731\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":7},\"1641733\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":27},\"1641737\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":41},\"1641738\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":30},\"1641739\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":52},\"1641740\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":53},\"1641744\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":9},\"1641745\":{\"status\":\"UNDRAFTED\"},\"1641747\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":22},\"1641748\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":36},\"1641750\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":34},\"1641751\":{\"status\":\"UNDRAFTED\"},\"1641755\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":56},\"1641757\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":48},\"1641759\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":40},\"1641761\":{\"status\":\"UNDRAFTED\"},\"1641763\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":35},\"1641764\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":19},\"1641765\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":24},\"1641767\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":1,\"pickNumber\":26},\"1641771\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":54},\"1641772\":{\"status\":\"UNDRAFTED\"},\"1641774\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":42},\"1641775\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":38},\"1641780\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":35},\"1641783\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":18},\"1641790\":{\"status\":\"UNDRAFTED\"},\"1641794\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":26},\"1641796\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":44},\"1641800\":{\"status\":\"UNDRAFTED\"},\"1641807\":{\"status\":\"UNDRAFTED\"},\"1641810\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":47},\"1641824\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":11},\"1641842\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":5},\"1641844\":{\"status\":\"DRAFTED\",\"year\":2023,\"round\":2,\"pickNumber\":56},\"1641854\":{\"status\":\"UNDRAFTED\"},\"1641868\":{\"status\":\"UNDRAFTED\"},\"1641869\":{\"status\":\"UNDRAFTED\"},\"1641989\":{\"status\":\"UNDRAFTED\"},\"1641998\":{\"status\":\"UNDRAFTED\"},\"1642066\":{\"status\":\"UNDRAFTED\"},\"1642258\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":1},\"1642259\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":2},\"1642260\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":12},\"1642261\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":17},\"1642262\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":10},\"1642263\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":3},\"1642264\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":4},\"1642265\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":8},\"1642266\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":19},\"1642267\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":14},\"1642268\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":29},\"1642269\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":13},\"1642270\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":7},\"1642271\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":32},\"1642272\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":16},\"1642273\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":24},\"1642274\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":21},\"1642275\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":6},\"1642276\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":15},\"1642277\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":35},\"1642278\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":34},\"1642281\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":20},\"1642284\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":29},\"1642285\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":53},\"1642345\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":40},\"1642346\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":28},\"1642347\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":45},\"1642348\":{\"status\":\"UNDRAFTED\"},\"1642349\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":38},\"1642350\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":35},\"1642352\":{\"status\":\"UNDRAFTED\"},\"1642353\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":46},\"1642354\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":42},\"1642355\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":55},\"1642357\":{\"status\":\"UNDRAFTED\"},\"1642358\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":23},\"1642359\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":1,\"pickNumber\":25},\"1642363\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":24},\"1642364\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":43},\"1642366\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":52},\"1642367\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":31},\"1642369\":{\"status\":\"UNDRAFTED\"},\"1642377\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":39},\"1642378\":{\"status\":\"UNDRAFTED\"},\"1642382\":{\"status\":\"UNDRAFTED\"},\"1642383\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":18},\"1642384\":{\"status\":\"UNDRAFTED\"},\"1642389\":{\"status\":\"UNDRAFTED\"},\"1642391\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":53},\"1642392\":{\"status\":\"UNDRAFTED\"},\"1642394\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":36},\"1642396\":{\"status\":\"UNDRAFTED\"},\"1642400\":{\"status\":\"UNDRAFTED\"},\"1642402\":{\"status\":\"DRAFTED\",\"year\":2024,\"round\":2,\"pickNumber\":50},\"1642403\":{\"status\":\"UNDRAFTED\"},\"1642404\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":37},\"1642419\":{\"status\":\"UNDRAFTED\"},\"1642434\":{\"status\":\"UNDRAFTED\"},\"1642443\":{\"status\":\"UNDRAFTED\"},\"1642449\":{\"status\":\"UNDRAFTED\"},\"1642450\":{\"status\":\"UNDRAFTED\"},\"1642461\":{\"status\":\"UNDRAFTED\"},\"1642481\":{\"status\":\"UNDRAFTED\"},\"1642484\":{\"status\":\"UNDRAFTED\"},\"1642490\":{\"status\":\"UNDRAFTED\"},\"1642502\":{\"status\":\"UNDRAFTED\"},\"1642504\":{\"status\":\"UNDRAFTED\"},\"1642530\":{\"status\":\"UNDRAFTED\"},\"1642843\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":1},\"1642844\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":2},\"1642845\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":3},\"1642846\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":5},\"1642847\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":7},\"1642848\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":6},\"1642849\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":19},\"1642850\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":15},\"1642851\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":4},\"1642852\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":13},\"1642853\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":31},\"1642854\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":23},\"1642855\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":12},\"1642856\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":8},\"1642857\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":20},\"1642859\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":25},\"1642860\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":21},\"1642862\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":29},\"1642863\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":10},\"1642864\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":28},\"1642865\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":11},\"1642866\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":17},\"1642867\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":9},\"1642868\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":14},\"1642869\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":32},\"1642870\":{\"status\":\"UNDRAFTED\"},\"1642873\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":46},\"1642874\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":27},\"1642875\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":42},\"1642876\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":36},\"1642877\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":40},\"1642878\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":49},\"1642879\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":26},\"1642880\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":38},\"1642881\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":47},\"1642883\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":33},\"1642884\":{\"status\":\"UNDRAFTED\"},\"1642885\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":51},\"1642886\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":41},\"1642889\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":22},\"1642892\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":16},\"1642893\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":52},\"1642905\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":16},\"1642907\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":11},\"1642910\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":53},\"1642911\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":45},\"1642912\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":33},\"1642914\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":48},\"1642917\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":57},\"1642918\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":39},\"1642920\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":50},\"1642923\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":41},\"1642926\":{\"status\":\"UNDRAFTED\"},\"1642927\":{\"status\":\"UNDRAFTED\"},\"1642928\":{\"status\":\"UNDRAFTED\"},\"1642933\":{\"status\":\"UNDRAFTED\"},\"1642935\":{\"status\":\"UNDRAFTED\"},\"1642938\":{\"status\":\"UNDRAFTED\"},\"1642942\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":59},\"1642948\":{\"status\":\"UNDRAFTED\"},\"1642949\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":30},\"1642950\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":55},\"1642951\":{\"status\":\"UNDRAFTED\"},\"1642954\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":56},\"1642959\":{\"status\":\"UNDRAFTED\"},\"1642962\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":1,\"pickNumber\":22},\"1642964\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":44},\"1642967\":{\"status\":\"UNDRAFTED\"},\"1643007\":{\"status\":\"DRAFTED\",\"year\":2025,\"round\":2,\"pickNumber\":54},\"1643016\":{\"status\":\"UNDRAFTED\"},\"1643018\":{\"status\":\"UNDRAFTED\"},\"1643024\":{\"status\":\"UNDRAFTED\"},\"1643047\":{\"status\":\"UNDRAFTED\"},\"1643052\":{\"status\":\"UNDRAFTED\"},\"1643060\":{\"status\":\"UNDRAFTED\"},\"1643070\":{\"status\":\"UNDRAFTED\"},\"1643093\":{\"status\":\"UNDRAFTED\"},\"1643148\":{\"status\":\"UNDRAFTED\"},\"1643257\":{\"status\":\"UNDRAFTED\"},\"1643394\":{\"status\":\"UNDRAFTED\"},\"1643407\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":1},\"1643408\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":2},\"1643409\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":3},\"1643410\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":4},\"1643411\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":7},\"1643412\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":8},\"1643413\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":5},\"1643414\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":6},\"1643415\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":10},\"1643416\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":27},\"1643417\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":13},\"1643418\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":24},\"1643419\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":14},\"1643509\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":34},\"1643510\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":21},\"1643512\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":19},\"1643515\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":18},\"1643516\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":9},\"1643517\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":15},\"1643519\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":20},\"1643520\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":30},\"1643530\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":12},\"1643536\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":17},\"1643538\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":28},\"1643539\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":52},\"1643542\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":26},\"1643544\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":23},\"1643547\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":1,\"pickNumber\":25},\"1643548\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":43},\"1643551\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":42},\"1643552\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":38},\"1643553\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":37},\"1643555\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":58},\"1643558\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":50},\"1643564\":{\"status\":\"UNDRAFTED\"},\"1643567\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":45},\"1643568\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":55},\"1643570\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":31},\"1643572\":{\"status\":\"UNDRAFTED\"},\"1643573\":{\"status\":\"UNDRAFTED\"},\"1643575\":{\"status\":\"UNDRAFTED\"},\"1643576\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":44},\"1643588\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":48},\"1643590\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":46},\"1643591\":{\"status\":\"UNDRAFTED\"},\"1643592\":{\"status\":\"UNDRAFTED\"},\"1643593\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":51},\"1643595\":{\"status\":\"UNDRAFTED\"},\"1643614\":{\"status\":\"UNDRAFTED\"},\"1643620\":{\"status\":\"UNDRAFTED\"},\"1643621\":{\"status\":\"UNDRAFTED\"},\"1643624\":{\"status\":\"DRAFTED\",\"year\":2026,\"round\":2,\"pickNumber\":49},\"1643627\":{\"status\":\"UNDRAFTED\"},\"1643633\":{\"status\":\"UNDRAFTED\"},\"1643634\":{\"status\":\"UNDRAFTED\"},\"1643637\":{\"status\":\"UNDRAFTED\"},\"1643640\":{\"status\":\"UNDRAFTED\"},\"1643655\":{\"status\":\"UNDRAFTED\"},\"1643709\":{\"status\":\"UNDRAFTED\"},\"1643710\":{\"status\":\"UNDRAFTED\"},\"1643717\":{\"status\":\"UNDRAFTED\"},\"1643724\":{\"status\":\"UNDRAFTED\"},\"1643727\":{\"status\":\"UNDRAFTED\"},\"1643732\":{\"status\":\"UNDRAFTED\"},\"1643738\":{\"status\":\"UNDRAFTED\"},\"1643740\":{\"status\":\"UNDRAFTED\"},\"1643744\":{\"status\":\"UNDRAFTED\"},\"1643754\":{\"status\":\"UNDRAFTED\"},\"1643758\":{\"status\":\"UNDRAFTED\"},\"1643761\":{\"status\":\"UNDRAFTED\"},\"1643778\":{\"status\":\"UNDRAFTED\"},\"1643792\":{\"status\":\"UNDRAFTED\"},\"1643813\":{\"status\":\"UNDRAFTED\"}},\"hupuToNba\":{}}");
 	d["customDraftProspects"] = JSON.parse("[{\"identityId\":\"DRAFT-CUSTOM-02\",\"name\":\"刘政禧\",\"position\":\"SG\",\"secondaryPosition\":\"SF\",\"heightCm\":198,\"weightKg\":100,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-02-v2.webp\",\"draftComparisonPlayerId\":\"nba:893\",\"draftComparisonPlayerName\":\"迈克尔·乔丹\",\"values\":{\"closeShot\":83,\"drivingLayup\":81,\"drivingDunk\":90,\"standingDunk\":65,\"postControl\":81,\"midRange\":84,\"threePoint\":75,\"freeThrow\":71,\"passAccuracy\":71,\"ballHandle\":75,\"speedWithBall\":78,\"interiorDefense\":61,\"perimeterDefense\":83,\"steal\":77,\"block\":52,\"offensiveRebound\":51,\"defensiveRebound\":55,\"speed\":77,\"agility\":89,\"strength\":63,\"vertical\":87,\"stamina\":90,\"offensiveJudgment\":78,\"defensiveJudgment\":82},\"ceilings\":{\"closeShot\":96,\"drivingLayup\":96,\"drivingDunk\":97,\"standingDunk\":69,\"postControl\":94,\"midRange\":97,\"threePoint\":86,\"freeThrow\":82,\"passAccuracy\":81,\"ballHandle\":86,\"speedWithBall\":84,\"interiorDefense\":69,\"perimeterDefense\":96,\"steal\":89,\"block\":58,\"offensiveRebound\":57,\"defensiveRebound\":62,\"speed\":83,\"agility\":96,\"strength\":67,\"vertical\":94,\"stamina\":97,\"offensiveJudgment\":95,\"defensiveJudgment\":97}},{\"identityId\":\"DRAFT-CUSTOM-03\",\"name\":\"左若澄\",\"position\":\"PG\",\"heightCm\":191,\"weightKg\":93,\"initialOverall\":79,\"potential\":98,\"portraitPath\":\"./custom-portraits/draft-custom-03-v2.webp\",\"draftComparisonPlayerId\":\"nba:201939\",\"draftComparisonPlayerName\":\"斯蒂芬·库里\",\"values\":{\"closeShot\":77,\"drivingLayup\":82,\"drivingDunk\":39,\"standingDunk\":31,\"postControl\":38,\"midRange\":80,\"threePoint\":84,\"freeThrow\":78,\"passAccuracy\":83,\"ballHandle\":82,\"speedWithBall\":87,\"interiorDefense\":35,\"perimeterDefense\":72,\"steal\":68,\"block\":39,\"offensiveRebound\":40,\"defensiveRebound\":51,\"speed\":87,\"agility\":80,\"strength\":54,\"vertical\":75,\"stamina\":90,\"offensiveJudgment\":79,\"defensiveJudgment\":73},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":97,\"drivingDunk\":43,\"standingDunk\":33,\"postControl\":42,\"midRange\":94,\"threePoint\":99,\"freeThrow\":92,\"passAccuracy\":98,\"ballHandle\":97,\"speedWithBall\":94,\"interiorDefense\":37,\"perimeterDefense\":84,\"steal\":79,\"block\":43,\"offensiveRebound\":44,\"defensiveRebound\":58,\"speed\":94,\"agility\":86,\"strength\":57,\"vertical\":80,\"stamina\":98,\"offensiveJudgment\":98,\"defensiveJudgment\":87}},{\"identityId\":\"DRAFT-CUSTOM-04\",\"name\":\"王子翰\",\"position\":\"SF\",\"heightCm\":203,\"weightKg\":115,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-04-v2.webp\",\"draftComparisonPlayerId\":\"nba:2544\",\"draftComparisonPlayerName\":\"勒布朗·詹姆斯\",\"values\":{\"closeShot\":80,\"drivingLayup\":80,\"drivingDunk\":87,\"standingDunk\":65,\"postControl\":75,\"midRange\":76,\"threePoint\":69,\"freeThrow\":64,\"passAccuracy\":73,\"ballHandle\":73,\"speedWithBall\":86,\"interiorDefense\":68,\"perimeterDefense\":80,\"steal\":54,\"block\":46,\"offensiveRebound\":46,\"defensiveRebound\":69,\"speed\":87,\"agility\":88,\"strength\":87,\"vertical\":86,\"stamina\":89,\"offensiveJudgment\":77,\"defensiveJudgment\":75},\"ceilings\":{\"closeShot\":95,\"drivingLayup\":98,\"drivingDunk\":94,\"standingDunk\":69,\"postControl\":88,\"midRange\":90,\"threePoint\":80,\"freeThrow\":74,\"passAccuracy\":86,\"ballHandle\":85,\"speedWithBall\":93,\"interiorDefense\":79,\"perimeterDefense\":95,\"steal\":61,\"block\":51,\"offensiveRebound\":51,\"defensiveRebound\":81,\"speed\":94,\"agility\":95,\"strength\":95,\"vertical\":93,\"stamina\":97,\"offensiveJudgment\":96,\"defensiveJudgment\":94}},{\"identityId\":\"DRAFT-CUSTOM-05\",\"name\":\"马屈石\",\"position\":\"PF\",\"secondaryPosition\":\"C\",\"heightCm\":220,\"weightKg\":101.1,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-05-v2.webp\",\"draftComparisonPlayerId\":\"nba:1641705\",\"draftComparisonPlayerName\":\"维克托·文班亚马\",\"values\":{\"closeShot\":79,\"drivingLayup\":76,\"drivingDunk\":82,\"standingDunk\":91,\"postControl\":76,\"midRange\":74,\"threePoint\":72,\"freeThrow\":73,\"passAccuracy\":66,\"ballHandle\":69,\"speedWithBall\":66,\"interiorDefense\":82,\"perimeterDefense\":72,\"steal\":58,\"block\":83,\"offensiveRebound\":67,\"defensiveRebound\":83,\"speed\":67,\"agility\":70,\"strength\":68,\"vertical\":72,\"stamina\":89,\"offensiveJudgment\":75,\"defensiveJudgment\":77},\"ceilings\":{\"closeShot\":93,\"drivingLayup\":89,\"drivingDunk\":88,\"standingDunk\":98,\"postControl\":89,\"midRange\":87,\"threePoint\":84,\"freeThrow\":86,\"passAccuracy\":77,\"ballHandle\":81,\"speedWithBall\":71,\"interiorDefense\":97,\"perimeterDefense\":84,\"steal\":67,\"block\":99,\"offensiveRebound\":78,\"defensiveRebound\":98,\"speed\":72,\"agility\":75,\"strength\":73,\"vertical\":77,\"stamina\":97,\"offensiveJudgment\":94,\"defensiveJudgment\":94}},{\"identityId\":\"DRAFT-CUSTOM-06\",\"name\":\"吴泽永豪\",\"position\":\"PF\",\"secondaryPosition\":\"C\",\"heightCm\":198,\"weightKg\":100,\"initialOverall\":79,\"potential\":98,\"portraitPath\":\"./custom-portraits/draft-custom-06-v2.webp\",\"draftComparisonPlayerId\":\"nba:203110\",\"draftComparisonPlayerName\":\"德雷蒙德·格林\",\"values\":{\"closeShot\":71,\"drivingLayup\":72,\"drivingDunk\":77,\"standingDunk\":66,\"postControl\":68,\"midRange\":45,\"threePoint\":40,\"freeThrow\":68,\"passAccuracy\":78,\"ballHandle\":71,\"speedWithBall\":78,\"interiorDefense\":82,\"perimeterDefense\":68,\"steal\":78,\"block\":75,\"offensiveRebound\":62,\"defensiveRebound\":78,\"speed\":78,\"agility\":80,\"strength\":84,\"vertical\":73,\"stamina\":86,\"offensiveJudgment\":71,\"defensiveJudgment\":80},\"ceilings\":{\"closeShot\":84,\"drivingLayup\":86,\"drivingDunk\":83,\"standingDunk\":71,\"postControl\":80,\"midRange\":51,\"threePoint\":45,\"freeThrow\":80,\"passAccuracy\":93,\"ballHandle\":85,\"speedWithBall\":84,\"interiorDefense\":99,\"perimeterDefense\":81,\"steal\":93,\"block\":90,\"offensiveRebound\":73,\"defensiveRebound\":93,\"speed\":84,\"agility\":86,\"strength\":93,\"vertical\":78,\"stamina\":95,\"offensiveJudgment\":90,\"defensiveJudgment\":99}},{\"identityId\":\"DRAFT-CUSTOM-07\",\"name\":\"谢坤豪\",\"position\":\"PG\",\"heightCm\":195,\"weightKg\":85,\"initialOverall\":78,\"potential\":91,\"portraitPath\":\"./custom-portraits/draft-custom-07-v1.webp\",\"draftComparisonPlayerId\":\"nba:467\",\"draftComparisonPlayerName\":\"杰森·基德\",\"values\":{\"closeShot\":72,\"drivingLayup\":80,\"drivingDunk\":28,\"standingDunk\":25,\"postControl\":61,\"midRange\":76,\"threePoint\":69,\"freeThrow\":70,\"passAccuracy\":83,\"ballHandle\":80,\"speedWithBall\":84,\"interiorDefense\":61,\"perimeterDefense\":80,\"steal\":83,\"block\":29,\"offensiveRebound\":41,\"defensiveRebound\":67,\"speed\":84,\"agility\":85,\"strength\":64,\"vertical\":74,\"stamina\":86,\"offensiveJudgment\":79,\"defensiveJudgment\":80},\"ceilings\":{\"closeShot\":81,\"drivingLayup\":90,\"drivingDunk\":29,\"standingDunk\":25,\"postControl\":68,\"midRange\":85,\"threePoint\":77,\"freeThrow\":78,\"passAccuracy\":94,\"ballHandle\":90,\"speedWithBall\":90,\"interiorDefense\":68,\"perimeterDefense\":90,\"steal\":94,\"block\":30,\"offensiveRebound\":44,\"defensiveRebound\":75,\"speed\":90,\"agility\":92,\"strength\":68,\"vertical\":79,\"stamina\":93,\"offensiveJudgment\":93,\"defensiveJudgment\":91}},{\"identityId\":\"DRAFT-CUSTOM-09\",\"name\":\"巫泳贤\",\"position\":\"C\",\"heightCm\":230,\"weightKg\":135,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-09-v2.webp\",\"draftComparisonPlayerId\":\"nba:1641705\",\"draftComparisonPlayerName\":\"维克托·文班亚马\",\"values\":{\"closeShot\":79,\"drivingLayup\":75,\"drivingDunk\":81,\"standingDunk\":89,\"postControl\":75,\"midRange\":73,\"threePoint\":75,\"freeThrow\":72,\"passAccuracy\":65,\"ballHandle\":68,\"speedWithBall\":65,\"interiorDefense\":82,\"perimeterDefense\":71,\"steal\":57,\"block\":83,\"offensiveRebound\":68,\"defensiveRebound\":83,\"speed\":66,\"agility\":68,\"strength\":77,\"vertical\":71,\"stamina\":88,\"offensiveJudgment\":74,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":93,\"drivingLayup\":88,\"drivingDunk\":87,\"standingDunk\":96,\"postControl\":89,\"midRange\":86,\"threePoint\":88,\"freeThrow\":85,\"passAccuracy\":76,\"ballHandle\":79,\"speedWithBall\":69,\"interiorDefense\":97,\"perimeterDefense\":83,\"steal\":65,\"block\":99,\"offensiveRebound\":79,\"defensiveRebound\":98,\"speed\":71,\"agility\":73,\"strength\":83,\"vertical\":76,\"stamina\":97,\"offensiveJudgment\":93,\"defensiveJudgment\":94}},{\"identityId\":\"DRAFT-CUSTOM-10\",\"name\":\"邓亭\",\"position\":\"C\",\"secondaryPosition\":\"PG\",\"heightCm\":233,\"weightKg\":157,\"initialOverall\":81,\"potential\":98,\"portraitPath\":\"./custom-portraits/draft-custom-10-v2.webp\",\"draftComparisonPlayerId\":\"nba:203999\",\"draftComparisonPlayerName\":\"尼古拉·约基奇\",\"values\":{\"closeShot\":85,\"drivingLayup\":77,\"drivingDunk\":70,\"standingDunk\":89,\"postControl\":80,\"midRange\":63,\"threePoint\":61,\"freeThrow\":71,\"passAccuracy\":85,\"ballHandle\":73,\"speedWithBall\":57,\"interiorDefense\":83,\"perimeterDefense\":54,\"steal\":48,\"block\":85,\"offensiveRebound\":47,\"defensiveRebound\":55,\"speed\":59,\"agility\":43,\"strength\":90,\"vertical\":59,\"stamina\":90,\"offensiveJudgment\":80,\"defensiveJudgment\":63},\"ceilings\":{\"closeShot\":99,\"drivingLayup\":91,\"drivingDunk\":75,\"standingDunk\":96,\"postControl\":93,\"midRange\":72,\"threePoint\":70,\"freeThrow\":82,\"passAccuracy\":99,\"ballHandle\":85,\"speedWithBall\":60,\"interiorDefense\":97,\"perimeterDefense\":61,\"steal\":53,\"block\":99,\"offensiveRebound\":52,\"defensiveRebound\":62,\"speed\":63,\"agility\":47,\"strength\":97,\"vertical\":63,\"stamina\":97,\"offensiveJudgment\":99,\"defensiveJudgment\":73}},{\"identityId\":\"DRAFT-CUSTOM-11\",\"name\":\"张嘉文\",\"position\":\"C\",\"heightCm\":215,\"weightKg\":110,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-11-v2.webp\",\"values\":{\"closeShot\":78,\"drivingLayup\":60,\"drivingDunk\":70,\"standingDunk\":89,\"postControl\":73,\"midRange\":68,\"threePoint\":59,\"freeThrow\":73,\"passAccuracy\":67,\"ballHandle\":60,\"speedWithBall\":65,\"interiorDefense\":82,\"perimeterDefense\":70,\"steal\":79,\"block\":79,\"offensiveRebound\":79,\"defensiveRebound\":79,\"speed\":80,\"agility\":78,\"strength\":83,\"vertical\":86,\"stamina\":84,\"offensiveJudgment\":70,\"defensiveJudgment\":79},\"ceilings\":{\"closeShot\":94,\"drivingLayup\":71,\"drivingDunk\":75,\"standingDunk\":98,\"postControl\":87,\"midRange\":81,\"threePoint\":69,\"freeThrow\":87,\"passAccuracy\":80,\"ballHandle\":70,\"speedWithBall\":69,\"interiorDefense\":99,\"perimeterDefense\":84,\"steal\":95,\"block\":95,\"offensiveRebound\":95,\"defensiveRebound\":95,\"speed\":86,\"agility\":84,\"strength\":92,\"vertical\":93,\"stamina\":93,\"offensiveJudgment\":89,\"defensiveJudgment\":99}},{\"identityId\":\"DRAFT-CUSTOM-12\",\"name\":\"刘奎尔\",\"position\":\"C\",\"secondaryPosition\":\"PF\",\"heightCm\":223,\"weightKg\":131,\"initialOverall\":77,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-12-v2.webp\",\"draftComparisonPlayerId\":\"nba:406\",\"draftComparisonPlayerName\":\"沙奎尔·奥尼尔\",\"values\":{\"closeShot\":76,\"drivingLayup\":75,\"drivingDunk\":85,\"standingDunk\":85,\"postControl\":76,\"midRange\":34,\"threePoint\":26,\"freeThrow\":51,\"passAccuracy\":52,\"ballHandle\":55,\"speedWithBall\":36,\"interiorDefense\":75,\"perimeterDefense\":46,\"steal\":66,\"block\":77,\"offensiveRebound\":76,\"defensiveRebound\":76,\"speed\":71,\"agility\":46,\"strength\":84,\"vertical\":84,\"stamina\":83,\"offensiveJudgment\":66,\"defensiveJudgment\":72},\"ceilings\":{\"closeShot\":97,\"drivingLayup\":97,\"drivingDunk\":97,\"standingDunk\":98,\"postControl\":97,\"midRange\":37,\"threePoint\":26,\"freeThrow\":61,\"passAccuracy\":63,\"ballHandle\":68,\"speedWithBall\":40,\"interiorDefense\":97,\"perimeterDefense\":55,\"steal\":83,\"block\":98,\"offensiveRebound\":97,\"defensiveRebound\":97,\"speed\":77,\"agility\":55,\"strength\":98,\"vertical\":94,\"stamina\":97,\"offensiveJudgment\":89,\"defensiveJudgment\":98}},{\"identityId\":\"DRAFT-CUSTOM-14\",\"name\":\"李禹修\",\"position\":\"SG\",\"secondaryPosition\":\"SF\",\"heightCm\":198,\"weightKg\":85,\"initialOverall\":70,\"potential\":95,\"portraitPath\":\"./custom-portraits/draft-custom-14-v2.webp\",\"draftComparisonPlayerId\":\"nba:1503\",\"draftComparisonPlayerName\":\"特雷西·麦克格雷迪\",\"values\":{\"closeShot\":68,\"drivingLayup\":71,\"drivingDunk\":79,\"standingDunk\":66,\"postControl\":57,\"midRange\":71,\"threePoint\":68,\"freeThrow\":61,\"passAccuracy\":62,\"ballHandle\":68,\"speedWithBall\":72,\"interiorDefense\":52,\"perimeterDefense\":62,\"steal\":48,\"block\":39,\"offensiveRebound\":31,\"defensiveRebound\":48,\"speed\":79,\"agility\":72,\"strength\":59,\"vertical\":82,\"stamina\":77,\"offensiveJudgment\":64,\"defensiveJudgment\":61},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":96,\"drivingDunk\":94,\"standingDunk\":75,\"postControl\":74,\"midRange\":96,\"threePoint\":91,\"freeThrow\":80,\"passAccuracy\":82,\"ballHandle\":92,\"speedWithBall\":85,\"interiorDefense\":66,\"perimeterDefense\":82,\"steal\":61,\"block\":47,\"offensiveRebound\":35,\"defensiveRebound\":60,\"speed\":91,\"agility\":82,\"strength\":68,\"vertical\":95,\"stamina\":95,\"offensiveJudgment\":93,\"defensiveJudgment\":88}},{\"identityId\":\"DRAFT-CUSTOM-16\",\"name\":\"袁淳风\",\"position\":\"SF\",\"secondaryPosition\":\"PF\",\"heightCm\":206,\"weightKg\":110,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-16-v2.webp\",\"draftComparisonPlayerId\":\"nba:1905\",\"draftComparisonPlayerName\":\"安德烈·基里连科\",\"values\":{\"closeShot\":76,\"drivingLayup\":78,\"drivingDunk\":70,\"standingDunk\":63,\"postControl\":74,\"midRange\":78,\"threePoint\":74,\"freeThrow\":73,\"passAccuracy\":74,\"ballHandle\":74,\"speedWithBall\":75,\"interiorDefense\":75,\"perimeterDefense\":71,\"steal\":81,\"block\":83,\"offensiveRebound\":75,\"defensiveRebound\":77,\"speed\":78,\"agility\":84,\"strength\":73,\"vertical\":78,\"stamina\":85,\"offensiveJudgment\":73,\"defensiveJudgment\":82},\"ceilings\":{\"closeShot\":89,\"drivingLayup\":91,\"drivingDunk\":75,\"standingDunk\":67,\"postControl\":86,\"midRange\":91,\"threePoint\":86,\"freeThrow\":85,\"passAccuracy\":86,\"ballHandle\":86,\"speedWithBall\":80,\"interiorDefense\":87,\"perimeterDefense\":82,\"steal\":95,\"block\":97,\"offensiveRebound\":87,\"defensiveRebound\":90,\"speed\":84,\"agility\":91,\"strength\":78,\"vertical\":84,\"stamina\":92,\"offensiveJudgment\":89,\"defensiveJudgment\":97}},{\"identityId\":\"DRAFT-CUSTOM-17\",\"name\":\"贾斯汀\",\"position\":\"SF\",\"secondaryPosition\":\"PF\",\"heightCm\":208,\"weightKg\":115,\"initialOverall\":78,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-17-v2.webp\",\"draftComparisonPlayerId\":\"nba:201142\",\"draftComparisonPlayerName\":\"凯文·杜兰特\",\"values\":{\"closeShot\":79,\"drivingLayup\":78,\"drivingDunk\":78,\"standingDunk\":58,\"postControl\":71,\"midRange\":79,\"threePoint\":73,\"freeThrow\":73,\"passAccuracy\":66,\"ballHandle\":71,\"speedWithBall\":71,\"interiorDefense\":66,\"perimeterDefense\":79,\"steal\":75,\"block\":46,\"offensiveRebound\":33,\"defensiveRebound\":59,\"speed\":75,\"agility\":81,\"strength\":61,\"vertical\":73,\"stamina\":86,\"offensiveJudgment\":72,\"defensiveJudgment\":77},\"ceilings\":{\"closeShot\":97,\"drivingLayup\":96,\"drivingDunk\":86,\"standingDunk\":62,\"postControl\":87,\"midRange\":98,\"threePoint\":89,\"freeThrow\":90,\"passAccuracy\":80,\"ballHandle\":87,\"speedWithBall\":77,\"interiorDefense\":80,\"perimeterDefense\":97,\"steal\":92,\"block\":53,\"offensiveRebound\":36,\"defensiveRebound\":71,\"speed\":81,\"agility\":88,\"strength\":65,\"vertical\":78,\"stamina\":98,\"offensiveJudgment\":94,\"defensiveJudgment\":97}},{\"identityId\":\"DRAFT-CUSTOM-18\",\"name\":\"灭建国\",\"position\":\"C\",\"secondaryPosition\":\"PF\",\"heightCm\":230,\"weightKg\":140,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-18-v2.webp\",\"draftComparisonPlayerId\":\"nba:406\",\"draftComparisonPlayerName\":\"沙奎尔·奥尼尔\",\"values\":{\"closeShot\":81,\"drivingLayup\":77,\"drivingDunk\":86,\"standingDunk\":89,\"postControl\":81,\"midRange\":43,\"threePoint\":31,\"freeThrow\":53,\"passAccuracy\":58,\"ballHandle\":53,\"speedWithBall\":33,\"interiorDefense\":80,\"perimeterDefense\":50,\"steal\":63,\"block\":80,\"offensiveRebound\":82,\"defensiveRebound\":82,\"speed\":76,\"agility\":55,\"strength\":89,\"vertical\":89,\"stamina\":88,\"offensiveJudgment\":71,\"defensiveJudgment\":75},\"ceilings\":{\"closeShot\":98,\"drivingLayup\":94,\"drivingDunk\":94,\"standingDunk\":98,\"postControl\":98,\"midRange\":49,\"threePoint\":33,\"freeThrow\":62,\"passAccuracy\":68,\"ballHandle\":61,\"speedWithBall\":36,\"interiorDefense\":97,\"perimeterDefense\":58,\"steal\":75,\"block\":97,\"offensiveRebound\":99,\"defensiveRebound\":99,\"speed\":82,\"agility\":58,\"strength\":99,\"vertical\":96,\"stamina\":98,\"offensiveJudgment\":91,\"defensiveJudgment\":95}},{\"identityId\":\"DRAFT-CUSTOM-19\",\"name\":\"张典\",\"position\":\"PF\",\"secondaryPosition\":\"C\",\"heightCm\":231,\"weightKg\":124,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-19-v2.webp\",\"draftComparisonPlayerId\":\"nba:1641705\",\"draftComparisonPlayerName\":\"维克托·文班亚马\",\"values\":{\"closeShot\":77,\"drivingLayup\":73,\"drivingDunk\":79,\"standingDunk\":87,\"postControl\":74,\"midRange\":76,\"threePoint\":77,\"freeThrow\":71,\"passAccuracy\":69,\"ballHandle\":65,\"speedWithBall\":60,\"interiorDefense\":81,\"perimeterDefense\":69,\"steal\":57,\"block\":83,\"offensiveRebound\":63,\"defensiveRebound\":82,\"speed\":62,\"agility\":65,\"strength\":66,\"vertical\":67,\"stamina\":88,\"offensiveJudgment\":79,\"defensiveJudgment\":79},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":86,\"drivingDunk\":85,\"standingDunk\":94,\"postControl\":87,\"midRange\":89,\"threePoint\":91,\"freeThrow\":83,\"passAccuracy\":81,\"ballHandle\":76,\"speedWithBall\":64,\"interiorDefense\":96,\"perimeterDefense\":80,\"steal\":65,\"block\":98,\"offensiveRebound\":73,\"defensiveRebound\":97,\"speed\":66,\"agility\":69,\"strength\":70,\"vertical\":72,\"stamina\":96,\"offensiveJudgment\":98,\"defensiveJudgment\":98}},{\"identityId\":\"DRAFT-CUSTOM-20\",\"name\":\"唐啵儿\",\"position\":\"SF\",\"secondaryPosition\":\"SG\",\"heightCm\":205,\"weightKg\":105,\"initialOverall\":60,\"potential\":82,\"portraitPath\":\"./custom-portraits/draft-custom-20-v1.webp\",\"draftComparisonPlayerId\":\"nba:201142\",\"draftComparisonPlayerName\":\"凯文·杜兰特\",\"values\":{\"closeShot\":52,\"drivingLayup\":51,\"drivingDunk\":53,\"standingDunk\":39,\"postControl\":47,\"midRange\":53,\"threePoint\":52,\"freeThrow\":50,\"passAccuracy\":47,\"ballHandle\":47,\"speedWithBall\":51,\"interiorDefense\":40,\"perimeterDefense\":47,\"steal\":39,\"block\":39,\"offensiveRebound\":28,\"defensiveRebound\":40,\"speed\":52,\"agility\":56,\"strength\":42,\"vertical\":51,\"stamina\":57,\"offensiveJudgment\":49,\"defensiveJudgment\":46},\"ceilings\":{\"closeShot\":83,\"drivingLayup\":81,\"drivingDunk\":73,\"standingDunk\":53,\"postControl\":74,\"midRange\":85,\"threePoint\":78,\"freeThrow\":79,\"passAccuracy\":69,\"ballHandle\":74,\"speedWithBall\":69,\"interiorDefense\":61,\"perimeterDefense\":74,\"steal\":52,\"block\":58,\"offensiveRebound\":31,\"defensiveRebound\":61,\"speed\":69,\"agility\":75,\"strength\":56,\"vertical\":67,\"stamina\":84,\"offensiveJudgment\":81,\"defensiveJudgment\":75}},{\"identityId\":\"DRAFT-CUSTOM-21\",\"name\":\"韦家林\",\"position\":\"PG\",\"heightCm\":193,\"weightKg\":85,\"initialOverall\":77,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-21-v2.webp\",\"draftComparisonPlayerId\":\"nba:1630162\",\"draftComparisonPlayerName\":\"安东尼·爱德华兹\",\"values\":{\"closeShot\":80,\"drivingLayup\":79,\"drivingDunk\":89,\"standingDunk\":48,\"postControl\":72,\"midRange\":76,\"threePoint\":78,\"freeThrow\":70,\"passAccuracy\":75,\"ballHandle\":80,\"speedWithBall\":84,\"interiorDefense\":54,\"perimeterDefense\":77,\"steal\":55,\"block\":55,\"offensiveRebound\":36,\"defensiveRebound\":55,\"speed\":87,\"agility\":84,\"strength\":66,\"vertical\":90,\"stamina\":88,\"offensiveJudgment\":69,\"defensiveJudgment\":71},\"ceilings\":{\"closeShot\":96,\"drivingLayup\":97,\"drivingDunk\":97,\"standingDunk\":54,\"postControl\":85,\"midRange\":90,\"threePoint\":93,\"freeThrow\":82,\"passAccuracy\":89,\"ballHandle\":96,\"speedWithBall\":91,\"interiorDefense\":62,\"perimeterDefense\":91,\"steal\":63,\"block\":64,\"offensiveRebound\":39,\"defensiveRebound\":63,\"speed\":94,\"agility\":91,\"strength\":70,\"vertical\":97,\"stamina\":97,\"offensiveJudgment\":87,\"defensiveJudgment\":85}},{\"identityId\":\"DRAFT-CUSTOM-22\",\"name\":\"樱桃\",\"position\":\"SG\",\"secondaryPosition\":\"PG\",\"heightCm\":199,\"weightKg\":98,\"initialOverall\":79,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-22-v2.webp\",\"draftComparisonPlayerId\":\"nba:893\",\"draftComparisonPlayerName\":\"迈克尔·乔丹\",\"values\":{\"closeShot\":80,\"drivingLayup\":77,\"drivingDunk\":89,\"standingDunk\":65,\"postControl\":79,\"midRange\":81,\"threePoint\":65,\"freeThrow\":69,\"passAccuracy\":68,\"ballHandle\":72,\"speedWithBall\":79,\"interiorDefense\":59,\"perimeterDefense\":78,\"steal\":75,\"block\":50,\"offensiveRebound\":49,\"defensiveRebound\":53,\"speed\":78,\"agility\":90,\"strength\":63,\"vertical\":88,\"stamina\":88,\"offensiveJudgment\":75,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":97,\"drivingLayup\":97,\"drivingDunk\":98,\"standingDunk\":69,\"postControl\":95,\"midRange\":98,\"threePoint\":77,\"freeThrow\":82,\"passAccuracy\":81,\"ballHandle\":87,\"speedWithBall\":85,\"interiorDefense\":69,\"perimeterDefense\":98,\"steal\":90,\"block\":58,\"offensiveRebound\":57,\"defensiveRebound\":62,\"speed\":84,\"agility\":97,\"strength\":67,\"vertical\":95,\"stamina\":98,\"offensiveJudgment\":96,\"defensiveJudgment\":97}},{\"identityId\":\"DRAFT-CUSTOM-23\",\"name\":\"吳嘉\",\"position\":\"PF\",\"secondaryPosition\":\"C\",\"heightCm\":228,\"weightKg\":102,\"initialOverall\":79,\"potential\":97,\"portraitPath\":\"./custom-portraits/draft-custom-23-v2.webp\",\"draftComparisonPlayerId\":\"nba:1631096\",\"draftComparisonPlayerName\":\"切特·霍姆格伦\",\"values\":{\"closeShot\":81,\"drivingLayup\":77,\"drivingDunk\":92,\"standingDunk\":74,\"postControl\":72,\"midRange\":71,\"threePoint\":77,\"freeThrow\":77,\"passAccuracy\":59,\"ballHandle\":63,\"speedWithBall\":67,\"interiorDefense\":85,\"perimeterDefense\":80,\"steal\":73,\"block\":86,\"offensiveRebound\":60,\"defensiveRebound\":77,\"speed\":89,\"agility\":84,\"strength\":42,\"vertical\":92,\"stamina\":83,\"offensiveJudgment\":63,\"defensiveJudgment\":77},\"ceilings\":{\"closeShot\":93,\"drivingLayup\":88,\"drivingDunk\":99,\"standingDunk\":79,\"postControl\":82,\"midRange\":81,\"threePoint\":88,\"freeThrow\":88,\"passAccuracy\":66,\"ballHandle\":71,\"speedWithBall\":72,\"interiorDefense\":97,\"perimeterDefense\":91,\"steal\":83,\"block\":99,\"offensiveRebound\":67,\"defensiveRebound\":88,\"speed\":96,\"agility\":91,\"strength\":45,\"vertical\":99,\"stamina\":89,\"offensiveJudgment\":74,\"defensiveJudgment\":89}},{\"identityId\":\"DRAFT-CUSTOM-24\",\"name\":\"安景珩\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":200,\"weightKg\":100,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-24-v2.webp\",\"draftComparisonPlayerId\":\"nba:1938\",\"draftComparisonPlayerName\":\"马努·吉诺比利\",\"values\":{\"closeShot\":83,\"drivingLayup\":85,\"drivingDunk\":60,\"standingDunk\":42,\"postControl\":56,\"midRange\":82,\"threePoint\":82,\"freeThrow\":77,\"passAccuracy\":84,\"ballHandle\":83,\"speedWithBall\":83,\"interiorDefense\":53,\"perimeterDefense\":73,\"steal\":69,\"block\":57,\"offensiveRebound\":57,\"defensiveRebound\":64,\"speed\":83,\"agility\":78,\"strength\":56,\"vertical\":71,\"stamina\":91,\"offensiveJudgment\":81,\"defensiveJudgment\":80},\"ceilings\":{\"closeShot\":97,\"drivingLayup\":99,\"drivingDunk\":64,\"standingDunk\":46,\"postControl\":63,\"midRange\":95,\"threePoint\":95,\"freeThrow\":89,\"passAccuracy\":98,\"ballHandle\":97,\"speedWithBall\":89,\"interiorDefense\":60,\"perimeterDefense\":85,\"steal\":79,\"block\":65,\"offensiveRebound\":65,\"defensiveRebound\":73,\"speed\":89,\"agility\":84,\"strength\":59,\"vertical\":76,\"stamina\":98,\"offensiveJudgment\":99,\"defensiveJudgment\":94}},{\"identityId\":\"DRAFT-CUSTOM-25\",\"name\":\"黄金贵\",\"position\":\"SF\",\"secondaryPosition\":\"PG\",\"heightCm\":202,\"weightKg\":85,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-25-v2.webp\",\"draftComparisonPlayerId\":\"nba:2544\",\"draftComparisonPlayerName\":\"勒布朗·詹姆斯\",\"values\":{\"closeShot\":79,\"drivingLayup\":81,\"drivingDunk\":85,\"standingDunk\":64,\"postControl\":75,\"midRange\":76,\"threePoint\":79,\"freeThrow\":67,\"passAccuracy\":73,\"ballHandle\":72,\"speedWithBall\":85,\"interiorDefense\":67,\"perimeterDefense\":79,\"steal\":54,\"block\":46,\"offensiveRebound\":46,\"defensiveRebound\":67,\"speed\":85,\"agility\":86,\"strength\":78,\"vertical\":85,\"stamina\":88,\"offensiveJudgment\":77,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":93,\"drivingLayup\":96,\"drivingDunk\":92,\"standingDunk\":68,\"postControl\":87,\"midRange\":89,\"threePoint\":92,\"freeThrow\":78,\"passAccuracy\":85,\"ballHandle\":84,\"speedWithBall\":92,\"interiorDefense\":78,\"perimeterDefense\":93,\"steal\":61,\"block\":51,\"offensiveRebound\":51,\"defensiveRebound\":77,\"speed\":92,\"agility\":93,\"strength\":84,\"vertical\":92,\"stamina\":95,\"offensiveJudgment\":95,\"defensiveJudgment\":93}},{\"identityId\":\"DRAFT-CUSTOM-26\",\"name\":\"孙衿臣\",\"position\":\"SG\",\"secondaryPosition\":\"PG\",\"heightCm\":198,\"weightKg\":98,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-26-v2.webp\",\"draftComparisonPlayerId\":\"nba:977\",\"draftComparisonPlayerName\":\"科比·布莱恩特\",\"values\":{\"closeShot\":82,\"drivingLayup\":82,\"drivingDunk\":86,\"standingDunk\":33,\"postControl\":59,\"midRange\":79,\"threePoint\":84,\"freeThrow\":80,\"passAccuracy\":81,\"ballHandle\":77,\"speedWithBall\":81,\"interiorDefense\":55,\"perimeterDefense\":82,\"steal\":59,\"block\":46,\"offensiveRebound\":42,\"defensiveRebound\":48,\"speed\":84,\"agility\":88,\"strength\":65,\"vertical\":84,\"stamina\":89,\"offensiveJudgment\":78,\"defensiveJudgment\":81},\"ceilings\":{\"closeShot\":94,\"drivingLayup\":96,\"drivingDunk\":93,\"standingDunk\":35,\"postControl\":67,\"midRange\":91,\"threePoint\":97,\"freeThrow\":92,\"passAccuracy\":93,\"ballHandle\":88,\"speedWithBall\":87,\"interiorDefense\":61,\"perimeterDefense\":95,\"steal\":66,\"block\":50,\"offensiveRebound\":46,\"defensiveRebound\":53,\"speed\":91,\"agility\":95,\"strength\":69,\"vertical\":90,\"stamina\":96,\"offensiveJudgment\":95,\"defensiveJudgment\":95}},{\"identityId\":\"DRAFT-CUSTOM-27\",\"name\":\"王奕骁\",\"position\":\"SF\",\"heightCm\":203,\"weightKg\":105,\"initialOverall\":75,\"potential\":95,\"portraitPath\":\"./custom-portraits/draft-custom-27-v2.webp\",\"draftComparisonPlayerId\":\"nba:224\",\"draftComparisonPlayerName\":\"埃迪·琼斯\",\"values\":{\"closeShot\":73,\"drivingLayup\":70,\"drivingDunk\":80,\"standingDunk\":45,\"postControl\":43,\"midRange\":71,\"threePoint\":80,\"freeThrow\":71,\"passAccuracy\":59,\"ballHandle\":68,\"speedWithBall\":76,\"interiorDefense\":53,\"perimeterDefense\":80,\"steal\":80,\"block\":47,\"offensiveRebound\":38,\"defensiveRebound\":41,\"speed\":77,\"agility\":86,\"strength\":59,\"vertical\":80,\"stamina\":83,\"offensiveJudgment\":70,\"defensiveJudgment\":72},\"ceilings\":{\"closeShot\":89,\"drivingLayup\":85,\"drivingDunk\":87,\"standingDunk\":52,\"postControl\":49,\"midRange\":87,\"threePoint\":99,\"freeThrow\":86,\"passAccuracy\":71,\"ballHandle\":83,\"speedWithBall\":83,\"interiorDefense\":63,\"perimeterDefense\":99,\"steal\":99,\"block\":54,\"offensiveRebound\":42,\"defensiveRebound\":47,\"speed\":83,\"agility\":93,\"strength\":63,\"vertical\":86,\"stamina\":93,\"offensiveJudgment\":91,\"defensiveJudgment\":93}},{\"identityId\":\"DRAFT-CUSTOM-28\",\"name\":\"卢神\",\"position\":\"SF\",\"secondaryPosition\":\"SG\",\"heightCm\":203,\"weightKg\":100,\"initialOverall\":78,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-28-v2.webp\",\"draftComparisonPlayerId\":\"nba:202331\",\"draftComparisonPlayerName\":\"保罗·乔治\",\"values\":{\"closeShot\":68,\"drivingLayup\":75,\"drivingDunk\":81,\"standingDunk\":59,\"postControl\":69,\"midRange\":69,\"threePoint\":72,\"freeThrow\":72,\"passAccuracy\":69,\"ballHandle\":75,\"speedWithBall\":77,\"interiorDefense\":69,\"perimeterDefense\":79,\"steal\":78,\"block\":51,\"offensiveRebound\":47,\"defensiveRebound\":67,\"speed\":77,\"agility\":88,\"strength\":66,\"vertical\":84,\"stamina\":87,\"offensiveJudgment\":73,\"defensiveJudgment\":74},\"ceilings\":{\"closeShot\":81,\"drivingLayup\":92,\"drivingDunk\":88,\"standingDunk\":63,\"postControl\":82,\"midRange\":83,\"threePoint\":87,\"freeThrow\":87,\"passAccuracy\":82,\"ballHandle\":90,\"speedWithBall\":83,\"interiorDefense\":83,\"perimeterDefense\":99,\"steal\":94,\"block\":59,\"offensiveRebound\":54,\"defensiveRebound\":80,\"speed\":83,\"agility\":95,\"strength\":71,\"vertical\":90,\"stamina\":97,\"offensiveJudgment\":93,\"defensiveJudgment\":95}},{\"identityId\":\"DRAFT-CUSTOM-29\",\"name\":\"陈平安\",\"position\":\"PG\",\"secondaryPosition\":\"C\",\"heightCm\":206,\"weightKg\":98,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-29-v2.webp\",\"draftComparisonPlayerId\":\"nba:77142\",\"draftComparisonPlayerName\":\"魔术师约翰逊\",\"values\":{\"closeShot\":80,\"drivingLayup\":77,\"drivingDunk\":67,\"standingDunk\":55,\"postControl\":77,\"midRange\":78,\"threePoint\":83,\"freeThrow\":77,\"passAccuracy\":83,\"ballHandle\":79,\"speedWithBall\":83,\"interiorDefense\":72,\"perimeterDefense\":73,\"steal\":64,\"block\":68,\"offensiveRebound\":68,\"defensiveRebound\":74,\"speed\":83,\"agility\":76,\"strength\":72,\"vertical\":79,\"stamina\":87,\"offensiveJudgment\":80,\"defensiveJudgment\":77},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":87,\"drivingDunk\":72,\"standingDunk\":58,\"postControl\":87,\"midRange\":89,\"threePoint\":95,\"freeThrow\":88,\"passAccuracy\":95,\"ballHandle\":90,\"speedWithBall\":89,\"interiorDefense\":82,\"perimeterDefense\":83,\"steal\":72,\"block\":77,\"offensiveRebound\":77,\"defensiveRebound\":84,\"speed\":89,\"agility\":82,\"strength\":77,\"vertical\":85,\"stamina\":94,\"offensiveJudgment\":95,\"defensiveJudgment\":88}},{\"identityId\":\"DRAFT-CUSTOM-30\",\"name\":\"侯俊民\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":196,\"weightKg\":96,\"initialOverall\":81,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-30-v2.webp\",\"draftComparisonPlayerId\":\"nba:201566\",\"draftComparisonPlayerName\":\"拉塞尔·威斯布鲁克\",\"values\":{\"closeShot\":66,\"drivingLayup\":84,\"drivingDunk\":87,\"standingDunk\":29,\"postControl\":64,\"midRange\":80,\"threePoint\":85,\"freeThrow\":78,\"passAccuracy\":73,\"ballHandle\":82,\"speedWithBall\":91,\"interiorDefense\":39,\"perimeterDefense\":72,\"steal\":62,\"block\":43,\"offensiveRebound\":55,\"defensiveRebound\":78,\"speed\":91,\"agility\":83,\"strength\":72,\"vertical\":89,\"stamina\":91,\"offensiveJudgment\":80,\"defensiveJudgment\":72},\"ceilings\":{\"closeShot\":76,\"drivingLayup\":98,\"drivingDunk\":94,\"standingDunk\":30,\"postControl\":73,\"midRange\":93,\"threePoint\":99,\"freeThrow\":91,\"passAccuracy\":85,\"ballHandle\":95,\"speedWithBall\":98,\"interiorDefense\":42,\"perimeterDefense\":83,\"steal\":71,\"block\":47,\"offensiveRebound\":62,\"defensiveRebound\":90,\"speed\":98,\"agility\":89,\"strength\":77,\"vertical\":96,\"stamina\":98,\"offensiveJudgment\":98,\"defensiveJudgment\":85}},{\"identityId\":\"DRAFT-CUSTOM-31\",\"name\":\"王昊\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":188,\"weightKg\":75,\"initialOverall\":72,\"potential\":86,\"portraitPath\":\"./custom-portraits/draft-custom-31-v1.webp\",\"draftComparisonPlayerId\":\"nba:201939\",\"draftComparisonPlayerName\":\"斯蒂芬·库里\",\"values\":{\"closeShot\":72,\"drivingLayup\":77,\"drivingDunk\":33,\"standingDunk\":25,\"postControl\":32,\"midRange\":74,\"threePoint\":78,\"freeThrow\":75,\"passAccuracy\":76,\"ballHandle\":77,\"speedWithBall\":79,\"interiorDefense\":28,\"perimeterDefense\":66,\"steal\":63,\"block\":34,\"offensiveRebound\":34,\"defensiveRebound\":45,\"speed\":79,\"agility\":73,\"strength\":39,\"vertical\":66,\"stamina\":83,\"offensiveJudgment\":74,\"defensiveJudgment\":68},\"ceilings\":{\"closeShot\":82,\"drivingLayup\":88,\"drivingDunk\":35,\"standingDunk\":25,\"postControl\":34,\"midRange\":85,\"threePoint\":90,\"freeThrow\":86,\"passAccuracy\":87,\"ballHandle\":88,\"speedWithBall\":85,\"interiorDefense\":29,\"perimeterDefense\":75,\"steal\":71,\"block\":36,\"offensiveRebound\":36,\"defensiveRebound\":50,\"speed\":85,\"agility\":78,\"strength\":42,\"vertical\":71,\"stamina\":89,\"offensiveJudgment\":89,\"defensiveJudgment\":79}},{\"identityId\":\"DRAFT-CUSTOM-32\",\"name\":\"胡轩\",\"position\":\"SF\",\"secondaryPosition\":\"SG\",\"heightCm\":202,\"weightKg\":105,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-32-v2.webp\",\"draftComparisonPlayerId\":\"nba:202691\",\"draftComparisonPlayerName\":\"克莱·汤普森\",\"values\":{\"closeShot\":75,\"drivingLayup\":79,\"drivingDunk\":69,\"standingDunk\":47,\"postControl\":67,\"midRange\":83,\"threePoint\":85,\"freeThrow\":79,\"passAccuracy\":80,\"ballHandle\":76,\"speedWithBall\":71,\"interiorDefense\":72,\"perimeterDefense\":81,\"steal\":62,\"block\":62,\"offensiveRebound\":48,\"defensiveRebound\":59,\"speed\":71,\"agility\":88,\"strength\":63,\"vertical\":71,\"stamina\":86,\"offensiveJudgment\":78,\"defensiveJudgment\":80},\"ceilings\":{\"closeShot\":86,\"drivingLayup\":91,\"drivingDunk\":74,\"standingDunk\":52,\"postControl\":76,\"midRange\":95,\"threePoint\":98,\"freeThrow\":90,\"passAccuracy\":92,\"ballHandle\":87,\"speedWithBall\":76,\"interiorDefense\":82,\"perimeterDefense\":93,\"steal\":70,\"block\":70,\"offensiveRebound\":53,\"defensiveRebound\":66,\"speed\":76,\"agility\":95,\"strength\":67,\"vertical\":76,\"stamina\":93,\"offensiveJudgment\":93,\"defensiveJudgment\":93}},{\"identityId\":\"DRAFT-CUSTOM-33\",\"name\":\"王晓坤\",\"position\":\"PF\",\"heightCm\":206,\"weightKg\":102,\"initialOverall\":74,\"potential\":91,\"portraitPath\":\"./custom-portraits/draft-custom-33-v1.webp\",\"values\":{\"closeShot\":62,\"drivingLayup\":50,\"drivingDunk\":69,\"standingDunk\":47,\"postControl\":44,\"midRange\":57,\"threePoint\":80,\"freeThrow\":59,\"passAccuracy\":65,\"ballHandle\":46,\"speedWithBall\":70,\"interiorDefense\":79,\"perimeterDefense\":59,\"steal\":70,\"block\":66,\"offensiveRebound\":47,\"defensiveRebound\":70,\"speed\":71,\"agility\":73,\"strength\":80,\"vertical\":62,\"stamina\":83,\"offensiveJudgment\":67,\"defensiveJudgment\":79},\"ceilings\":{\"closeShot\":75,\"drivingLayup\":58,\"drivingDunk\":74,\"standingDunk\":55,\"postControl\":50,\"midRange\":68,\"threePoint\":99,\"freeThrow\":70,\"passAccuracy\":78,\"ballHandle\":53,\"speedWithBall\":75,\"interiorDefense\":97,\"perimeterDefense\":70,\"steal\":85,\"block\":80,\"offensiveRebound\":54,\"defensiveRebound\":85,\"speed\":76,\"agility\":78,\"strength\":90,\"vertical\":66,\"stamina\":93,\"offensiveJudgment\":86,\"defensiveJudgment\":99}},{\"identityId\":\"DRAFT-CUSTOM-34\",\"name\":\"蒋璇\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":198,\"weightKg\":100,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-34-v2.webp\",\"draftComparisonPlayerId\":\"nba:56\",\"draftComparisonPlayerName\":\"加里·佩顿\",\"values\":{\"closeShot\":77,\"drivingLayup\":83,\"drivingDunk\":46,\"standingDunk\":32,\"postControl\":63,\"midRange\":75,\"threePoint\":74,\"freeThrow\":70,\"passAccuracy\":87,\"ballHandle\":81,\"speedWithBall\":88,\"interiorDefense\":59,\"perimeterDefense\":87,\"steal\":87,\"block\":42,\"offensiveRebound\":47,\"defensiveRebound\":48,\"speed\":88,\"agility\":92,\"strength\":66,\"vertical\":74,\"stamina\":91,\"offensiveJudgment\":81,\"defensiveJudgment\":84},\"ceilings\":{\"closeShot\":88,\"drivingLayup\":95,\"drivingDunk\":50,\"standingDunk\":34,\"postControl\":71,\"midRange\":85,\"threePoint\":84,\"freeThrow\":79,\"passAccuracy\":99,\"ballHandle\":92,\"speedWithBall\":95,\"interiorDefense\":66,\"perimeterDefense\":99,\"steal\":99,\"block\":45,\"offensiveRebound\":52,\"defensiveRebound\":53,\"speed\":95,\"agility\":99,\"strength\":71,\"vertical\":79,\"stamina\":98,\"offensiveJudgment\":97,\"defensiveJudgment\":97}},{\"identityId\":\"DRAFT-CUSTOM-35\",\"name\":\"杜衡\",\"position\":\"SF\",\"secondaryPosition\":\"PF\",\"heightCm\":208,\"weightKg\":109,\"initialOverall\":80,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-35-v2.webp\",\"draftComparisonPlayerId\":\"nba:201142\",\"draftComparisonPlayerName\":\"凯文·杜兰特\",\"values\":{\"closeShot\":82,\"drivingLayup\":79,\"drivingDunk\":81,\"standingDunk\":61,\"postControl\":74,\"midRange\":82,\"threePoint\":77,\"freeThrow\":75,\"passAccuracy\":69,\"ballHandle\":74,\"speedWithBall\":77,\"interiorDefense\":63,\"perimeterDefense\":74,\"steal\":54,\"block\":60,\"offensiveRebound\":37,\"defensiveRebound\":62,\"speed\":77,\"agility\":83,\"strength\":64,\"vertical\":75,\"stamina\":88,\"offensiveJudgment\":74,\"defensiveJudgment\":73},\"ceilings\":{\"closeShot\":99,\"drivingLayup\":95,\"drivingDunk\":87,\"standingDunk\":65,\"postControl\":88,\"midRange\":99,\"threePoint\":92,\"freeThrow\":90,\"passAccuracy\":82,\"ballHandle\":88,\"speedWithBall\":83,\"interiorDefense\":74,\"perimeterDefense\":88,\"steal\":63,\"block\":70,\"offensiveRebound\":41,\"defensiveRebound\":73,\"speed\":83,\"agility\":89,\"strength\":68,\"vertical\":80,\"stamina\":98,\"offensiveJudgment\":94,\"defensiveJudgment\":89}},{\"identityId\":\"DRAFT-CUSTOM-37\",\"name\":\"张健\",\"position\":\"SF\",\"heightCm\":203,\"weightKg\":90,\"initialOverall\":80,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-37-v2.webp\",\"draftComparisonPlayerId\":\"nba:1629029\",\"draftComparisonPlayerName\":\"卢卡·东契奇\",\"values\":{\"closeShot\":83,\"drivingLayup\":82,\"drivingDunk\":70,\"standingDunk\":61,\"postControl\":75,\"midRange\":79,\"threePoint\":78,\"freeThrow\":67,\"passAccuracy\":83,\"ballHandle\":83,\"speedWithBall\":77,\"interiorDefense\":51,\"perimeterDefense\":52,\"steal\":58,\"block\":47,\"offensiveRebound\":34,\"defensiveRebound\":72,\"speed\":78,\"agility\":72,\"strength\":67,\"vertical\":74,\"stamina\":83,\"offensiveJudgment\":78,\"defensiveJudgment\":49},\"ceilings\":{\"closeShot\":97,\"drivingLayup\":96,\"drivingDunk\":75,\"standingDunk\":65,\"postControl\":87,\"midRange\":93,\"threePoint\":91,\"freeThrow\":78,\"passAccuracy\":98,\"ballHandle\":98,\"speedWithBall\":83,\"interiorDefense\":58,\"perimeterDefense\":59,\"steal\":66,\"block\":53,\"offensiveRebound\":36,\"defensiveRebound\":84,\"speed\":84,\"agility\":77,\"strength\":72,\"vertical\":79,\"stamina\":89,\"offensiveJudgment\":96,\"defensiveJudgment\":55}},{\"identityId\":\"DRAFT-CUSTOM-38\",\"name\":\"闫志鹏\",\"position\":\"C\",\"secondaryPosition\":\"PF\",\"heightCm\":229,\"weightKg\":125,\"initialOverall\":80,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-38-v2.webp\",\"values\":{\"closeShot\":76,\"drivingLayup\":58,\"drivingDunk\":68,\"standingDunk\":87,\"postControl\":71,\"midRange\":66,\"threePoint\":56,\"freeThrow\":71,\"passAccuracy\":62,\"ballHandle\":57,\"speedWithBall\":63,\"interiorDefense\":79,\"perimeterDefense\":69,\"steal\":66,\"block\":80,\"offensiveRebound\":79,\"defensiveRebound\":80,\"speed\":79,\"agility\":77,\"strength\":81,\"vertical\":85,\"stamina\":82,\"offensiveJudgment\":67,\"defensiveJudgment\":75},\"ceilings\":{\"closeShot\":94,\"drivingLayup\":70,\"drivingDunk\":73,\"standingDunk\":98,\"postControl\":87,\"midRange\":80,\"threePoint\":67,\"freeThrow\":87,\"passAccuracy\":75,\"ballHandle\":68,\"speedWithBall\":67,\"interiorDefense\":99,\"perimeterDefense\":85,\"steal\":81,\"block\":99,\"offensiveRebound\":98,\"defensiveRebound\":99,\"speed\":85,\"agility\":83,\"strength\":92,\"vertical\":93,\"stamina\":93,\"offensiveJudgment\":88,\"defensiveJudgment\":99}},{\"identityId\":\"DRAFT-CUSTOM-39\",\"name\":\"付善洋\",\"position\":\"SF\",\"secondaryPosition\":\"PF\",\"heightCm\":203,\"weightKg\":106,\"initialOverall\":81,\"potential\":98,\"portraitPath\":\"./custom-portraits/draft-custom-39-v2.webp\",\"values\":{\"closeShot\":41,\"drivingLayup\":40,\"drivingDunk\":45,\"standingDunk\":41,\"postControl\":36,\"midRange\":36,\"threePoint\":31,\"freeThrow\":47,\"passAccuracy\":85,\"ballHandle\":74,\"speedWithBall\":73,\"interiorDefense\":85,\"perimeterDefense\":85,\"steal\":85,\"block\":85,\"offensiveRebound\":61,\"defensiveRebound\":68,\"speed\":87,\"agility\":89,\"strength\":84,\"vertical\":86,\"stamina\":90,\"offensiveJudgment\":78,\"defensiveJudgment\":83},\"ceilings\":{\"closeShot\":45,\"drivingLayup\":43,\"drivingDunk\":50,\"standingDunk\":45,\"postControl\":38,\"midRange\":38,\"threePoint\":32,\"freeThrow\":52,\"passAccuracy\":98,\"ballHandle\":85,\"speedWithBall\":78,\"interiorDefense\":98,\"perimeterDefense\":98,\"steal\":98,\"block\":98,\"offensiveRebound\":69,\"defensiveRebound\":78,\"speed\":94,\"agility\":96,\"strength\":91,\"vertical\":93,\"stamina\":97,\"offensiveJudgment\":95,\"defensiveJudgment\":98}},{\"identityId\":\"DRAFT-CUSTOM-42\",\"name\":\"杨志平\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":191,\"weightKg\":78,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-42-v2.webp\",\"draftComparisonPlayerId\":\"nba:201939\",\"draftComparisonPlayerName\":\"斯蒂芬·库里\",\"values\":{\"closeShot\":79,\"drivingLayup\":84,\"drivingDunk\":42,\"standingDunk\":35,\"postControl\":41,\"midRange\":82,\"threePoint\":86,\"freeThrow\":80,\"passAccuracy\":83,\"ballHandle\":86,\"speedWithBall\":87,\"interiorDefense\":38,\"perimeterDefense\":74,\"steal\":70,\"block\":43,\"offensiveRebound\":44,\"defensiveRebound\":54,\"speed\":87,\"agility\":84,\"strength\":48,\"vertical\":75,\"stamina\":91,\"offensiveJudgment\":82,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":97,\"drivingDunk\":46,\"standingDunk\":37,\"postControl\":45,\"midRange\":94,\"threePoint\":99,\"freeThrow\":92,\"passAccuracy\":96,\"ballHandle\":99,\"speedWithBall\":94,\"interiorDefense\":41,\"perimeterDefense\":85,\"steal\":80,\"block\":47,\"offensiveRebound\":48,\"defensiveRebound\":60,\"speed\":94,\"agility\":91,\"strength\":53,\"vertical\":81,\"stamina\":98,\"offensiveJudgment\":98,\"defensiveJudgment\":88}},{\"identityId\":\"DRAFT-CUSTOM-43\",\"name\":\"彭凯\",\"position\":\"SF\",\"heightCm\":203,\"weightKg\":100,\"initialOverall\":80,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-43-v2.webp\",\"draftComparisonPlayerId\":\"nba:2544\",\"draftComparisonPlayerName\":\"勒布朗·詹姆斯\",\"values\":{\"closeShot\":78,\"drivingLayup\":77,\"drivingDunk\":86,\"standingDunk\":54,\"postControl\":64,\"midRange\":74,\"threePoint\":78,\"freeThrow\":68,\"passAccuracy\":67,\"ballHandle\":64,\"speedWithBall\":85,\"interiorDefense\":67,\"perimeterDefense\":78,\"steal\":53,\"block\":45,\"offensiveRebound\":45,\"defensiveRebound\":66,\"speed\":86,\"agility\":87,\"strength\":82,\"vertical\":85,\"stamina\":87,\"offensiveJudgment\":76,\"defensiveJudgment\":74},\"ceilings\":{\"closeShot\":94,\"drivingLayup\":96,\"drivingDunk\":93,\"standingDunk\":57,\"postControl\":76,\"midRange\":89,\"threePoint\":95,\"freeThrow\":81,\"passAccuracy\":80,\"ballHandle\":76,\"speedWithBall\":92,\"interiorDefense\":79,\"perimeterDefense\":94,\"steal\":61,\"block\":51,\"offensiveRebound\":51,\"defensiveRebound\":78,\"speed\":93,\"agility\":94,\"strength\":90,\"vertical\":92,\"stamina\":97,\"offensiveJudgment\":97,\"defensiveJudgment\":94}},{\"identityId\":\"DRAFT-CUSTOM-44\",\"name\":\"壹杰\",\"position\":\"SF\",\"secondaryPosition\":\"SG\",\"heightCm\":201,\"weightKg\":102,\"initialOverall\":76,\"potential\":96,\"portraitPath\":\"./custom-portraits/draft-custom-44-v2.webp\",\"draftComparisonPlayerId\":\"nba:202331\",\"draftComparisonPlayerName\":\"保罗·乔治\",\"values\":{\"closeShot\":65,\"drivingLayup\":74,\"drivingDunk\":78,\"standingDunk\":53,\"postControl\":65,\"midRange\":66,\"threePoint\":73,\"freeThrow\":69,\"passAccuracy\":65,\"ballHandle\":71,\"speedWithBall\":74,\"interiorDefense\":66,\"perimeterDefense\":80,\"steal\":73,\"block\":44,\"offensiveRebound\":39,\"defensiveRebound\":63,\"speed\":75,\"agility\":87,\"strength\":62,\"vertical\":82,\"stamina\":86,\"offensiveJudgment\":70,\"defensiveJudgment\":75},\"ceilings\":{\"closeShot\":78,\"drivingLayup\":90,\"drivingDunk\":85,\"standingDunk\":56,\"postControl\":79,\"midRange\":80,\"threePoint\":89,\"freeThrow\":84,\"passAccuracy\":79,\"ballHandle\":86,\"speedWithBall\":80,\"interiorDefense\":80,\"perimeterDefense\":99,\"steal\":89,\"block\":51,\"offensiveRebound\":44,\"defensiveRebound\":76,\"speed\":80,\"agility\":94,\"strength\":66,\"vertical\":88,\"stamina\":97,\"offensiveJudgment\":91,\"defensiveJudgment\":98}},{\"identityId\":\"DRAFT-CUSTOM-45\",\"name\":\"宁晨睁\",\"position\":\"PG\",\"secondaryPosition\":\"SG\",\"heightCm\":188,\"weightKg\":84,\"initialOverall\":82,\"potential\":99,\"portraitPath\":\"./custom-portraits/draft-custom-45-v2.webp\",\"draftComparisonPlayerId\":\"nba:201939\",\"draftComparisonPlayerName\":\"斯蒂芬·库里\",\"values\":{\"closeShot\":79,\"drivingLayup\":84,\"drivingDunk\":41,\"standingDunk\":34,\"postControl\":41,\"midRange\":82,\"threePoint\":86,\"freeThrow\":83,\"passAccuracy\":83,\"ballHandle\":84,\"speedWithBall\":90,\"interiorDefense\":37,\"perimeterDefense\":74,\"steal\":70,\"block\":42,\"offensiveRebound\":43,\"defensiveRebound\":54,\"speed\":87,\"agility\":84,\"strength\":53,\"vertical\":75,\"stamina\":91,\"offensiveJudgment\":82,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":91,\"drivingLayup\":97,\"drivingDunk\":45,\"standingDunk\":36,\"postControl\":44,\"midRange\":94,\"threePoint\":99,\"freeThrow\":96,\"passAccuracy\":96,\"ballHandle\":97,\"speedWithBall\":97,\"interiorDefense\":40,\"perimeterDefense\":85,\"steal\":80,\"block\":46,\"offensiveRebound\":47,\"defensiveRebound\":60,\"speed\":94,\"agility\":90,\"strength\":56,\"vertical\":81,\"stamina\":98,\"offensiveJudgment\":98,\"defensiveJudgment\":88}},{\"identityId\":\"DRAFT-CUSTOM-46\",\"name\":\"沈文桐\",\"position\":\"SF\",\"secondaryPosition\":\"SG\",\"heightCm\":203,\"weightKg\":108,\"initialOverall\":82,\"potential\":97,\"portraitPath\":\"./custom-portraits/draft-custom-46-v1.webp\",\"draftComparisonPlayerId\":\"nba:1503\",\"draftComparisonPlayerName\":\"特雷西·麦克格雷迪\",\"values\":{\"closeShot\":80,\"drivingLayup\":82,\"drivingDunk\":88,\"standingDunk\":71,\"postControl\":66,\"midRange\":82,\"threePoint\":80,\"freeThrow\":71,\"passAccuracy\":73,\"ballHandle\":79,\"speedWithBall\":80,\"interiorDefense\":59,\"perimeterDefense\":73,\"steal\":55,\"block\":44,\"offensiveRebound\":33,\"defensiveRebound\":54,\"speed\":85,\"agility\":77,\"strength\":65,\"vertical\":90,\"stamina\":90,\"offensiveJudgment\":78,\"defensiveJudgment\":76},\"ceilings\":{\"closeShot\":93,\"drivingLayup\":94,\"drivingDunk\":95,\"standingDunk\":76,\"postControl\":75,\"midRange\":95,\"threePoint\":92,\"freeThrow\":81,\"passAccuracy\":83,\"ballHandle\":91,\"speedWithBall\":86,\"interiorDefense\":67,\"perimeterDefense\":83,\"steal\":62,\"block\":48,\"offensiveRebound\":35,\"defensiveRebound\":61,\"speed\":92,\"agility\":83,\"strength\":69,\"vertical\":97,\"stamina\":97,\"offensiveJudgment\":94,\"defensiveJudgment\":89}}]");
 	d["playerNationalities"] = JSON.parse("{\"schemaVersion\":1,\"version\":\"player-nationalities-2026-11-13-v1\",\"asOf\":\"2026-11-13\",\"selectionRule\":\"USA_FIRST_WITH_USER_CONFIRMED_EXCEPTIONS\",\"countries\":{\"ARG\":\"阿根廷\",\"AUS\":\"澳大利亚\",\"AUT\":\"奥地利\",\"BEL\":\"比利时\",\"BHS\":\"巴哈马\",\"BIH\":\"波黑\",\"BRA\":\"巴西\",\"CAN\":\"加拿大\",\"CHE\":\"瑞士\",\"CHN\":\"中国\",\"CMR\":\"喀麦隆\",\"COD\":\"刚果（金）\",\"CZE\":\"捷克\",\"DEU\":\"德国\",\"DOM\":\"多米尼加\",\"ESP\":\"西班牙\",\"EST\":\"爱沙尼亚\",\"FIN\":\"芬兰\",\"FRA\":\"法国\",\"GBR\":\"英国\",\"GEO\":\"格鲁吉亚\",\"GHA\":\"加纳\",\"GIN\":\"几内亚\",\"GRC\":\"希腊\",\"HRV\":\"克罗地亚\",\"HTI\":\"海地\",\"IRN\":\"伊朗\",\"ISR\":\"以色列\",\"ITA\":\"意大利\",\"JAM\":\"牙买加\",\"JPN\":\"日本\",\"LCA\":\"圣卢西亚\",\"LTU\":\"立陶宛\",\"LVA\":\"拉脱维亚\",\"MEX\":\"墨西哥\",\"MLI\":\"马里\",\"MNE\":\"黑山\",\"NGA\":\"尼日利亚\",\"NIC\":\"尼加拉瓜\",\"NLD\":\"荷兰\",\"NZL\":\"新西兰\",\"POL\":\"波兰\",\"PRT\":\"葡萄牙\",\"ROU\":\"罗马尼亚\",\"RUS\":\"俄罗斯\",\"SEN\":\"塞内加尔\",\"SRB\":\"塞尔维亚\",\"SSD\":\"南苏丹\",\"SVN\":\"斯洛文尼亚\",\"SWE\":\"瑞典\",\"TGO\":\"多哥\",\"TTO\":\"特立尼达和多巴哥\",\"TUR\":\"土耳其\",\"UKR\":\"乌克兰\",\"USA\":\"美国\",\"VEN\":\"委内瑞拉\",\"VGB\":\"英属维尔京群岛\"},\"nationalities\":{\"aba:bob-netolicky\":\"USA\",\"draft2026:jack-kayil\":\"DEU\",\"draft2026:lajae-jones\":\"USA\",\"draft2026:malique-lewis\":\"TTO\",\"draft2026:narcisse-ngoy\":\"FRA\",\"draft2026:richie-saunders\":\"USA\",\"draft2026:trey-kaufman-renn\":\"USA\",\"draft2026:tyler-nickel\":\"USA\",\"draft2026:vsevolod-ishchenko\":\"RUS\",\"fiba:181274\":\"CHN\",\"nba:1000\":\"USA\",\"nba:1002\":\"USA\",\"nba:100263\":\"USA\",\"nba:1005\":\"USA\",\"nba:1006\":\"USA\",\"nba:101\":\"USA\",\"nba:101106\":\"AUS\",\"nba:101108\":\"USA\",\"nba:101112\":\"USA\",\"nba:101114\":\"USA\",\"nba:101115\":\"USA\",\"nba:101120\":\"USA\",\"nba:101121\":\"USA\",\"nba:101122\":\"USA\",\"nba:101124\":\"USA\",\"nba:101126\":\"USA\",\"nba:101128\":\"DOM\",\"nba:101129\":\"USA\",\"nba:101130\":\"FRA\",\"nba:101131\":\"USA\",\"nba:101133\":\"FRA\",\"nba:101134\":\"USA\",\"nba:101142\":\"FRA\",\"nba:101143\":\"USA\",\"nba:101144\":\"USA\",\"nba:101145\":\"USA\",\"nba:101154\":\"USA\",\"nba:101155\":\"USA\",\"nba:101158\":\"USA\",\"nba:101160\":\"USA\",\"nba:101177\":\"ARG\",\"nba:101194\":\"USA\",\"nba:101209\":\"USA\",\"nba:101214\":\"USA\",\"nba:101235\":\"USA\",\"nba:101236\":\"USA\",\"nba:101249\":\"USA\",\"nba:1023\":\"USA\",\"nba:1032\":\"USA\",\"nba:1037\":\"HRV\",\"nba:1038\":\"USA\",\"nba:104\":\"USA\",\"nba:105\":\"USA\",\"nba:1063\":\"USA\",\"nba:1068\":\"USA\",\"nba:107\":\"USA\",\"nba:1073\":\"USA\",\"nba:1088\":\"USA\",\"nba:109\":\"USA\",\"nba:1091\":\"CAN\",\"nba:1106\":\"USA\",\"nba:111\":\"USA\",\"nba:1110\":\"USA\",\"nba:1112\":\"USA\",\"nba:1114\":\"USA\",\"nba:1122\":\"USA\",\"nba:1125\":\"USA\",\"nba:1128\":\"USA\",\"nba:1134\":\"USA\",\"nba:116\":\"USA\",\"nba:117\":\"USA\",\"nba:120\":\"USA\",\"nba:121\":\"USA\",\"nba:123\":\"USA\",\"nba:124\":\"SRB\",\"nba:128\":\"USA\",\"nba:133\":\"USA\",\"nba:134\":\"USA\",\"nba:136\":\"USA\",\"nba:1365\":\"USA\",\"nba:137\":\"USA\",\"nba:138\":\"USA\",\"nba:1380\":\"USA\",\"nba:1381\":\"USA\",\"nba:140\":\"USA\",\"nba:1425\":\"USA\",\"nba:1442\":\"SRB\",\"nba:1444\":\"USA\",\"nba:1449\":\"USA\",\"nba:145\":\"USA\",\"nba:1450\":\"USA\",\"nba:1453\":\"USA\",\"nba:1456\":\"USA\",\"nba:146\":\"USA\",\"nba:1460\":\"USA\",\"nba:1472\":\"USA\",\"nba:1474\":\"USA\",\"nba:1477\":\"USA\",\"nba:1479\":\"USA\",\"nba:1495\":\"USA\",\"nba:1496\":\"USA\",\"nba:1497\":\"USA\",\"nba:1498\":\"USA\",\"nba:15\":\"USA\",\"nba:1501\":\"USA\",\"nba:1502\":\"USA\",\"nba:1503\":\"USA\",\"nba:1505\":\"FRA\",\"nba:1507\":\"USA\",\"nba:1508\":\"USA\",\"nba:1510\":\"USA\",\"nba:1513\":\"USA\",\"nba:1515\":\"USA\",\"nba:1517\":\"USA\",\"nba:1519\":\"USA\",\"nba:1521\":\"USA\",\"nba:1522\":\"USA\",\"nba:1531\":\"USA\",\"nba:1533\":\"USA\",\"nba:1536\":\"USA\",\"nba:1541\":\"USA\",\"nba:1542\":\"SRB\",\"nba:1548\":\"USA\",\"nba:1559\":\"USA\",\"nba:156\":\"USA\",\"nba:1563\":\"USA\",\"nba:1565\":\"USA\",\"nba:157\":\"USA\",\"nba:1577\":\"USA\",\"nba:1594\":\"USA\",\"nba:1601\":\"USA\",\"nba:1607\":\"USA\",\"nba:1622\":\"USA\",\"nba:1626145\":\"USA\",\"nba:1626156\":\"USA\",\"nba:1626157\":\"USA\",\"nba:1626161\":\"USA\",\"nba:1626162\":\"USA\",\"nba:1626164\":\"USA\",\"nba:1626166\":\"USA\",\"nba:1626167\":\"USA\",\"nba:1626168\":\"USA\",\"nba:1626171\":\"USA\",\"nba:1626172\":\"USA\",\"nba:1626181\":\"USA\",\"nba:1626192\":\"USA\",\"nba:1626204\":\"USA\",\"nba:1626209\":\"HRV\",\"nba:1626220\":\"USA\",\"nba:1626259\":\"USA\",\"nba:1627732\":\"USA\",\"nba:1627734\":\"USA\",\"nba:1627736\":\"USA\",\"nba:1627739\":\"USA\",\"nba:1627741\":\"BHS\",\"nba:1627742\":\"USA\",\"nba:1627745\":\"USA\",\"nba:1627746\":\"HTI\",\"nba:1627747\":\"USA\",\"nba:1627749\":\"USA\",\"nba:1627750\":\"CAN\",\"nba:1627751\":\"AUT\",\"nba:1627752\":\"USA\",\"nba:1627753\":\"CHN\",\"nba:1627759\":\"USA\",\"nba:1627777\":\"USA\",\"nba:1627780\":\"USA\",\"nba:1627783\":\"CMR\",\"nba:1627823\":\"ESP\",\"nba:1627824\":\"FRA\",\"nba:1627826\":\"HRV\",\"nba:1627827\":\"USA\",\"nba:1627832\":\"USA\",\"nba:1627879\":\"ARG\",\"nba:1627884\":\"USA\",\"nba:1627936\":\"USA\",\"nba:1628365\":\"USA\",\"nba:1628366\":\"USA\",\"nba:1628368\":\"USA\",\"nba:1628369\":\"USA\",\"nba:1628370\":\"USA\",\"nba:1628371\":\"USA\",\"nba:1628374\":\"FIN\",\"nba:1628378\":\"USA\",\"nba:1628379\":\"USA\",\"nba:1628380\":\"USA\",\"nba:1628381\":\"USA\",\"nba:1628384\":\"GBR\",\"nba:1628386\":\"USA\",\"nba:1628389\":\"USA\",\"nba:1628392\":\"USA\",\"nba:1628396\":\"USA\",\"nba:1628398\":\"USA\",\"nba:1628401\":\"USA\",\"nba:1628404\":\"USA\",\"nba:1628415\":\"CAN\",\"nba:1628418\":\"USA\",\"nba:1628420\":\"USA\",\"nba:1628436\":\"USA\",\"nba:1628449\":\"LCA\",\"nba:1628467\":\"DEU\",\"nba:1628502\":\"USA\",\"nba:1628960\":\"USA\",\"nba:1628963\":\"USA\",\"nba:1628964\":\"USA\",\"nba:1628969\":\"USA\",\"nba:1628970\":\"USA\",\"nba:1628971\":\"USA\",\"nba:1628973\":\"USA\",\"nba:1628975\":\"USA\",\"nba:1628976\":\"USA\",\"nba:1628978\":\"USA\",\"nba:1628983\":\"CAN\",\"nba:1628988\":\"USA\",\"nba:1628989\":\"USA\",\"nba:1628991\":\"USA\",\"nba:1628997\":\"USA\",\"nba:1628998\":\"USA\",\"nba:1629001\":\"USA\",\"nba:1629004\":\"UKR\",\"nba:1629006\":\"USA\",\"nba:1629008\":\"USA\",\"nba:1629011\":\"USA\",\"nba:1629012\":\"USA\",\"nba:1629013\":\"USA\",\"nba:1629014\":\"USA\",\"nba:1629018\":\"USA\",\"nba:1629020\":\"USA\",\"nba:1629021\":\"DEU\",\"nba:1629022\":\"USA\",\"nba:1629023\":\"USA\",\"nba:1629026\":\"USA\",\"nba:1629027\":\"USA\",\"nba:1629028\":\"BHS\",\"nba:1629029\":\"SVN\",\"nba:1629048\":\"GEO\",\"nba:1629057\":\"USA\",\"nba:1629060\":\"JPN\",\"nba:1629098\":\"AUS\",\"nba:1629111\":\"AUS\",\"nba:1629117\":\"USA\",\"nba:1629130\":\"USA\",\"nba:1629162\":\"USA\",\"nba:1629216\":\"USA\",\"nba:1629232\":\"USA\",\"nba:1629234\":\"USA\",\"nba:1629308\":\"USA\",\"nba:1629312\":\"USA\",\"nba:1629599\":\"USA\",\"nba:1629605\":\"SEN\",\"nba:1629606\":\"USA\",\"nba:1629610\":\"USA\",\"nba:1629611\":\"USA\",\"nba:1629614\":\"CAN\",\"nba:1629618\":\"USA\",\"nba:1629620\":\"USA\",\"nba:1629622\":\"USA\",\"nba:1629627\":\"USA\",\"nba:1629628\":\"CAN\",\"nba:1629629\":\"USA\",\"nba:1629630\":\"USA\",\"nba:1629631\":\"USA\",\"nba:1629632\":\"USA\",\"nba:1629634\":\"USA\",\"nba:1629636\":\"USA\",\"nba:1629637\":\"USA\",\"nba:1629638\":\"CAN\",\"nba:1629639\":\"USA\",\"nba:1629640\":\"USA\",\"nba:1629645\":\"USA\",\"nba:1629646\":\"NGA\",\"nba:1629651\":\"USA\",\"nba:1629652\":\"CAN\",\"nba:1629655\":\"USA\",\"nba:1629656\":\"USA\",\"nba:1629660\":\"USA\",\"nba:1629661\":\"USA\",\"nba:1629673\":\"USA\",\"nba:1629674\":\"PRT\",\"nba:1629675\":\"USA\",\"nba:1629680\":\"USA\",\"nba:1629684\":\"USA\",\"nba:1629716\":\"USA\",\"nba:1629723\":\"USA\",\"nba:1629726\":\"USA\",\"nba:1629731\":\"USA\",\"nba:1629750\":\"USA\",\"nba:1630162\":\"USA\",\"nba:1630163\":\"USA\",\"nba:1630164\":\"USA\",\"nba:1630165\":\"USA\",\"nba:1630166\":\"ISR\",\"nba:1630167\":\"USA\",\"nba:1630168\":\"USA\",\"nba:1630169\":\"USA\",\"nba:1630170\":\"USA\",\"nba:1630171\":\"USA\",\"nba:1630172\":\"USA\",\"nba:1630173\":\"NGA\",\"nba:1630174\":\"USA\",\"nba:1630175\":\"USA\",\"nba:1630178\":\"USA\",\"nba:1630180\":\"USA\",\"nba:1630182\":\"AUS\",\"nba:1630183\":\"USA\",\"nba:1630188\":\"USA\",\"nba:1630191\":\"USA\",\"nba:1630192\":\"USA\",\"nba:1630193\":\"USA\",\"nba:1630194\":\"USA\",\"nba:1630198\":\"USA\",\"nba:1630200\":\"USA\",\"nba:1630202\":\"USA\",\"nba:1630208\":\"JAM\",\"nba:1630209\":\"TUR\",\"nba:1630214\":\"USA\",\"nba:1630217\":\"USA\",\"nba:1630222\":\"USA\",\"nba:1630224\":\"USA\",\"nba:1630228\":\"COD\",\"nba:1630230\":\"USA\",\"nba:1630241\":\"USA\",\"nba:1630245\":\"USA\",\"nba:1630249\":\"CZE\",\"nba:1630256\":\"USA\",\"nba:1630259\":\"USA\",\"nba:1630264\":\"USA\",\"nba:1630284\":\"USA\",\"nba:1630285\":\"USA\",\"nba:1630311\":\"USA\",\"nba:1630314\":\"USA\",\"nba:1630322\":\"USA\",\"nba:1630346\":\"USA\",\"nba:1630526\":\"USA\",\"nba:1630529\":\"USA\",\"nba:1630530\":\"USA\",\"nba:1630532\":\"DEU\",\"nba:1630533\":\"USA\",\"nba:1630534\":\"USA\",\"nba:1630536\":\"USA\",\"nba:1630538\":\"USA\",\"nba:1630540\":\"USA\",\"nba:1630541\":\"USA\",\"nba:1630542\":\"USA\",\"nba:1630543\":\"USA\",\"nba:1630544\":\"USA\",\"nba:1630545\":\"USA\",\"nba:1630548\":\"USA\",\"nba:1630549\":\"USA\",\"nba:1630551\":\"USA\",\"nba:1630552\":\"USA\",\"nba:1630557\":\"USA\",\"nba:1630558\":\"USA\",\"nba:1630559\":\"USA\",\"nba:1630560\":\"USA\",\"nba:1630562\":\"USA\",\"nba:1630564\":\"USA\",\"nba:1630567\":\"USA\",\"nba:1630568\":\"USA\",\"nba:1630570\":\"USA\",\"nba:1630572\":\"USA\",\"nba:1630573\":\"USA\",\"nba:1630574\":\"DEU\",\"nba:1630577\":\"USA\",\"nba:1630578\":\"TUR\",\"nba:1630579\":\"USA\",\"nba:1630581\":\"AUS\",\"nba:1630583\":\"ESP\",\"nba:1630587\":\"USA\",\"nba:1630590\":\"USA\",\"nba:1630591\":\"USA\",\"nba:1630592\":\"USA\",\"nba:1630595\":\"USA\",\"nba:1630596\":\"USA\",\"nba:1630598\":\"USA\",\"nba:1630604\":\"USA\",\"nba:1630606\":\"USA\",\"nba:1630608\":\"FRA\",\"nba:1630610\":\"USA\",\"nba:1630611\":\"BRA\",\"nba:1630618\":\"USA\",\"nba:1630619\":\"GIN\",\"nba:1630623\":\"USA\",\"nba:1630625\":\"CAN\",\"nba:1630631\":\"USA\",\"nba:1630639\":\"CAN\",\"nba:1630643\":\"USA\",\"nba:1630644\":\"USA\",\"nba:1630649\":\"USA\",\"nba:1630658\":\"USA\",\"nba:1630692\":\"USA\",\"nba:1630695\":\"USA\",\"nba:1630696\":\"USA\",\"nba:1630699\":\"USA\",\"nba:1630700\":\"AUS\",\"nba:1630702\":\"USA\",\"nba:1630703\":\"USA\",\"nba:1630792\":\"USA\",\"nba:1630811\":\"USA\",\"nba:1630828\":\"GRC\",\"nba:1630846\":\"FRA\",\"nba:1630929\":\"EST\",\"nba:1631\":\"USA\",\"nba:1631093\":\"USA\",\"nba:1631094\":\"USA\",\"nba:1631095\":\"USA\",\"nba:1631096\":\"USA\",\"nba:1631097\":\"CAN\",\"nba:1631099\":\"USA\",\"nba:1631101\":\"CAN\",\"nba:1631102\":\"USA\",\"nba:1631103\":\"USA\",\"nba:1631104\":\"USA\",\"nba:1631105\":\"USA\",\"nba:1631106\":\"USA\",\"nba:1631107\":\"SRB\",\"nba:1631108\":\"USA\",\"nba:1631109\":\"USA\",\"nba:1631110\":\"USA\",\"nba:1631111\":\"USA\",\"nba:1631114\":\"USA\",\"nba:1631115\":\"USA\",\"nba:1631116\":\"USA\",\"nba:1631117\":\"USA\",\"nba:1631119\":\"USA\",\"nba:1631120\":\"USA\",\"nba:1631121\":\"USA\",\"nba:1631123\":\"USA\",\"nba:1631124\":\"USA\",\"nba:1631126\":\"USA\",\"nba:1631127\":\"USA\",\"nba:1631128\":\"USA\",\"nba:1631131\":\"COD\",\"nba:1631132\":\"CMR\",\"nba:1631133\":\"USA\",\"nba:1631157\":\"USA\",\"nba:1631159\":\"CAN\",\"nba:1631165\":\"USA\",\"nba:1631166\":\"USA\",\"nba:1631167\":\"USA\",\"nba:1631169\":\"USA\",\"nba:1631170\":\"USA\",\"nba:1631172\":\"FRA\",\"nba:1631173\":\"USA\",\"nba:1631197\":\"USA\",\"nba:1631199\":\"USA\",\"nba:1631200\":\"USA\",\"nba:1631204\":\"USA\",\"nba:1631205\":\"USA\",\"nba:1631207\":\"USA\",\"nba:1631209\":\"USA\",\"nba:1631210\":\"USA\",\"nba:1631211\":\"USA\",\"nba:1631212\":\"USA\",\"nba:1631213\":\"USA\",\"nba:1631215\":\"SEN\",\"nba:1631216\":\"CAN\",\"nba:1631217\":\"FRA\",\"nba:1631218\":\"USA\",\"nba:1631219\":\"USA\",\"nba:1631221\":\"USA\",\"nba:1631222\":\"USA\",\"nba:1631223\":\"USA\",\"nba:1631230\":\"USA\",\"nba:1631232\":\"USA\",\"nba:1631241\":\"USA\",\"nba:1631243\":\"SEN\",\"nba:1631245\":\"USA\",\"nba:1631246\":\"USA\",\"nba:1631247\":\"AUS\",\"nba:1631248\":\"USA\",\"nba:1631250\":\"USA\",\"nba:1631255\":\"BIH\",\"nba:1631257\":\"USA\",\"nba:1631260\":\"USA\",\"nba:1631262\":\"USA\",\"nba:1631288\":\"USA\",\"nba:1631301\":\"USA\",\"nba:1631303\":\"USA\",\"nba:1631306\":\"USA\",\"nba:1631311\":\"USA\",\"nba:1631321\":\"FRA\",\"nba:1631323\":\"ITA\",\"nba:1631338\":\"USA\",\"nba:1631342\":\"USA\",\"nba:1631351\":\"USA\",\"nba:1631376\":\"UKR\",\"nba:1631386\":\"USA\",\"nba:1631451\":\"USA\",\"nba:1631457\":\"USA\",\"nba:1631466\":\"USA\",\"nba:164\":\"USA\",\"nba:1641705\":\"FRA\",\"nba:1641706\":\"USA\",\"nba:1641707\":\"USA\",\"nba:1641708\":\"USA\",\"nba:1641709\":\"USA\",\"nba:1641710\":\"USA\",\"nba:1641711\":\"USA\",\"nba:1641712\":\"FRA\",\"nba:1641713\":\"USA\",\"nba:1641715\":\"USA\",\"nba:1641716\":\"USA\",\"nba:1641717\":\"USA\",\"nba:1641718\":\"USA\",\"nba:1641721\":\"USA\",\"nba:1641722\":\"USA\",\"nba:1641723\":\"USA\",\"nba:1641724\":\"USA\",\"nba:1641725\":\"USA\",\"nba:1641726\":\"USA\",\"nba:1641727\":\"USA\",\"nba:1641729\":\"USA\",\"nba:1641730\":\"USA\",\"nba:1641731\":\"FRA\",\"nba:1641732\":\"USA\",\"nba:1641733\":\"USA\",\"nba:1641734\":\"USA\",\"nba:1641735\":\"USA\",\"nba:1641737\":\"NGA\",\"nba:1641738\":\"USA\",\"nba:1641739\":\"BEL\",\"nba:1641740\":\"USA\",\"nba:1641741\":\"USA\",\"nba:1641744\":\"CAN\",\"nba:1641745\":\"USA\",\"nba:1641747\":\"USA\",\"nba:1641748\":\"USA\",\"nba:1641749\":\"USA\",\"nba:1641750\":\"USA\",\"nba:1641751\":\"USA\",\"nba:1641752\":\"SWE\",\"nba:1641755\":\"USA\",\"nba:1641757\":\"USA\",\"nba:1641759\":\"USA\",\"nba:1641761\":\"USA\",\"nba:1641763\":\"USA\",\"nba:1641764\":\"USA\",\"nba:1641765\":\"CAN\",\"nba:1641766\":\"MLI\",\"nba:1641767\":\"USA\",\"nba:1641771\":\"USA\",\"nba:1641772\":\"USA\",\"nba:1641774\":\"SRB\",\"nba:1641775\":\"USA\",\"nba:1641780\":\"USA\",\"nba:1641783\":\"DEU\",\"nba:1641787\":\"GBR\",\"nba:1641788\":\"USA\",\"nba:1641790\":\"USA\",\"nba:1641793\":\"VGB\",\"nba:1641794\":\"USA\",\"nba:1641796\":\"SWE\",\"nba:1641798\":\"USA\",\"nba:1641800\":\"USA\",\"nba:1641806\":\"USA\",\"nba:1641807\":\"NIC\",\"nba:1641810\":\"USA\",\"nba:1641813\":\"USA\",\"nba:1641815\":\"USA\",\"nba:1641816\":\"USA\",\"nba:1641817\":\"USA\",\"nba:1641824\":\"USA\",\"nba:1641842\":\"USA\",\"nba:1641844\":\"BIH\",\"nba:1641847\":\"USA\",\"nba:1641851\":\"USA\",\"nba:1641854\":\"USA\",\"nba:1641857\":\"USA\",\"nba:1641868\":\"USA\",\"nba:1641869\":\"USA\",\"nba:1641877\":\"GHA\",\"nba:1641890\":\"USA\",\"nba:1641926\":\"USA\",\"nba:1641931\":\"TUR\",\"nba:1641936\":\"USA\",\"nba:1641970\":\"BRA\",\"nba:1641989\":\"USA\",\"nba:1641998\":\"USA\",\"nba:1642013\":\"USA\",\"nba:1642024\":\"USA\",\"nba:1642050\":\"CAN\",\"nba:1642066\":\"USA\",\"nba:1642258\":\"FRA\",\"nba:1642259\":\"FRA\",\"nba:1642260\":\"SRB\",\"nba:1642261\":\"USA\",\"nba:1642262\":\"USA\",\"nba:1642263\":\"USA\",\"nba:1642264\":\"USA\",\"nba:1642265\":\"USA\",\"nba:1642266\":\"USA\",\"nba:1642267\":\"USA\",\"nba:1642268\":\"USA\",\"nba:1642269\":\"USA\",\"nba:1642270\":\"USA\",\"nba:1642271\":\"USA\",\"nba:1642272\":\"USA\",\"nba:1642273\":\"CHE\",\"nba:1642274\":\"CMR\",\"nba:1642275\":\"FRA\",\"nba:1642276\":\"USA\",\"nba:1642277\":\"AUS\",\"nba:1642278\":\"USA\",\"nba:1642279\":\"CMR\",\"nba:1642280\":\"USA\",\"nba:1642281\":\"USA\",\"nba:1642282\":\"USA\",\"nba:1642284\":\"USA\",\"nba:1642285\":\"USA\",\"nba:1642345\":\"USA\",\"nba:1642346\":\"USA\",\"nba:1642347\":\"USA\",\"nba:1642348\":\"USA\",\"nba:1642349\":\"BEL\",\"nba:1642350\":\"USA\",\"nba:1642352\":\"USA\",\"nba:1642353\":\"USA\",\"nba:1642354\":\"USA\",\"nba:1642355\":\"USA\",\"nba:1642357\":\"DOM\",\"nba:1642358\":\"USA\",\"nba:1642359\":\"FRA\",\"nba:1642362\":\"USA\",\"nba:1642363\":\"USA\",\"nba:1642364\":\"USA\",\"nba:1642366\":\"NLD\",\"nba:1642367\":\"USA\",\"nba:1642368\":\"MLI\",\"nba:1642369\":\"USA\",\"nba:1642377\":\"USA\",\"nba:1642378\":\"USA\",\"nba:1642382\":\"USA\",\"nba:1642383\":\"USA\",\"nba:1642384\":\"USA\",\"nba:1642385\":\"CHN\",\"nba:1642389\":\"USA\",\"nba:1642391\":\"NGA\",\"nba:1642392\":\"USA\",\"nba:1642394\":\"ESP\",\"nba:1642396\":\"USA\",\"nba:1642399\":\"NLD\",\"nba:1642400\":\"NLD\",\"nba:1642402\":\"USA\",\"nba:1642403\":\"USA\",\"nba:1642404\":\"USA\",\"nba:1642419\":\"USA\",\"nba:1642434\":\"USA\",\"nba:1642439\":\"USA\",\"nba:1642443\":\"USA\",\"nba:1642449\":\"USA\",\"nba:1642450\":\"USA\",\"nba:1642461\":\"USA\",\"nba:1642468\":\"USA\",\"nba:1642481\":\"USA\",\"nba:1642484\":\"USA\",\"nba:1642490\":\"USA\",\"nba:1642502\":\"NLD\",\"nba:1642504\":\"USA\",\"nba:1642505\":\"AUS\",\"nba:1642530\":\"JPN\",\"nba:1642843\":\"USA\",\"nba:1642844\":\"USA\",\"nba:1642845\":\"USA\",\"nba:1642846\":\"USA\",\"nba:1642847\":\"USA\",\"nba:1642848\":\"USA\",\"nba:1642849\":\"FRA\",\"nba:1642850\":\"USA\",\"nba:1642851\":\"USA\",\"nba:1642852\":\"USA\",\"nba:1642853\":\"USA\",\"nba:1642854\":\"USA\",\"nba:1642855\":\"FRA\",\"nba:1642856\":\"RUS\",\"nba:1642857\":\"LTU\",\"nba:1642859\":\"USA\",\"nba:1642860\":\"CAN\",\"nba:1642862\":\"USA\",\"nba:1642863\":\"SSD\",\"nba:1642864\":\"ESP\",\"nba:1642865\":\"USA\",\"nba:1642866\":\"FRA\",\"nba:1642867\":\"USA\",\"nba:1642868\":\"USA\",\"nba:1642869\":\"FRA\",\"nba:1642870\":\"USA\",\"nba:1642873\":\"GBR\",\"nba:1642874\":\"USA\",\"nba:1642875\":\"FRA\",\"nba:1642876\":\"USA\",\"nba:1642877\":\"USA\",\"nba:1642878\":\"AUS\",\"nba:1642879\":\"ISR\",\"nba:1642880\":\"USA\",\"nba:1642881\":\"SRB\",\"nba:1642882\":\"USA\",\"nba:1642883\":\"USA\",\"nba:1642884\":\"RUS\",\"nba:1642885\":\"FRA\",\"nba:1642886\":\"USA\",\"nba:1642889\":\"USA\",\"nba:1642892\":\"USA\",\"nba:1642893\":\"AUS\",\"nba:1642905\":\"CHN\",\"nba:1642907\":\"USA\",\"nba:1642910\":\"USA\",\"nba:1642911\":\"AUS\",\"nba:1642912\":\"USA\",\"nba:1642914\":\"USA\",\"nba:1642917\":\"UKR\",\"nba:1642918\":\"USA\",\"nba:1642920\":\"USA\",\"nba:1642923\":\"USA\",\"nba:1642926\":\"USA\",\"nba:1642927\":\"USA\",\"nba:1642928\":\"USA\",\"nba:1642933\":\"USA\",\"nba:1642935\":\"USA\",\"nba:1642938\":\"USA\",\"nba:1642939\":\"USA\",\"nba:1642942\":\"USA\",\"nba:1642948\":\"CAN\",\"nba:1642949\":\"CHE\",\"nba:1642950\":\"AUS\",\"nba:1642951\":\"USA\",\"nba:1642954\":\"USA\",\"nba:1642955\":\"USA\",\"nba:1642959\":\"USA\",\"nba:1642962\":\"USA\",\"nba:1642964\":\"USA\",\"nba:1642967\":\"USA\",\"nba:1643007\":\"USA\",\"nba:1643016\":\"USA\",\"nba:1643018\":\"USA\",\"nba:1643024\":\"USA\",\"nba:1643047\":\"USA\",\"nba:1643052\":\"USA\",\"nba:1643060\":\"USA\",\"nba:1643070\":\"USA\",\"nba:1643093\":\"TGO\",\"nba:1643133\":\"USA\",\"nba:1643148\":\"USA\",\"nba:1643158\":\"DOM\",\"nba:1643257\":\"USA\",\"nba:1643394\":\"USA\",\"nba:1643407\":\"USA\",\"nba:1643408\":\"USA\",\"nba:1643409\":\"USA\",\"nba:1643410\":\"USA\",\"nba:1643411\":\"USA\",\"nba:1643412\":\"USA\",\"nba:1643413\":\"USA\",\"nba:1643414\":\"USA\",\"nba:1643415\":\"USA\",\"nba:1643416\":\"USA\",\"nba:1643417\":\"USA\",\"nba:1643418\":\"USA\",\"nba:1643419\":\"DEU\",\"nba:1643509\":\"USA\",\"nba:1643510\":\"MEX\",\"nba:1643512\":\"USA\",\"nba:1643515\":\"USA\",\"nba:1643516\":\"USA\",\"nba:1643517\":\"USA\",\"nba:1643519\":\"USA\",\"nba:1643520\":\"USA\",\"nba:1643530\":\"ESP\",\"nba:1643536\":\"USA\",\"nba:1643538\":\"USA\",\"nba:1643539\":\"EST\",\"nba:1643542\":\"USA\",\"nba:1643544\":\"USA\",\"nba:1643547\":\"ESP\",\"nba:1643548\":\"USA\",\"nba:1643551\":\"USA\",\"nba:1643552\":\"USA\",\"nba:1643553\":\"USA\",\"nba:1643555\":\"USA\",\"nba:1643558\":\"USA\",\"nba:1643564\":\"USA\",\"nba:1643567\":\"USA\",\"nba:1643568\":\"USA\",\"nba:1643570\":\"USA\",\"nba:1643572\":\"USA\",\"nba:1643573\":\"USA\",\"nba:1643575\":\"USA\",\"nba:1643576\":\"USA\",\"nba:1643588\":\"GBR\",\"nba:1643590\":\"NGA\",\"nba:1643591\":\"USA\",\"nba:1643592\":\"USA\",\"nba:1643593\":\"USA\",\"nba:1643595\":\"USA\",\"nba:1643614\":\"USA\",\"nba:1643620\":\"USA\",\"nba:1643621\":\"USA\",\"nba:1643624\":\"USA\",\"nba:1643627\":\"MLI\",\"nba:1643633\":\"USA\",\"nba:1643634\":\"USA\",\"nba:1643637\":\"USA\",\"nba:1643640\":\"USA\",\"nba:1643655\":\"USA\",\"nba:1643709\":\"USA\",\"nba:1643710\":\"USA\",\"nba:1643717\":\"USA\",\"nba:1643724\":\"USA\",\"nba:1643727\":\"USA\",\"nba:1643732\":\"USA\",\"nba:1643738\":\"USA\",\"nba:1643740\":\"USA\",\"nba:1643744\":\"USA\",\"nba:1643754\":\"DEU\",\"nba:1643758\":\"USA\",\"nba:1643761\":\"USA\",\"nba:1643778\":\"USA\",\"nba:1643792\":\"NLD\",\"nba:1643813\":\"USA\",\"nba:165\":\"USA\",\"nba:166\":\"USA\",\"nba:1667\":\"USA\",\"nba:1680\":\"USA\",\"nba:1683\":\"USA\",\"nba:17\":\"USA\",\"nba:170\":\"USA\",\"nba:1709\":\"NGA\",\"nba:1710\":\"USA\",\"nba:1711\":\"USA\",\"nba:1712\":\"USA\",\"nba:1713\":\"USA\",\"nba:1715\":\"USA\",\"nba:1716\":\"USA\",\"nba:1717\":\"DEU\",\"nba:1718\":\"USA\",\"nba:1719\":\"USA\",\"nba:1720\":\"USA\",\"nba:1724\":\"USA\",\"nba:1725\":\"SVN\",\"nba:1727\":\"USA\",\"nba:1728\":\"USA\",\"nba:173\":\"USA\",\"nba:1731\":\"USA\",\"nba:1732\":\"DOM\",\"nba:1733\":\"USA\",\"nba:1735\":\"GEO\",\"nba:1737\":\"USA\",\"nba:1738\":\"USA\",\"nba:174\":\"USA\",\"nba:1740\":\"USA\",\"nba:1742\":\"USA\",\"nba:1743\":\"HRV\",\"nba:1747\":\"USA\",\"nba:1749\":\"USA\",\"nba:175\":\"USA\",\"nba:1751\":\"USA\",\"nba:176\":\"USA\",\"nba:1761\":\"USA\",\"nba:1762\":\"USA\",\"nba:1763\":\"USA\",\"nba:1766\":\"USA\",\"nba:177\":\"USA\",\"nba:179\":\"USA\",\"nba:180\":\"USA\",\"nba:1800\":\"USA\",\"nba:1802\":\"USA\",\"nba:181\":\"USA\",\"nba:1847\":\"USA\",\"nba:185\":\"USA\",\"nba:1853\":\"USA\",\"nba:1863\":\"USA\",\"nba:187\":\"USA\",\"nba:1882\":\"USA\",\"nba:1883\":\"USA\",\"nba:1884\":\"USA\",\"nba:1885\":\"USA\",\"nba:1886\":\"USA\",\"nba:1887\":\"USA\",\"nba:1888\":\"USA\",\"nba:1889\":\"USA\",\"nba:1890\":\"USA\",\"nba:1891\":\"USA\",\"nba:1894\":\"USA\",\"nba:1897\":\"USA\",\"nba:1899\":\"USA\",\"nba:1901\":\"USA\",\"nba:1902\":\"USA\",\"nba:1904\":\"USA\",\"nba:1905\":\"RUS\",\"nba:1908\":\"USA\",\"nba:1909\":\"USA\",\"nba:1913\":\"USA\",\"nba:1915\":\"USA\",\"nba:1916\":\"USA\",\"nba:1917\":\"CHN\",\"nba:1919\":\"USA\",\"nba:192\":\"USA\",\"nba:1921\":\"HRV\",\"nba:1922\":\"NLD\",\"nba:1924\":\"USA\",\"nba:1928\":\"CAN\",\"nba:193\":\"USA\",\"nba:1934\":\"USA\",\"nba:1938\":\"ARG\",\"nba:194\":\"USA\",\"nba:1944\":\"USA\",\"nba:1952\":\"USA\",\"nba:1956\":\"USA\",\"nba:1960\":\"USA\",\"nba:197\":\"USA\",\"nba:198\":\"USA\",\"nba:199\":\"USA\",\"nba:2\":\"USA\",\"nba:200081\":\"USA\",\"nba:200745\":\"ITA\",\"nba:200746\":\"USA\",\"nba:200747\":\"USA\",\"nba:200749\":\"USA\",\"nba:200750\":\"USA\",\"nba:200752\":\"USA\",\"nba:200753\":\"USA\",\"nba:200755\":\"USA\",\"nba:200757\":\"CHE\",\"nba:200758\":\"USA\",\"nba:200760\":\"USA\",\"nba:200761\":\"USA\",\"nba:200764\":\"USA\",\"nba:200765\":\"USA\",\"nba:200768\":\"USA\",\"nba:200769\":\"USA\",\"nba:200772\":\"USA\",\"nba:200779\":\"USA\",\"nba:200780\":\"USA\",\"nba:200783\":\"USA\",\"nba:200784\":\"USA\",\"nba:200789\":\"USA\",\"nba:200794\":\"USA\",\"nba:200796\":\"USA\",\"nba:200797\":\"USA\",\"nba:200811\":\"USA\",\"nba:200817\":\"USA\",\"nba:200821\":\"FRA\",\"nba:200826\":\"USA\",\"nba:200839\":\"USA\",\"nba:201\":\"USA\",\"nba:201141\":\"USA\",\"nba:201142\":\"USA\",\"nba:201143\":\"DOM\",\"nba:201144\":\"USA\",\"nba:201145\":\"USA\",\"nba:201146\":\"CHN\",\"nba:201147\":\"USA\",\"nba:201149\":\"USA\",\"nba:201153\":\"USA\",\"nba:201154\":\"USA\",\"nba:201161\":\"USA\",\"nba:201162\":\"USA\",\"nba:201164\":\"ESP\",\"nba:201166\":\"USA\",\"nba:201168\":\"BRA\",\"nba:201169\":\"USA\",\"nba:201171\":\"USA\",\"nba:201172\":\"USA\",\"nba:201175\":\"USA\",\"nba:201178\":\"UKR\",\"nba:201180\":\"CHN\",\"nba:201187\":\"USA\",\"nba:201188\":\"ESP\",\"nba:201202\":\"CAN\",\"nba:201228\":\"USA\",\"nba:201238\":\"USA\",\"nba:201565\":\"USA\",\"nba:201566\":\"USA\",\"nba:201567\":\"USA\",\"nba:201569\":\"USA\",\"nba:201570\":\"USA\",\"nba:201572\":\"USA\",\"nba:201575\":\"USA\",\"nba:201578\":\"USA\",\"nba:201579\":\"USA\",\"nba:201580\":\"USA\",\"nba:201583\":\"USA\",\"nba:201586\":\"ESP\",\"nba:201587\":\"FRA\",\"nba:201588\":\"USA\",\"nba:201589\":\"USA\",\"nba:201590\":\"USA\",\"nba:201591\":\"USA\",\"nba:201596\":\"USA\",\"nba:201599\":\"USA\",\"nba:201600\":\"TUR\",\"nba:201604\":\"USA\",\"nba:201616\":\"USA\",\"nba:201619\":\"RUS\",\"nba:201628\":\"USA\",\"nba:201632\":\"IRN\",\"nba:201814\":\"USA\",\"nba:201933\":\"USA\",\"nba:201935\":\"USA\",\"nba:201939\":\"USA\",\"nba:201942\":\"USA\",\"nba:201948\":\"USA\",\"nba:201949\":\"USA\",\"nba:201950\":\"USA\",\"nba:201954\":\"USA\",\"nba:201957\":\"USA\",\"nba:201959\":\"USA\",\"nba:201963\":\"COD\",\"nba:201965\":\"USA\",\"nba:201966\":\"USA\",\"nba:201967\":\"USA\",\"nba:201969\":\"USA\",\"nba:201972\":\"USA\",\"nba:201975\":\"USA\",\"nba:201980\":\"USA\",\"nba:201985\":\"USA\",\"nba:201988\":\"AUS\",\"nba:201991\":\"USA\",\"nba:202\":\"USA\",\"nba:202066\":\"USA\",\"nba:202322\":\"USA\",\"nba:202323\":\"USA\",\"nba:202326\":\"USA\",\"nba:202330\":\"USA\",\"nba:202331\":\"USA\",\"nba:202332\":\"USA\",\"nba:202333\":\"USA\",\"nba:202334\":\"USA\",\"nba:202336\":\"USA\",\"nba:202342\":\"USA\",\"nba:202346\":\"USA\",\"nba:202347\":\"USA\",\"nba:202351\":\"USA\",\"nba:202355\":\"USA\",\"nba:202356\":\"USA\",\"nba:202360\":\"USA\",\"nba:202361\":\"USA\",\"nba:202366\":\"JAM\",\"nba:202371\":\"USA\",\"nba:202377\":\"FRA\",\"nba:202378\":\"USA\",\"nba:202380\":\"SEN\",\"nba:202382\":\"USA\",\"nba:202386\":\"USA\",\"nba:202388\":\"USA\",\"nba:202389\":\"RUS\",\"nba:202391\":\"USA\",\"nba:202395\":\"USA\",\"nba:202396\":\"JAM\",\"nba:202399\":\"USA\",\"nba:202681\":\"USA\",\"nba:202684\":\"USA\",\"nba:202685\":\"LTU\",\"nba:202687\":\"COD\",\"nba:202689\":\"USA\",\"nba:202691\":\"USA\",\"nba:202695\":\"USA\",\"nba:202696\":\"MNE\",\"nba:202697\":\"USA\",\"nba:202699\":\"USA\",\"nba:202704\":\"USA\",\"nba:202709\":\"CAN\",\"nba:202710\":\"USA\",\"nba:202720\":\"USA\",\"nba:202726\":\"USA\",\"nba:202730\":\"USA\",\"nba:202918\":\"USA\",\"nba:203\":\"USA\",\"nba:2030\":\"USA\",\"nba:203076\":\"USA\",\"nba:203078\":\"USA\",\"nba:203081\":\"USA\",\"nba:203083\":\"USA\",\"nba:203084\":\"USA\",\"nba:203100\":\"USA\",\"nba:203105\":\"NGA\",\"nba:203110\":\"USA\",\"nba:203114\":\"USA\",\"nba:203142\":\"USA\",\"nba:203186\":\"USA\",\"nba:2033\":\"USA\",\"nba:203382\":\"AUS\",\"nba:2034\":\"USA\",\"nba:203468\":\"USA\",\"nba:203471\":\"DEU\",\"nba:203482\":\"CAN\",\"nba:203484\":\"USA\",\"nba:203486\":\"USA\",\"nba:203490\":\"USA\",\"nba:203493\":\"USA\",\"nba:203497\":\"FRA\",\"nba:2035\":\"USA\",\"nba:203500\":\"NZL\",\"nba:203501\":\"USA\",\"nba:203507\":\"GRC\",\"nba:203521\":\"AUS\",\"nba:203524\":\"USA\",\"nba:203552\":\"USA\",\"nba:2036\":\"USA\",\"nba:203648\":\"GRC\",\"nba:2037\":\"USA\",\"nba:2038\":\"USA\",\"nba:203895\":\"USA\",\"nba:203897\":\"USA\",\"nba:2039\":\"USA\",\"nba:203901\":\"USA\",\"nba:203903\":\"USA\",\"nba:203914\":\"USA\",\"nba:203924\":\"USA\",\"nba:203926\":\"USA\",\"nba:203932\":\"USA\",\"nba:203935\":\"USA\",\"nba:203937\":\"CHN\",\"nba:203939\":\"CAN\",\"nba:203944\":\"USA\",\"nba:203949\":\"USA\",\"nba:203952\":\"CAN\",\"nba:203954\":\"USA\",\"nba:203957\":\"AUS\",\"nba:203961\":\"USA\",\"nba:203967\":\"HRV\",\"nba:203991\":\"CHE\",\"nba:203992\":\"SRB\",\"nba:203994\":\"BIH\",\"nba:203995\":\"SRB\",\"nba:203999\":\"SRB\",\"nba:204\":\"USA\",\"nba:2040\":\"FRA\",\"nba:204001\":\"LVA\",\"nba:204060\":\"AUS\",\"nba:2041\":\"USA\",\"nba:2042\":\"USA\",\"nba:2043\":\"USA\",\"nba:204456\":\"USA\",\"nba:2045\":\"TUR\",\"nba:2047\":\"USA\",\"nba:2049\":\"USA\",\"nba:2050\":\"USA\",\"nba:2051\":\"USA\",\"nba:2052\":\"USA\",\"nba:2053\":\"HRV\",\"nba:2054\":\"GRC\",\"nba:2055\":\"SEN\",\"nba:2056\":\"SVN\",\"nba:2058\":\"USA\",\"nba:2059\":\"MEX\",\"nba:2063\":\"USA\",\"nba:2067\":\"USA\",\"nba:2068\":\"USA\",\"nba:2071\":\"NGA\",\"nba:2072\":\"USA\",\"nba:2073\":\"USA\",\"nba:208\":\"USA\",\"nba:209\":\"USA\",\"nba:2098\":\"UKR\",\"nba:21\":\"USA\",\"nba:210\":\"USA\",\"nba:2106\":\"ARG\",\"nba:2124\":\"USA\",\"nba:213\":\"USA\",\"nba:2130\":\"USA\",\"nba:2137\":\"USA\",\"nba:2143\":\"ARG\",\"nba:216\":\"USA\",\"nba:219\":\"USA\",\"nba:2198\":\"USA\",\"nba:2199\":\"USA\",\"nba:22\":\"NLD\",\"nba:2200\":\"ESP\",\"nba:2201\":\"USA\",\"nba:2202\":\"USA\",\"nba:2203\":\"USA\",\"nba:2205\":\"SEN\",\"nba:2206\":\"USA\",\"nba:2207\":\"USA\",\"nba:2209\":\"USA\",\"nba:221\":\"USA\",\"nba:2210\":\"USA\",\"nba:2211\":\"USA\",\"nba:2212\":\"USA\",\"nba:2214\":\"USA\",\"nba:2215\":\"USA\",\"nba:2216\":\"USA\",\"nba:2217\":\"USA\",\"nba:2218\":\"USA\",\"nba:2219\":\"USA\",\"nba:2220\":\"USA\",\"nba:2222\":\"USA\",\"nba:2225\":\"USA\",\"nba:2229\":\"USA\",\"nba:2230\":\"USA\",\"nba:2239\":\"USA\",\"nba:224\":\"USA\",\"nba:2240\":\"USA\",\"nba:2242\":\"USA\",\"nba:2243\":\"USA\",\"nba:2244\":\"USA\",\"nba:2246\":\"TUR\",\"nba:2250\":\"USA\",\"nba:2254\":\"USA\",\"nba:2257\":\"CMR\",\"nba:2260\":\"USA\",\"nba:2261\":\"USA\",\"nba:228\":\"USA\",\"nba:229\":\"USA\",\"nba:2294\":\"USA\",\"nba:23\":\"USA\",\"nba:2352\":\"USA\",\"nba:2365\":\"USA\",\"nba:2366\":\"USA\",\"nba:2370\":\"CHN\",\"nba:238\":\"USA\",\"nba:239\":\"USA\",\"nba:2397\":\"CHN\",\"nba:2400\":\"USA\",\"nba:2403\":\"BRA\",\"nba:2404\":\"USA\",\"nba:2405\":\"USA\",\"nba:2406\":\"USA\",\"nba:2407\":\"USA\",\"nba:2408\":\"USA\",\"nba:2410\":\"USA\",\"nba:2411\":\"SVN\",\"nba:2412\":\"CZE\",\"nba:2415\":\"USA\",\"nba:2416\":\"USA\",\"nba:2417\":\"USA\",\"nba:2418\":\"USA\",\"nba:2419\":\"USA\",\"nba:2423\":\"USA\",\"nba:2424\":\"USA\",\"nba:2427\":\"USA\",\"nba:2428\":\"USA\",\"nba:2429\":\"NLD\",\"nba:243\":\"USA\",\"nba:2430\":\"USA\",\"nba:2431\":\"AUS\",\"nba:2436\":\"USA\",\"nba:244\":\"USA\",\"nba:2440\":\"USA\",\"nba:2441\":\"USA\",\"nba:2442\":\"USA\",\"nba:2443\":\"LTU\",\"nba:2446\":\"USA\",\"nba:2447\":\"USA\",\"nba:2449\":\"ARG\",\"nba:2452\":\"USA\",\"nba:2453\":\"SRB\",\"nba:2457\":\"USA\",\"nba:246\":\"USA\",\"nba:2469\":\"USA\",\"nba:247\":\"USA\",\"nba:2471\":\"USA\",\"nba:248\":\"USA\",\"nba:2484\":\"USA\",\"nba:2492\":\"USA\",\"nba:2501\":\"USA\",\"nba:251\":\"USA\",\"nba:252\":\"USA\",\"nba:2541\":\"FRA\",\"nba:2544\":\"USA\",\"nba:2545\":\"SRB\",\"nba:2546\":\"USA\",\"nba:2547\":\"USA\",\"nba:2548\":\"USA\",\"nba:2549\":\"USA\",\"nba:255\":\"USA\",\"nba:2553\":\"USA\",\"nba:2554\":\"FRA\",\"nba:2555\":\"USA\",\"nba:2556\":\"USA\",\"nba:2560\":\"SRB\",\"nba:2561\":\"USA\",\"nba:2562\":\"MNE\",\"nba:2563\":\"USA\",\"nba:2564\":\"FRA\",\"nba:2567\":\"USA\",\"nba:2568\":\"ARG\",\"nba:2569\":\"NGA\",\"nba:2570\":\"USA\",\"nba:2571\":\"BRA\",\"nba:2572\":\"USA\",\"nba:2573\":\"POL\",\"nba:2574\":\"USA\",\"nba:2575\":\"USA\",\"nba:258\":\"USA\",\"nba:2585\":\"GEO\",\"nba:2586\":\"USA\",\"nba:2588\":\"USA\",\"nba:2590\":\"USA\",\"nba:2592\":\"USA\",\"nba:2594\":\"USA\",\"nba:26\":\"AUS\",\"nba:2617\":\"USA\",\"nba:2624\":\"USA\",\"nba:265\":\"USA\",\"nba:2669\":\"USA\",\"nba:2679\":\"USA\",\"nba:2694\":\"USA\",\"nba:270\":\"USA\",\"nba:271\":\"USA\",\"nba:2730\":\"USA\",\"nba:2733\":\"USA\",\"nba:2736\":\"GBR\",\"nba:2738\":\"USA\",\"nba:2744\":\"USA\",\"nba:2746\":\"USA\",\"nba:2747\":\"USA\",\"nba:2748\":\"USA\",\"nba:2749\":\"USA\",\"nba:275\":\"USA\",\"nba:2750\":\"RUS\",\"nba:2754\":\"USA\",\"nba:2755\":\"USA\",\"nba:2757\":\"SVN\",\"nba:2760\":\"BRA\",\"nba:2766\":\"USA\",\"nba:2767\":\"USA\",\"nba:278\":\"USA\",\"nba:2788\":\"BEL\",\"nba:279\":\"USA\",\"nba:28\":\"USA\",\"nba:281\":\"USA\",\"nba:283\":\"USA\",\"nba:2853\":\"USA\",\"nba:287\":\"USA\",\"nba:288\":\"USA\",\"nba:289\":\"USA\",\"nba:291\":\"USA\",\"nba:292\":\"USA\",\"nba:293\":\"USA\",\"nba:296\":\"CAN\",\"nba:297\":\"USA\",\"nba:299\":\"USA\",\"nba:30\":\"USA\",\"nba:302\":\"USA\",\"nba:304\":\"USA\",\"nba:305\":\"USA\",\"nba:317\":\"USA\",\"nba:323\":\"USA\",\"nba:324\":\"USA\",\"nba:328\":\"USA\",\"nba:330\":\"USA\",\"nba:333\":\"USA\",\"nba:335\":\"USA\",\"nba:339\":\"USA\",\"nba:341\":\"USA\",\"nba:342\":\"USA\",\"nba:345\":\"USA\",\"nba:35\":\"USA\",\"nba:351\":\"USA\",\"nba:353\":\"USA\",\"nba:355\":\"USA\",\"nba:356\":\"USA\",\"nba:358\":\"USA\",\"nba:359\":\"USA\",\"nba:36\":\"LTU\",\"nba:361\":\"USA\",\"nba:363\":\"USA\",\"nba:369\":\"USA\",\"nba:371\":\"USA\",\"nba:375\":\"USA\",\"nba:376\":\"USA\",\"nba:378\":\"USA\",\"nba:380\":\"USA\",\"nba:383\":\"USA\",\"nba:386\":\"USA\",\"nba:389\":\"USA\",\"nba:397\":\"USA\",\"nba:399\":\"USA\",\"nba:400\":\"USA\",\"nba:402\":\"USA\",\"nba:404\":\"USA\",\"nba:406\":\"USA\",\"nba:41\":\"USA\",\"nba:416\":\"USA\",\"nba:417\":\"USA\",\"nba:418\":\"USA\",\"nba:42\":\"USA\",\"nba:420\":\"USA\",\"nba:422\":\"USA\",\"nba:431\":\"USA\",\"nba:432\":\"USA\",\"nba:433\":\"USA\",\"nba:436\":\"USA\",\"nba:442\":\"USA\",\"nba:445\":\"USA\",\"nba:448\":\"USA\",\"nba:452\":\"USA\",\"nba:456\":\"USA\",\"nba:458\":\"USA\",\"nba:461\":\"USA\",\"nba:467\":\"USA\",\"nba:468\":\"USA\",\"nba:469\":\"USA\",\"nba:47\":\"USA\",\"nba:470\":\"USA\",\"nba:475\":\"USA\",\"nba:49\":\"ROU\",\"nba:51\":\"USA\",\"nba:52\":\"USA\",\"nba:53\":\"USA\",\"nba:54\":\"USA\",\"nba:55\":\"USA\",\"nba:56\":\"USA\",\"nba:57\":\"USA\",\"nba:600001\":\"USA\",\"nba:600003\":\"USA\",\"nba:600005\":\"USA\",\"nba:600006\":\"USA\",\"nba:600012\":\"USA\",\"nba:600013\":\"USA\",\"nba:600014\":\"USA\",\"nba:600015\":\"USA\",\"nba:61\":\"VEN\",\"nba:64\":\"USA\",\"nba:67\":\"USA\",\"nba:672\":\"USA\",\"nba:679\":\"USA\",\"nba:680\":\"USA\",\"nba:685\":\"USA\",\"nba:686\":\"USA\",\"nba:688\":\"USA\",\"nba:690\":\"USA\",\"nba:692\":\"USA\",\"nba:693\":\"USA\",\"nba:696\":\"USA\",\"nba:697\":\"USA\",\"nba:698\":\"USA\",\"nba:699\":\"USA\",\"nba:70\":\"USA\",\"nba:703\":\"USA\",\"nba:708\":\"USA\",\"nba:711\":\"USA\",\"nba:714\":\"USA\",\"nba:717\":\"LTU\",\"nba:718\":\"USA\",\"nba:72\":\"USA\",\"nba:722\":\"USA\",\"nba:726\":\"USA\",\"nba:727\":\"USA\",\"nba:73\":\"USA\",\"nba:731\":\"USA\",\"nba:735\":\"USA\",\"nba:738\":\"USA\",\"nba:739\":\"USA\",\"nba:753\":\"USA\",\"nba:754\":\"USA\",\"nba:757\":\"USA\",\"nba:76\":\"USA\",\"nba:760\":\"USA\",\"nba:76001\":\"USA\",\"nba:76003\":\"USA\",\"nba:76011\":\"USA\",\"nba:76016\":\"USA\",\"nba:76017\":\"USA\",\"nba:76027\":\"USA\",\"nba:76054\":\"USA\",\"nba:76056\":\"USA\",\"nba:76093\":\"USA\",\"nba:76097\":\"USA\",\"nba:761\":\"USA\",\"nba:76107\":\"USA\",\"nba:76127\":\"USA\",\"nba:76134\":\"USA\",\"nba:76138\":\"USA\",\"nba:76144\":\"USA\",\"nba:76152\":\"USA\",\"nba:76162\":\"USA\",\"nba:76166\":\"USA\",\"nba:76170\":\"USA\",\"nba:76176\":\"USA\",\"nba:762\":\"USA\",\"nba:76233\":\"USA\",\"nba:76247\":\"USA\",\"nba:76265\":\"USA\",\"nba:76272\":\"USA\",\"nba:76290\":\"USA\",\"nba:763\":\"USA\",\"nba:76317\":\"USA\",\"nba:76329\":\"USA\",\"nba:76348\":\"USA\",\"nba:76362\":\"USA\",\"nba:76365\":\"USA\",\"nba:76375\":\"USA\",\"nba:76385\":\"USA\",\"nba:76386\":\"USA\",\"nba:76392\":\"USA\",\"nba:764\":\"USA\",\"nba:76421\":\"USA\",\"nba:76441\":\"USA\",\"nba:76444\":\"USA\",\"nba:76453\":\"USA\",\"nba:76454\":\"USA\",\"nba:76462\":\"USA\",\"nba:76485\":\"USA\",\"nba:76487\":\"USA\",\"nba:76497\":\"USA\",\"nba:76499\":\"USA\",\"nba:765\":\"USA\",\"nba:76500\":\"USA\",\"nba:76502\":\"USA\",\"nba:76504\":\"USA\",\"nba:76516\":\"USA\",\"nba:76518\":\"USA\",\"nba:76526\":\"USA\",\"nba:76539\":\"USA\",\"nba:76545\":\"USA\",\"nba:76552\":\"USA\",\"nba:76583\":\"USA\",\"nba:76599\":\"USA\",\"nba:766\":\"USA\",\"nba:76616\":\"USA\",\"nba:76631\":\"USA\",\"nba:76668\":\"USA\",\"nba:76670\":\"USA\",\"nba:76673\":\"USA\",\"nba:76680\":\"USA\",\"nba:76681\":\"USA\",\"nba:76713\":\"USA\",\"nba:76715\":\"USA\",\"nba:76726\":\"USA\",\"nba:76750\":\"USA\",\"nba:76753\":\"USA\",\"nba:76804\":\"USA\",\"nba:76821\":\"USA\",\"nba:76826\":\"USA\",\"nba:76832\":\"USA\",\"nba:76876\":\"USA\",\"nba:76882\":\"USA\",\"nba:76887\":\"USA\",\"nba:76890\":\"USA\",\"nba:769\":\"USA\",\"nba:76902\":\"USA\",\"nba:76912\":\"USA\",\"nba:76970\":\"USA\",\"nba:76972\":\"USA\",\"nba:76979\":\"USA\",\"nba:76981\":\"USA\",\"nba:76983\":\"USA\",\"nba:76988\":\"USA\",\"nba:77012\":\"USA\",\"nba:77019\":\"USA\",\"nba:77034\":\"USA\",\"nba:77047\":\"USA\",\"nba:77054\":\"USA\",\"nba:77070\":\"USA\",\"nba:77074\":\"USA\",\"nba:77093\":\"USA\",\"nba:77097\":\"USA\",\"nba:77106\":\"USA\",\"nba:77129\":\"USA\",\"nba:77141\":\"USA\",\"nba:77142\":\"USA\",\"nba:77160\":\"USA\",\"nba:77167\":\"USA\",\"nba:77175\":\"USA\",\"nba:77193\":\"USA\",\"nba:77196\":\"USA\",\"nba:77246\":\"USA\",\"nba:77264\":\"USA\",\"nba:77326\":\"USA\",\"nba:77340\":\"USA\",\"nba:77376\":\"USA\",\"nba:77377\":\"USA\",\"nba:77380\":\"USA\",\"nba:77412\":\"USA\",\"nba:77418\":\"USA\",\"nba:77420\":\"USA\",\"nba:77438\":\"USA\",\"nba:77449\":\"USA\",\"nba:77459\":\"USA\",\"nba:77463\":\"USA\",\"nba:77484\":\"USA\",\"nba:77498\":\"USA\",\"nba:77532\":\"USA\",\"nba:77533\":\"USA\",\"nba:77554\":\"USA\",\"nba:77615\":\"USA\",\"nba:77618\":\"USA\",\"nba:77626\":\"USA\",\"nba:77633\":\"USA\",\"nba:77669\":\"USA\",\"nba:77685\":\"USA\",\"nba:77689\":\"USA\",\"nba:77721\":\"USA\",\"nba:77751\":\"USA\",\"nba:77819\":\"USA\",\"nba:77820\":\"USA\",\"nba:77844\":\"USA\",\"nba:77845\":\"HRV\",\"nba:77847\":\"USA\",\"nba:77879\":\"USA\",\"nba:779\":\"USA\",\"nba:77905\":\"USA\",\"nba:77929\":\"USA\",\"nba:77946\":\"USA\",\"nba:77973\":\"USA\",\"nba:77993\":\"USA\",\"nba:78014\":\"USA\",\"nba:78025\":\"USA\",\"nba:78041\":\"USA\",\"nba:78047\":\"USA\",\"nba:78049\":\"USA\",\"nba:78055\":\"USA\",\"nba:78076\":\"USA\",\"nba:78097\":\"USA\",\"nba:781\":\"USA\",\"nba:78110\":\"USA\",\"nba:78126\":\"USA\",\"nba:78139\":\"USA\",\"nba:78146\":\"USA\",\"nba:78149\":\"USA\",\"nba:78150\":\"USA\",\"nba:78157\":\"USA\",\"nba:78173\":\"USA\",\"nba:78190\":\"USA\",\"nba:782\":\"USA\",\"nba:78200\":\"USA\",\"nba:78202\":\"USA\",\"nba:783\":\"USA\",\"nba:78304\":\"USA\",\"nba:78310\":\"USA\",\"nba:78318\":\"USA\",\"nba:78326\":\"USA\",\"nba:78331\":\"BHS\",\"nba:78350\":\"USA\",\"nba:78369\":\"USA\",\"nba:78375\":\"USA\",\"nba:78381\":\"USA\",\"nba:78392\":\"USA\",\"nba:78398\":\"USA\",\"nba:78404\":\"USA\",\"nba:78406\":\"USA\",\"nba:78417\":\"USA\",\"nba:78435\":\"USA\",\"nba:78450\":\"USA\",\"nba:78482\":\"USA\",\"nba:78497\":\"USA\",\"nba:78500\":\"USA\",\"nba:78510\":\"USA\",\"nba:78520\":\"USA\",\"nba:78530\":\"USA\",\"nba:78532\":\"USA\",\"nba:78549\":\"USA\",\"nba:786\":\"USA\",\"nba:78600\":\"USA\",\"nba:787\":\"USA\",\"nba:788\":\"USA\",\"nba:81\":\"USA\",\"nba:82\":\"CAN\",\"nba:84\":\"USA\",\"nba:85\":\"USA\",\"nba:87\":\"USA\",\"nba:89\":\"USA\",\"nba:891\":\"USA\",\"nba:892\":\"USA\",\"nba:893\":\"USA\",\"nba:894\":\"USA\",\"nba:895\":\"USA\",\"nba:896\":\"USA\",\"nba:897\":\"USA\",\"nba:899\":\"USA\",\"nba:9\":\"USA\",\"nba:900\":\"USA\",\"nba:901\":\"USA\",\"nba:902\":\"USA\",\"nba:903\":\"NLD\",\"nba:904\":\"USA\",\"nba:906\":\"USA\",\"nba:911\":\"USA\",\"nba:912\":\"USA\",\"nba:913\":\"USA\",\"nba:915\":\"USA\",\"nba:916\":\"USA\",\"nba:920\":\"USA\",\"nba:921\":\"USA\",\"nba:922\":\"USA\",\"nba:923\":\"USA\",\"nba:924\":\"USA\",\"nba:925\":\"USA\",\"nba:926\":\"USA\",\"nba:927\":\"USA\",\"nba:93\":\"USA\",\"nba:930\":\"USA\",\"nba:932\":\"USA\",\"nba:934\":\"USA\",\"nba:935\":\"USA\",\"nba:937\":\"USA\",\"nba:938\":\"USA\",\"nba:940\":\"USA\",\"nba:941\":\"USA\",\"nba:947\":\"USA\",\"nba:948\":\"USA\",\"nba:949\":\"USA\",\"nba:95\":\"USA\",\"nba:950\":\"USA\",\"nba:951\":\"USA\",\"nba:952\":\"USA\",\"nba:953\":\"USA\",\"nba:954\":\"USA\",\"nba:955\":\"USA\",\"nba:958\":\"UKR\",\"nba:959\":\"CAN\",\"nba:96\":\"USA\",\"nba:962\":\"USA\",\"nba:965\":\"USA\",\"nba:966\":\"USA\",\"nba:968\":\"USA\",\"nba:969\":\"USA\",\"nba:97\":\"USA\",\"nba:977\":\"USA\",\"nba:978\":\"SRB\",\"nba:979\":\"USA\",\"nba:98\":\"USA\",\"nba:980\":\"USA\",\"nba:981\":\"GRC\",\"nba:983\":\"USA\",\"nba:990\":\"USA\",\"nba:994\":\"USA\"},\"aliases\":{\"nba:1641831\":\"draft2026:malique-lewis\",\"nba:1643563\":\"draft2026:richie-saunders\",\"nba:1643583\":\"draft2026:jack-kayil\",\"nba:1643585\":\"draft2026:vsevolod-ishchenko\",\"nba:1643589\":\"draft2026:tyler-nickel\",\"nba:1643626\":\"draft2026:trey-kaufman-renn\",\"nba:1643650\":\"draft2026:lajae-jones\",\"nba:1643712\":\"draft2026:narcisse-ngoy\"}}");
 	globalThis.__NBA_ROSTER_DATA__ = d;
 })();
-globalThis.__NBA_STARTUP_DATA_BUILDS__=globalThis.__NBA_STARTUP_DATA_BUILDS__||{};globalThis.__NBA_STARTUP_DATA_BUILDS__.roster="source-7acf819a44ac2250";
+globalThis.__NBA_STARTUP_DATA_BUILDS__=globalThis.__NBA_STARTUP_DATA_BUILDS__||{};globalThis.__NBA_STARTUP_DATA_BUILDS__.roster="source-bca09cae6cfe9c40";

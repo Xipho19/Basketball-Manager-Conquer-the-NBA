@@ -519,6 +519,16 @@ html.comic-skin .cloud-save-help {
   display: none !important;
 }
 
+/* ---------- developer contact / QR / community UI removed ---------- */
+html.comic-skin .help-tip-dialog,
+html.comic-skin .help-tip-content,
+html.comic-skin .feedback-community,
+html.comic-skin [aria-label*="开发者"],
+html.comic-skin [aria-label*="二维码"],
+html.comic-skin [aria-label*="反馈"] {
+  display: none !important;
+}
+
 /* ---------- draft pick confirmation ---------- */
 html.comic-skin.bm-draft-confirm-open,
 html.comic-skin.bm-draft-confirm-open body {
